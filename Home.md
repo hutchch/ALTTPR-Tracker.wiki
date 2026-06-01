@@ -57,3 +57,12 @@ For best results here is the launch order that was tested.
 ***
 ## **Troubleshooting:**
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
+
+***
+As much as I would like to think this guide was used, human nature is human nature.  If you read this line, I do appreciate it.  It means that some of the work I did, was noticed.  Thank you for that.  
+
+Please ask questions in dedicated Discord, **do not bother streamers on while they are live.**
+
+[!["Join the Discord"](https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62fddf0fde45a8baedcc7ee5_847541504914fd33810e70a0ea73177e%20(2)-1.png)](https://discord.gg/7WCjMehmyZ)   For questions, additional help, or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
+***
+ 
