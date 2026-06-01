@@ -18,7 +18,7 @@ Start the game
 
 Prerequisite: 
 - Install an Emulator that is compatible with WebSocket
-  - XXLINK
+  - [Emulator Setup](https://github.com/hutchch/ALTTPR-Tracker/wiki/Emulator-Setup)
 - Install either SNI or QUSB2SNES
   - Websocket for SNES (Either SNI or QUSB2SNES)
     - SNI (Works on Windows or MacOS)
