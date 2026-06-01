@@ -5,16 +5,19 @@
 Version 1.1.11 **_(Note this is being migrated from the .pdf to the wiki)_**
 
 _A Link to the Past Randomizer — Auto-Tracking Tool_
+
+<img width="421" height="314" alt="image" src="https://github.com/user-attachments/assets/8a3577e6-3e27-4df4-b71f-6150eebb326a" />
+
 ***
 Quick Start Guide:
 For best results here is the launch order that was tested.
 
-Launch QUSB2SNES or SNI
-Open the Emulator (RetroArch)
-Launch the game to the title screen
-Launch the various tracker components (map, Items, timer)
-These should all show connected
-Start the game
+1. Launch QUSB2SNES or SNI
+2. Open the Emulator (RetroArch)
+3. Launch the game to the title screen
+4. Launch the various tracker components (map, Items, timer)
+5. These should all show connected
+6. Start the game
 
 ## **Prerequisite:**
 - Install an Emulator that is compatible with WebSocket
@@ -31,8 +34,7 @@ Start the game
 
 
 ***
-
-Emulator Setup
+## **Emulator Setup:**
  - [Windows RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup)
  - [macOS RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-MacOS-Setup)
  - [Windows Bizhawk v2.11+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bizhawk) 
@@ -40,15 +42,18 @@ Emulator Setup
  - [Windows SNES9x-RR v1.60 (ReRecording)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9X%E2%80%90RR)
  - [macOs Mesen](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen2-%E2%80%90-(MacOS)) Will Work, not fully tested.
 
-Tracker Installation
+***
+## **Tracker Installation:**
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
 
-Using the Tracker
+***
+## **Using the Tracker:**
  - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
  - [Marking (All Modes)](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
 
-Troubleshooting
-- [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
+***
+## **Troubleshooting:**
+ - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
