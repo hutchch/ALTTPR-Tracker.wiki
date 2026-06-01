@@ -1,4 +1,4 @@
-Welcome to the Emulator-Setup wiki!
+# Emulator Setup
 
 PLEASE NOTE: This is not an inclusive guide to how to install an emulator.  Rather this is just a means to assist.  Every environment is different.  There are several videos on Youtube on how to install one of these emulators.  
  
