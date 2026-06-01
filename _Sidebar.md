@@ -12,6 +12,6 @@ Using the Tracker
  - Marking (All Modes)
  - Randomizer Mode
  - Broadcast View
- - Automatic Timer
+ - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
 
 Troubleshooting
