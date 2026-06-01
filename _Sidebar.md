@@ -1,4 +1,4 @@
-[[Emulator Setup]]
+Emulator Setup
  - [Windows RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup)
  - [macOS RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-MacOS-Setup)
  - [Windows Bizhawk v2.11+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bizhawk) 
@@ -6,7 +6,7 @@
  - [Windows SNES9x-RR v1.60 (ReRecording)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9X%E2%80%90RR)
  - [macOs Mesen](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen2-%E2%80%90-(MacOS)) Will Work, not fully tested.
 
-[Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
+Tracker Installation
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
 
 Using the Tracker
@@ -16,4 +16,5 @@ Using the Tracker
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
 
-[Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
+Troubleshooting
+ - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
