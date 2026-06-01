@@ -1,0 +1,43 @@
+With almost all trackers, it is best to launch the software in the proper order
+1. Launch SNI or QUSB2SNES (One of these Programs are Required!)
+2. Open the Emulator 
+3. Launch the game to the title screen
+4. Launch the various tracker components (map, Items, timer) (Should show "Connected")
+5. Start the game
+
+Retroarch pausing may affect the timer functions.  
+In Settings under User Interface and turn off the pause content settings as shown below.
+<img width="601" height="205" alt="image" src="https://github.com/user-attachments/assets/62981035-4d66-4e07-a258-10e0d79ba942" />
+
+Tracker is not connecting
+
+Example 1:
+
+To troubleshoot, open the websocket interface from the taskbar.  This will provide further information..
+In this example the Websocket is showing 2 Applications connected (ItemTracker and Map), but RetroArch is not running. 
+ 
+<img width="326" height="173" alt="image" src="https://github.com/user-attachments/assets/682fc993-feb7-4a8d-8d83-344aa29e3076" />
+
+Solution Launch The Emulator
+
+Example 2:
+- QUSB2SNES or SNI are not running.  
+- Solution Run the software.
+
+Example 3:
+“I have tried the above solutions without success”  
+- Close the applications.  
+  - Ensure SNI/QUSB2SNES are not running
+- Quit RetroArch
+- Close the Tracker
+- Launch in order 
+  - Launch QUSB2SNES or SNI
+  - Open the Emulator (RetroArch) 
+  - Launch the game to the title screen (Ensure using the proper Cores for the websocket
+    - QUSB2SNES = BSNES-Mercury Balanced or Performance (SNES9x works but deprecated)
+    - SNI = BSNES-Mercury Balanced or Performance
+  - Launch the various tracker components (map, Items, timer)
+
+Example 4:
+“Nothing works”
+Uninstall the QUSB2SNES or SNI.  Reinstall.  
