@@ -52,15 +52,40 @@ Although these effects are simple, it adds a bit of flair to the view.  Effects 
 ### ITEM ANIMATION 
 Feature was introduced in v1.1.13
  - <img width="304" height="259" alt="image" src="https://github.com/user-attachments/assets/392a6c36-8cab-4a3e-b0a9-1bc3b83cccdb" />
+ - When an Item is found (Excluding bombs), the following will occur:
+  - Broadcast View fades out
+  - Item spins and grows to window height then shrinks back into place with a slot bounce. 
+  - The Item name is shown on the bottom  
+  - <img width="479" height="252" alt="image" src="https://github.com/user-attachments/assets/37948942-e4d8-4aad-96ad-ed94d3268ae5" />
+  - <img width="510" height="247" alt="image" src="https://github.com/user-attachments/assets/cf7a6aa3-33f9-4f69-a81d-43ba3bd3a970" />
 
+  _NOTE: This is just an image.  It is a full animation that I can't show on GitHub_
 
 ### GO MODE SOUND
 Feature was introduced in v1.1.13
  - <img width="207" height="95" alt="image" src="https://github.com/user-attachments/assets/608a516b-583a-4896-b75d-5d19eee684a3" />
+ - This feature was introduced to add a custom sound when Go Mode is entered
+   - It will not fire if "Go Mode Feeling" is selected
+ - Will support sounds that a standard browser will play.  Recommend a 1-10 second .mp3, or .wav soundclip
 
 ### DUNGEON BACKGROUNDS
  - <img width="290" height="199" alt="image" src="https://github.com/user-attachments/assets/212b14d6-783c-4c5c-96e4-0505525a92cf" />
+ - Dungeon completion coloring can be toggled on and off
+ - Box around the dungeon can be toggled on and off.
+ - Dungeon Items Collected but the Dungeon Boss hasn't been defeated
+   - The outside box will change colors based on the "All Chests Collected" setting 
+   - <img width="59" height="86" alt="image" src="https://github.com/user-attachments/assets/382f0815-cdfa-4013-99f9-e83717b4eba4" />
+ - Dungeon Items Collected and the Dungeon Boss defeated
+   - The outside box will change colors based on the "Dungeon Complete" setting  
+   - The dungeon box will fill based on the "Dungeon Complete" setting 
+   - <img width="59" height="85" alt="image" src="https://github.com/user-attachments/assets/f1fedcee-e225-41f9-aa2c-05b44c91a693" />
+ - Dungeon Boss defeated but all Items have not been collected
+   - The outside box will change colors based on the "Dungeon Complete" setting 
+   - <img width="57" height="89" alt="image" src="https://github.com/user-attachments/assets/2861fe2d-9f4e-45af-879b-5d30e9e72d68" />
+
 
 
 ### DUNGEON ITEMS
  - <img width="263" height="75" alt="image" src="https://github.com/user-attachments/assets/9286c34e-7bc0-4dda-ab3d-55f6bf98a480" />
+ - User can chose to remove items from the Broadcast view.  
+   - Uncheck the items to hide them
