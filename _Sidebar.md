@@ -14,4 +14,4 @@ Using the Tracker
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
 
-Troubleshooting
+[Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
