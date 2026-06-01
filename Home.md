@@ -16,7 +16,7 @@ Launch the various tracker components (map, Items, timer)
 These should all show connected
 Start the game
 
-Prerequisite: 
+## **Prerequisite:**
 - Install an Emulator that is compatible with WebSocket
   - [Emulator Setup](https://github.com/hutchch/ALTTPR-Tracker/wiki/Emulator-Setup)
 - Install either SNI or QUSB2SNES
