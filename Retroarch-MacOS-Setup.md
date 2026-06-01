@@ -100,15 +100,46 @@ In the taskbar there should be an icon
 When RetroArch is running it will show under the devices
 - <img width="604" height="246" alt="image" src="https://github.com/user-attachments/assets/0fa7e5ee-435b-4cfa-8e48-6cf9a8305b3e" />
 
+### Create SNI as an app
+  - Create a folder called SNI.app on your desktop
+  - Inside the folder, created the following folders Contents, MacOS, Resources
+  - create a file called info.plist at the root of the Contents folder
+   - Using a file editor past the following:
+
+```
+ <?xml version="1.0" encoding="UTF-8" standalone="no"?><plist version="1.0">
+  <dict>
+    <key>CFBundleDisplayName</key>
+    <string>SNI</string>
+    <key>CFBundleExecutable</key>
+    <string>SNI</string>
+    <key>CFBundleIconFile</key>
+    <string>icon.icns</string>
+</dict>
+</plist>
+```
+ - <img width="657" height="210" alt="image" src="https://github.com/user-attachments/assets/0cf18a85-7bef-4db5-9d93-3b37f5efbd15" />
+ - Copy the sni executable to the MacOS folder
+ - Copy the files into the Resources folder
+ - <img width="488" height="396" alt="image" src="https://github.com/user-attachments/assets/53da6687-6b94-49b3-a367-143879672739" />
+ - I created my own icon.icns but you can do whatever 
+
+***
+
 ### QUSB2SNES (Either this or SNI)
 
 Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
 - <img width="617" height="240" alt="image" src="https://github.com/user-attachments/assets/9b68447e-6462-4bda-ba07-031da193a27b" />
 
 
+***
+
 ## Tracker Install:
 Download the Hutch-ALTTPR Tracker from[ https://github.com/hutchch/ALTTPR-Tracker/releases](https://github.com/hutchch/ALTTPR-Tracker/releases)
 - <img width="598" height="483" alt="image" src="https://github.com/user-attachments/assets/a3aa5d17-cc8e-40e7-b128-b96f06132811" />
+- Launch the .dmg file
+  - Drag the application to the Applications folder
+  - <img width="521" height="362" alt="image" src="https://github.com/user-attachments/assets/1ade191a-8672-4fe6-a459-01ed85e911c8" />
 
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
