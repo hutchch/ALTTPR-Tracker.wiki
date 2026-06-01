@@ -16,7 +16,7 @@ Tested with:
 ALTTPR Community Tracker has an install page that has some of the same steps
 - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/instructions.html#auto)
 
-Take a look on the right for teh various pages
+Take a look on the right for the various pages
 
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
