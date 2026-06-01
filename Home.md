@@ -28,3 +28,27 @@ Start the game
 - A Link to the Past v1.0 (JP) .sfc game
 - Randomized game created
   - https://alttpr.com/ Has instructions
+
+
+***
+
+Emulator Setup
+ - [Windows RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup)
+ - [macOS RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-MacOS-Setup)
+ - [Windows Bizhawk v2.11+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bizhawk) 
+ - [Windows SNES9x-EMUNWA v1.6.3(nwa)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9x%E2%80%90EMUNWA)
+ - [Windows SNES9x-RR v1.60 (ReRecording)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9X%E2%80%90RR)
+ - [macOs Mesen](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen2-%E2%80%90-(MacOS)) Will Work, not fully tested.
+
+Tracker Installation
+ - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
+
+Using the Tracker
+ - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
+ - [Marking (All Modes)](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
+ - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
+ - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
+ - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
+
+Troubleshooting
+- [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
