@@ -1,3 +1,6 @@
+
+**A WEBSOCKET PROGRAM IS REQUIRED!! EITHER SNI OR QUSB2SNES **
+
 With almost all trackers, it is best to launch the software in the proper order
 1. Launch SNI or QUSB2SNES (One of these Programs are Required!)
 2. Open the Emulator 
@@ -9,7 +12,12 @@ Retroarch pausing may affect the timer functions.
 In Settings under User Interface and turn off the pause content settings as shown below.
 <img width="601" height="205" alt="image" src="https://github.com/user-attachments/assets/62981035-4d66-4e07-a258-10e0d79ba942" />
 
+
+***
+
 Tracker is not connecting
+
+
 
 Example 1:
 
@@ -41,3 +49,10 @@ Example 3:
 Example 4:
 “Nothing works”
 Uninstall the QUSB2SNES or SNI.  Reinstall.  
+
+
+***
+Please ask questions in Discord, do not bother streamers on while they are live 
+
+[!["Join the Discord"](https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62fddf0fde45a8baedcc7ee5_847541504914fd33810e70a0ea73177e%20(2)-1.png)](https://discord.gg/7WCjMehmyZ)   For questions, additional help, or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
+***
