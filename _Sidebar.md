@@ -8,13 +8,10 @@
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
 
 Using the Tracker
- - Launching
-   - Launch Settings
- - Standard Randomizer
- - Map/Compass
- - Map/Compass Small Key
- - Other Mode
-
-Features
+ - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
+ - Marking (All Modes)
+ - Randomizer Mode
  - Broadcast View
  - Automatic Timer
+
+Troubleshooting
