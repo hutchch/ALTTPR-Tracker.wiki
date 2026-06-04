@@ -92,4 +92,13 @@ It is recommended to uncheck the Dungeon Items in the broadcast view for this ve
 
 <img width="282" height="80" alt="image" src="https://github.com/user-attachments/assets/2b18785d-fcad-406f-a930-578be8abab72" />
 
+
+***
+Item Counts:
+
+<img width="357" height="334" alt="image" src="https://github.com/user-attachments/assets/3bca064e-404e-4d56-9ef9-a4e0606fa41c" />
+
+
+***
+
 NOTE: _There is no plan on implementing entrance shuffle or shop sanity.  Other trackers exist and implementation would take many hours.  Sorry, I am a single person and only have limited time for this project._
