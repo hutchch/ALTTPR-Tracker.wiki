@@ -8,6 +8,7 @@ Emulator Setup
 
 Tracker Installation
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
+ - [Upgrade Tracker](https://github.com/hutchch/ALTTPR-Tracker/wiki/Upgrade)
 
 Using the Tracker
  - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
