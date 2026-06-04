@@ -1,6 +1,6 @@
 When Launching, select the game style settings and press the Launch buttons. (The Items/Map can be launched separately if the scaling needs to be adjusted).
 
-<img width="571" height="978" alt="image" src="https://github.com/user-attachments/assets/baa7c1c2-ba34-4b8b-adaa-a603e0c155b7" />
+<img width="560" height="958" alt="image" src="https://github.com/user-attachments/assets/991bfb89-6c7f-4f65-9a6f-44c9ac1c8d88" />
 
 Beginning with v1.1.13, the tracker will look for updates and notify when an update is available 
  - <img width="237" height="129" alt="image" src="https://github.com/user-attachments/assets/131aaccc-a882-44ab-88b1-5c84a255baba" />
