@@ -46,6 +46,7 @@ For best results here is the launch order that was tested.
 ***
 ## **Tracker Installation:**
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
+ - [Upgrade Tracker](https://github.com/hutchch/ALTTPR-Tracker/wiki/Upgrade)
 
 ***
 ## **Using the Tracker:**
