@@ -56,6 +56,10 @@ For best results here is the launch order that was tested.
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
 
 ***
+## **Logic Reference:**
+ - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
+
+***
 ## **Troubleshooting:**
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
