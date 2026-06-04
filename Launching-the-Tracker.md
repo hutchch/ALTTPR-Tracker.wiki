@@ -2,6 +2,11 @@ When Launching, select the game style settings and press the Launch buttons. (Th
 
 <img width="571" height="978" alt="image" src="https://github.com/user-attachments/assets/baa7c1c2-ba34-4b8b-adaa-a603e0c155b7" />
 
+Beginning with v1.1.13, the tracker will look for updates and notify when an update is available 
+ - <img width="237" height="129" alt="image" src="https://github.com/user-attachments/assets/131aaccc-a882-44ab-88b1-5c84a255baba" />
+ 
+***
+
 ## Tracker Launch Settings
 Select the settings for the game that was generated.   Each setting has different logic, so for the best experience match the settings on the generated game. 
 
