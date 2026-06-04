@@ -88,6 +88,7 @@ This option is if the swordless option was selected.
 ## Launch the Various Components
 
 <img width="430" height="71" alt="image" src="https://github.com/user-attachments/assets/fb6cee98-baf8-46bc-ae68-54dc2e08bf22" />
+
 - Item Only
   - The Various Settings will effect what is shown
   - This will launch the ItemTracker
