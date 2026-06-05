@@ -49,9 +49,11 @@ Example 3:
     - SNI = BSNES-Mercury Balanced or Performance
   - Launch the various tracker components (map, Items, timer)
 
-Example 6:
+Example 4:
 Bizhawk LUA shows the following
-<img width="1027" height="541" alt="image" src="https://github.com/user-attachments/assets/6d9ed01f-b92f-45bb-9db3-4f17b4cfa80d" />
+
+<img width="627" height="341" alt="image" src="https://github.com/user-attachments/assets/6d9ed01f-b92f-45bb-9db3-4f17b4cfa80d" />
+
  - SNI application is not launched.  
  - Reload SNI
 
