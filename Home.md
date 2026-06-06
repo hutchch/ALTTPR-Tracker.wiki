@@ -70,6 +70,7 @@ Here are some alternate trackers.  Please take a look and try them out
  - [HoellTracker](https://github.com/lordhoell/HoellTracker) (The Man/The Legend - Release is on the right side)
  - [PopTracker](https://poptracker.github.io/) (Release is on the right side)
  - [OpenTracker](https://github.com/trippsc2/OpenTracker/) (Release is on the right side) 
+ - [EmoTracker](https://github.com/EmoTracker-Community/EmoTracker) (Release is on the right side)
  - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/) (Webpage) 
  - [Stonks Stat Tracker](https://thettracker.vercel.app/) (Webpage) 
 
