@@ -65,6 +65,14 @@ For best results here is the launch order that was tested.
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
 ***
+
+Here are some alternate trackers.  Please take a look and try them out 
+ - [Hoell-Tracker](https://github.com/lordhoell/HoellTracker)
+ - [PopTracker](https://poptracker.github.io/)
+ - [OpenTracker](https://github.com/trippsc2/OpenTracker/releases)
+ - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/)
+
+***
 As much as I would like to think this guide was used, human nature is human nature.  If you read this line, I do appreciate it.  It means that some of the work I did, was noticed.  Thank you for that.  
 
 Please ask questions in dedicated Discord, **do not bother streamers on while they are live.**
