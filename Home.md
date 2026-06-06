@@ -65,7 +65,7 @@ For best results here is the launch order that was tested.
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
 ***
-
+### **Alternative Trackers:**
 Here are some alternate trackers.  Please take a look and try them out 
  - [HoellTracker](https://github.com/lordhoell/HoellTracker) (The Man/The Legend - Release is on the right side)
  - [PopTracker](https://poptracker.github.io/) (Release is on the right side)
