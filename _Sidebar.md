@@ -22,3 +22,6 @@ Logic
 
 Troubleshooting
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
+
+Resources
+ - [Practice ROM](https://github.com/hutchch/ALTTPR-Tracker/wiki/Practice-ROM)
