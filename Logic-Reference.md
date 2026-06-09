@@ -59,7 +59,7 @@
 | Armos Knights | Bow OR Fire Rod OR Hammer OR Ice Rod OR Byrna OR Somaria OR Sword |
 | Lanmolas | Bow OR Fire Rod OR Hammer OR Ice Rod OR Byrna OR Somaria OR Sword |
 | Moldorm | Hammer OR Sword |
-| Helmasaur King | ( Bombs AND (Sword or Bow) OR Hammer |
+| Helmasaur King | Bombs AND (Sword or Bow) OR Hammer |
 | Arrghus | Hookshot AND (Bow OR Fire Rod OR Hammer OR Ice Rod OR Sword) |
 | Mothula | Fire Rod OR Hammer OR Byrna OR Somaria OR Sword |
 | BlindTTByrna | Somaria OR Hammer OR Sword |
