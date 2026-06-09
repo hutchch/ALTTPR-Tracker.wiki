@@ -62,7 +62,7 @@
 | Helmasaur King | Bombs AND (Sword or Bow) OR Hammer |
 | Arrghus | Hookshot AND (Bow OR Fire Rod OR Hammer OR Ice Rod OR Sword) |
 | Mothula | Fire Rod OR Hammer OR Byrna OR Somaria OR Sword |
-| BlindTTByrna | Somaria OR Hammer OR Sword |
+| Blind | Byrna OR Somaria OR Hammer OR Sword |
 | Kholdstare | (Fire Rod OR Bombos) AND (Hammer OR Sword) |
 | Vitreous | Bow OR Hammer OR Sword |
 | Trinexx | Fire Rod AND Ice Rod AND (Hammer OR Sword) |
