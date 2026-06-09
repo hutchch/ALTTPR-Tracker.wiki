@@ -41,7 +41,7 @@
 | **DP** | Book OR (Mirror+Flute+Titans Mitt) | Boots + Glove + Lamp/Firerod |
 | **TOH** | (Flute+Mirror) OR (Flute+Hook+Hammer) OR (Lamp+Glove+Mirror) OR (Lamp+Glove+Hook+Hammer) | Lamp or Firerod |
 | **HC** | Always | Lamp |
-| **CT** | Lamp | Master Sword OR Cape (+ 2 small keys KS/MCK) |
+| **CT** | Lamp + Master Sword OR Cape | Access Requirements (+ 2 small keys KS/MCK) | 
 | **POD** | Moon Pearl + DW East | Hammer + Lamp + Bow |
 | **SP** | Moon Pearl + Mirror + Flippers + DW South | Hookshot (+ Hammer) |
 | **SW** | Moon Pearl + DW NW | Firerod (+ Sword) |
