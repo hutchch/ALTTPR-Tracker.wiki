@@ -52,7 +52,21 @@
 | **GT** | N crystals (configurable 1–7) | N crystals |
 
 ---
+## Boss Items Required
 
+| Boss | Green Requirements |
+|---------|--------------------|
+| Armos Knights | Bow OR Fire Rod OR Hammer OR Ice Rod OR Byrna OR Somaria OR Sword |
+| Lanmolas | Bow OR Fire Rod OR Hammer OR Ice Rod OR Byrna OR Somaria OR Sword |
+| Moldorm | Hammer OR Sword |
+| Helmasaur King | (Hammer OR Bombs) AND Sword |
+| Arrghus | Hookshot AND (Bow OR Fire Rod OR Hammer OR Ice Rod OR Sword) |
+| Mothula | Fire Rod OR Hammer OR Byrna OR Somaria OR Sword |
+| BlindTTByrna | Somaria OR Hammer OR Sword |
+| Kholdstare | (Fire Rod OR Bombos) AND (Hammer OR Sword) |
+| Vitreous | Bow OR Hammer OR Sword |
+| Trinexx | Fire Rod AND Ice Rod AND (Hammer OR Sword) |
+---
 ## Inverted Mode
 
 ### Key Differences
