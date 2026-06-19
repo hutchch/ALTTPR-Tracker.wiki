@@ -1,0 +1,38 @@
+This is the current progress for entrance shuffle build 
+
+Total Time: 15.5 hours
+
+Map:
+  - Add all entrances = **COMPLETE** 
+  - Right click pop-up menu for entrances = **COMPLETE**
+  - Connector Button = **COMPLETE** 
+  - Connector Lines = **COMPLETE** 
+  - Labels = **COMPLETE** 
+  - Hide Connector Lines = **COMPLETE** 
+  - Notes = **COMPLETE**
+  - View Notes Button = **COMPLETE**
+
+Logic: 
+  - Standard/Open Logic = INPROGRESS
+    - Standard Logic = INPROGRESS
+    - Map/Compass Logic = NOT STARTED
+    - Map/Compass/Small Key Logic = NOT STARTED
+    - Key Sanity Logic = INPROGRESS
+  - Inverted World = NOT STARTED
+    - Standard Logic = NOT STARTED
+    - Map/Compass Logic = NOT STARTED
+    - Map/Compass/Small Key = NOT STARTED
+    - Key Sanity = NOT STARTED
+
+Testing:
+  - Standard World = INPROGRESS
+    - Standard Start = INPROGRESS
+    - Open World = INPROGRESS
+    - Map/Compass  = NOT STARTED
+    - Map/Compass/Small Key  = NOT STARTED
+    - Key Sanity = INPROGRESS
+  - Inverted World = NOT STARTED
+    - Open World = NOT STARTED
+    - Map/Compass = NOT STARTED
+    - Map/Compass/Small Key = NOT STARTED
+    - Key Sanity  = NOT STARTED
