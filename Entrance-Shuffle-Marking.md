@@ -1,3 +1,6 @@
+The entrance shuffle was built to mimic the ALTTP Community Tracker with a few changes
+  - For reference here is the ALTTP Community Tracker [Entrance Shuffle Instructions](https://alttprtracker.mfns.dev/instructions.html#entrance)
+
 
 <img width="619" height="343" alt="image" src="https://github.com/user-attachments/assets/aeeceab2-48ed-4c55-a9a5-7b37bdaadf63" />
 
