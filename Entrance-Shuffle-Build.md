@@ -41,3 +41,7 @@ Documentation:
  - Marking = INPROGRESS
 
 <img width="1128" height="673" alt="image" src="https://github.com/user-attachments/assets/c457ee83-06ae-4ea0-8828-7b003b517731" />
+
+Launcher:
+
+<img width="581" height="929" alt="image" src="https://github.com/user-attachments/assets/584655a5-1097-4eea-aa44-2e8480d51811" />
