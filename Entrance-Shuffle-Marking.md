@@ -8,7 +8,8 @@ Map:
 Map Pop-up Menu:
 - <img width="619" height="343" alt="image" src="https://github.com/user-attachments/assets/aeeceab2-48ed-4c55-a9a5-7b37bdaadf63" />
 
-Light World Dungeons:
+***
+## Light World Dungeons:
  - Hyrule Castle (HC)
    - <img width="134" height="84" alt="image" src="https://github.com/user-attachments/assets/36bd04fa-4e58-42e7-8461-3fc8f971a8da" />
    - HC-M
@@ -18,9 +19,21 @@ Light World Dungeons:
 
  - Castle Tower (CT) also known as Aga Tower
    - CT
+     - The label follows the following logic:
+       - Red with no sword (hammer if swordless)
+       - Yellow if the player has a sword but no lamp
+       - Green if the player has a lamp
+     - <img width="87" height="55" alt="image" src="https://github.com/user-attachments/assets/a79fd6e6-b393-491a-98e6-cf6b7794982d" />
+
  - Eastern Palace
+   - <img width="73" height="78" alt="image" src="https://github.com/user-attachments/assets/ed68fb0c-276d-4c8f-ae25-5a7c39e61df5" />
    - EP
+     - The label follows the following logic:
+       - Yellow if no lamp (also bow if non-enemizer)
+       - Green if the player has the lamp (also bow if non-enemizer)
+
  - Desert Palace
+   - <img width="103" height="121" alt="image" src="https://github.com/user-attachments/assets/35730d40-20f5-482e-b482-ea3bb86adcda" />
    - Desert Palace Entrance Marking
      - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the dungeon and exit through the various doors.
      - DP M
@@ -28,23 +41,84 @@ Light World Dungeons:
      - DP E
    - DP N = This is the Desert Palace North
      - This is the back of desert.  Where the boss is
-     - If marked on the map, the dungeon prize will show.
-       - 
-     - Player needs the DP big key and a fire source for the dungeon to turn green
+     - The label follows the following logic:
+       - Yellow if no DP Big key + lamp or firerod
+       - Green if the player has a fire source and the big key
+    
  - Tower of Hera
+   - <img width="80" height="53" alt="image" src="https://github.com/user-attachments/assets/8159944e-b974-4a22-b1ca-d56268ee25cb" />
    - ToH
-
-Dark World Dungeons:
+     - The label follows the following logic:
+       - Yellow if no lamp or firerod
+       - Green if the player has the lamp or firerod
+***
+## Dark World Dungeons:
  - Palace of Darkness
- - Swamp Palace
- - Skull Woods
- - Thieves Town
- - Ice Palace
- - Misery Mire
- - Turtle Rock
- - Ganon's Tower
+   - <img width="79" height="75" alt="image" src="https://github.com/user-attachments/assets/a020598f-8ad1-4dd2-8605-c962b39159f7" />
+   - ToH
+     - The label follows the following logic:
+       - Yellow if no lamp or firerod
+       - Green if the player has the lamp or firerod
 
-Light World Key Locations:
+ - Swamp Palace
+   - <img width="73" height="61" alt="image" src="https://github.com/user-attachments/assets/664ddca3-60de-4cf5-9351-c031430c278e" />
+   - <img width="84" height="71" alt="image" src="https://github.com/user-attachments/assets/5b5b0db3-932f-405a-9bdd-3706fafe9280" />
+   - SP
+     - The label follows the following logic:
+       - Red if no Dam connector (This is how the water is drained) + flippers
+       - Yellow if no hammer or hookshot
+       - Green if the player has the dam marked + flippers + hammer + hookshot
+
+ - Skull Woods
+   - <img width="164" height="134" alt="image" src="https://github.com/user-attachments/assets/e49787ea-1da2-4a4a-a0cb-88b9fef1c4b5" />
+   - SW M = Skull Woods Main Entrance (Big Chest)
+   - SW E = Skull Woods East Entrance (Acts as a Connector to SW W)
+   - SW W = Skull Woods West Entrance (Acts as a Connector to SW E)
+   - SW = Skull Woods Boss 
+     - The label follows the following logic:
+       - Yellow if no lamp or firerod
+       - Green if the player has the lamp or firerod
+
+ - Thieves Town
+   - <img width="128" height="90" alt="image" src="https://github.com/user-attachments/assets/332665c4-02de-4ac1-bcbc-724d58fe521f" />
+   - TT
+     - The label follows the following logic:
+       - Yellow if no hammer
+       - Green if the player has the hammer
+
+ - Ice Palace
+   - <img width="67" height="75" alt="image" src="https://github.com/user-attachments/assets/e7b601be-eefd-4253-b602-bb6d16b1f0e6" />
+   - IP
+     - The label follows the following logic:
+       - Yellow if no lamp or firerod
+       - Green if the player has the hammer + hookshot
+
+ - Misery Mire
+   - <img width="105" height="72" alt="image" src="https://github.com/user-attachments/assets/29376da2-faba-4cce-b87f-062082c78c92" />
+   - MM
+     - The label follows the following logic:
+       - Red if no hookshot or boots
+       - Yellow if the player has hooksot or boots
+       - Green if the player has the (hookshot or boots) + lamp + cane of somaria
+
+ - Turtle Rock
+   - <img width="189" height="82" alt="image" src="https://github.com/user-attachments/assets/fc2d9d32-2d40-4d65-82d6-35f34ec3e450" />
+   - TR M = Turtle Rock Main Entrance
+   - TR W = Turtle Rock West Entrance 
+   - TR E = Turtle Rock East Entrance (Big Chest)
+   - TR B = Turtle Rock Back Entrance (Laser bridge) 
+     - The label follows the following logic:
+       - Yellow if no cane of samaria 
+       - Green if the player has the Cane of Somaria and TR big key
+
+ - Ganon's Tower
+   - <img width="82" height="61" alt="image" src="https://github.com/user-attachments/assets/7d5c382c-527e-4b2b-9003-adca7649feef" />
+   - GT
+     - The label follows the following logic:
+       - Yellow if found
+       - Green if the player has hookshot + hammer + cane of somaria + bow + boots
+
+## Light World Key Locations:
  - Magic Shop
  - Sahasrahla 
  - Sick Kid
@@ -54,19 +128,19 @@ Light World Key Locations:
  - Library
  - Dam
 
-Dark World Key Locations
+## Dark World Key Locations
  - Big Bomb Shop 
  - Bumper Cave
  - Spike Cave
  - Hookshot Cave
 
 
-Starting Locations:
+## Starting Locations:
  - Links House
  - Sanctuary
  - Mountain 
 
-General Key Locations:
+## General Key Locations:
  - Rupee Hoard
  - Shop
  - Dark Room
