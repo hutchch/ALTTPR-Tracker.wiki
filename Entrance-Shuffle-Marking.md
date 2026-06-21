@@ -14,16 +14,23 @@ Light World Dungeons:
    - HC-M
    - HC-W
    - HC-E
+   - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the castle and exit through the various doors.
 
  - Castle Tower (CT) also known as Aga Tower
    - CT
  - Eastern Palace
    - EP
  - Desert Palace
-   - DP M
-   - DP W
-   - DP E
+   - Desert Palace Entrance Marking
+     - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the dungeon and exit through the various doors.
+     - DP M
+     - DP W
+     - DP E
    - DP N = This is the Desert Palace North
+     - This is the back of desert.  Where the boss is
+     - If marked on the map, the dungeon prize will show.
+       - 
+     - Player needs the DP big key and a fire source for the dungeon to turn green
  - Tower of Hera
    - ToH
 
