@@ -1,6 +1,6 @@
 This is the current progress for entrance shuffle build 
 
-Total Time: 19.5 hours
+Total Time: 24 hours
 
 Map:
   - Add all entrances = **COMPLETE** 
