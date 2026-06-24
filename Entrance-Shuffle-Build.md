@@ -45,6 +45,11 @@ Documentation:
 
 <img width="1128" height="673" alt="image" src="https://github.com/user-attachments/assets/c457ee83-06ae-4ea0-8828-7b003b517731" />
 
+Marking Labels:
+
+<img width="628" height="381" alt="image" src="https://github.com/user-attachments/assets/add0164e-906c-48ed-b368-1b3136a1b6ce" />
+
+
 Launcher:
 
 <img width="581" height="929" alt="image" src="https://github.com/user-attachments/assets/584655a5-1097-4eea-aa44-2e8480d51811" />
