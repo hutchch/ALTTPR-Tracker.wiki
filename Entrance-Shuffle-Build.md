@@ -1,3 +1,6 @@
+Many don't understand the amount of time it takes to build a mode into any tracker.  I decided to share the build process with the entrance shuffle.  I expect it will be 50+ hours of build and testing time.  This page will track the progress to release.
+
+---
 This is the current progress for entrance shuffle build 
 
 Total Time: 26 hours
