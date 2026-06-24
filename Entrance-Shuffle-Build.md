@@ -1,6 +1,6 @@
 This is the current progress for entrance shuffle build 
 
-Total Time: 24 hours
+Total Time: 26 hours
 
 Map:
   - Add all entrances = **COMPLETE** 
@@ -18,8 +18,8 @@ Logic:
     - Map/Compass Logic = NOT STARTED
     - Map/Compass/Small Key Logic = INPROGRESS
     - Key Sanity Logic = INPROGRESS
-  - Inverted World = NOT STARTED
-    - Standard Logic = NOT STARTED
+  - Inverted World = BUILDING
+    - Standard Logic = INPROGRESS
     - Map/Compass Logic = NOT STARTED
     - Map/Compass/Small Key = NOT STARTED
     - Key Sanity = NOT STARTED
