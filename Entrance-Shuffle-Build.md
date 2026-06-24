@@ -17,7 +17,7 @@ Map:
 
 Logic: 
   - Standard/Open Logic = TESTING 
-    - Standard Logic = TESTING 
+    - Standard Logic = COMPLETE, VALIDATING AND TESTING 
     - Map/Compass Logic = NOT STARTED
     - Map/Compass/Small Key Logic = INPROGRESS
     - Key Sanity Logic = INPROGRESS
