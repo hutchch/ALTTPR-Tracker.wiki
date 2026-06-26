@@ -20,6 +20,7 @@ Using the Tracker
 
 Logic
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
+ - Entrance Shuffle Logic - To Be Created
 
 Troubleshooting
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
