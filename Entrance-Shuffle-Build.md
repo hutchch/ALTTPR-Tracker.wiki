@@ -50,11 +50,15 @@ Total Time: <u>**30 hours**</u>
 |-|--------------------------------|-----|
 |🟠 IN PROGRESS| Marking | Page is built, just need to refine documentation | 
 
-<img width="1128" height="673" alt="image" src="https://github.com/user-attachments/assets/c457ee83-06ae-4ea0-8828-7b003b517731" />
+<img width="1258" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
 
 Marking Labels:
 
-<img width="628" height="381" alt="image" src="https://github.com/user-attachments/assets/add0164e-906c-48ed-b368-1b3136a1b6ce" />
+<img width="623" height="365" alt="image" src="https://github.com/user-attachments/assets/afec7871-6d78-480a-9f01-2f1f4357d36e" />
+
+Added a checklist for the overworld checks:
+ - These are autotracked as well as clickable.
+ - <img width="489" height="1419" alt="image" src="https://github.com/user-attachments/assets/78f2e69d-71cd-45fe-97b5-fbe8e25b3658" />
 
 
 Launcher:
