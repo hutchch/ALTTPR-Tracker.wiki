@@ -3,49 +3,52 @@ Many don't understand the amount of time it takes to build a mode into any track
 ---
 This is the current progress for entrance shuffle build 
 
-Total Time: 30 hours
+Total Time: <u>**30 hours**</u>
 
-Map:
 
-| Not Started | InProgress | Complete | Item | Notes | Build Time|
-|-|-|-|--------------------------------|---------------------|-----|
-| | |X| Add all entrances | | 1 hour| 
- 
-  - Right click pop-up menu for entrances = **COMPLETE**
-  - Connector Button = **COMPLETE** 
-  - Connector Lines = **COMPLETE** 
-  - Labels = **COMPLETE** 
-  - Hide Connector Lines = **COMPLETE** 
-  - Notes = **COMPLETE**
-  - View Notes Button = **COMPLETE**
+### Map
 
-Logic: 
-  - Standard/Open Logic = TESTING 
-    - Standard Logic = COMPLETE, VALIDATING AND TESTING 
-    - Map/Compass Logic = NOT STARTED
-    - Map/Compass/Small Key Logic = INPROGRESS
-    - Key Sanity Logic = INPROGRESS
-  - Inverted World = BUILDING
-    - Standard Logic = INPROGRESS
-    - Map/Compass Logic = NOT STARTED
-    - Map/Compass/Small Key = NOT STARTED
-    - Key Sanity = NOT STARTED
+| Status | Item | Notes | Build Time|
+|-|--------------------------------|---------------------|-----|
+|🟢 Complete| Add all entrances | Entrances added | 1 hour| 
+|🟢 Complete| Right click pop-up menu for entrances | The other items were built with this task |2 hours |
+|🟢 Complete| Connector Button | | |
+|🟢 Complete| Connector Lines | | |
+|🟢 Complete| Labels | Refined a little and set the colors where they look good| |
+|🟢 Complete| Hide Connector Lines | | | 
+|🟢 Complete| Notes | | |
+|🟢 Complete| View Notes Button | | | 
 
-Testing:
-  - Standard World = INPROGRESS
-    - Standard Start = INPROGRESS
-    - Open World = INPROGRESS
-    - Map/Compass  = NOT STARTED
-    - Map/Compass/Small Key  = NOT STARTED
-    - Key Sanity = INPROGRESS
-  - Inverted World = NOT STARTED
-    - Open World = NOT STARTED
-    - Map/Compass = NOT STARTED
-    - Map/Compass/Small Key = NOT STARTED
-    - Key Sanity  = NOT STARTED
+### Logic
+| Status | Logic build/World  | Notes | Build Time|
+|-|--------------------------------|---------------------|-----|
+|🟡 TESTING| Standard/Open Logic | 95-99% complete. Currently testing when I have time | 21 hours | 
+|🔴 Not Started| Map/Compass Logic | | |
+|🔴 Not Started| Map/Compass/Small Key Logic | Logic build along with Key Sanity | | |
+|🟠 IN PROGRESS| Key Sanity Logic | Dungeon marking to show correct logic.  Built just need to refine | 2 hours | 
+|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Running into a lot of the same issues as inverted without entrance shuffle. | 4 hours | 
+|🔴 Not Started| Inverted World - Map/Compass Logic | | |
+|🔴 Not Started| Inverted World - Map/Compass/Small Key Logic |  | | |
+|🔴 Not Started| Inverted World - Key Sanity Logic | | | 
 
-Documentation:
- - Marking = INPROGRESS
+
+### Testing
+| Status | Item | Notes |
+|-|--------------------------------|-----|
+|🟡 TESTING| Standard/Open World | Manual logic looks good. Need to test several seeds to ensure.   | 
+|🔴 Not Started| Map/Compass | |
+|🔴 Not Started|  Map/Compass/Small Key  | |
+|🔴 Not Started| Key Sanity | Ran a seed, still working on issues | 
+|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | | 
+|🔴 Not Started| Inverted World - Map/Compass Logic |  |
+|🔴 Not Started| Inverted World - Map/Compass/Small Key Logic |  |
+|🔴 Not Started| Inverted World - Key Sanity Logic | | 
+
+
+### Documentation
+| Status | Item | Notes |
+|-|--------------------------------|-----|
+|🟠 IN PROGRESS| Marking | Page is built, just need to refine documentation | 
 
 <img width="1128" height="673" alt="image" src="https://github.com/user-attachments/assets/c457ee83-06ae-4ea0-8828-7b003b517731" />
 
