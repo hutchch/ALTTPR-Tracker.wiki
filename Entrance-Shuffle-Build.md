@@ -6,7 +6,11 @@ This is the current progress for entrance shuffle build
 Total Time: 30 hours
 
 Map:
-  - Add all entrances = **COMPLETE** 
+
+| Not Started | InProgress | Complete | Item | Notes | Build Time|
+|-|-|-|--------------------------------|---------------------|-----|
+| | |X| Add all entrances | | 1 hour| 
+ 
   - Right click pop-up menu for entrances = **COMPLETE**
   - Connector Button = **COMPLETE** 
   - Connector Lines = **COMPLETE** 
