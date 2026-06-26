@@ -58,7 +58,7 @@ Marking Labels:
 
 Added a checklist for the overworld checks:
  - These are autotracked as well as clickable.
- - <img width="489" height="1419" alt="image" src="https://github.com/user-attachments/assets/78f2e69d-71cd-45fe-97b5-fbe8e25b3658" />
+ - <img width="337" height="866" alt="image" src="https://github.com/user-attachments/assets/35f464a1-7f83-4ac0-b24d-010cad92ad87" />
 
 
 Launcher:
