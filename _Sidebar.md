@@ -25,3 +25,6 @@ Troubleshooting
 
 Resources
  - [Practice ROM](https://github.com/hutchch/ALTTPR-Tracker/wiki/Practice-ROM)
+ - [Dark Room Map](https://maplequeensaku.weebly.com/news/a-link-to-the-past-randomizer-dark-room-maps-guide)
+ - [Limp_Bagel Prize Tracker](https://prize.shortskates.com/)
+ - [DDRKirby's ALTTPR Compendium](https://alttpr.ddrkirby.com/)
