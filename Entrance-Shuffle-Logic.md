@@ -2,18 +2,18 @@
 - <img width="1261" height="673" alt="image" src="https://github.com/user-attachments/assets/518c9956-2c60-4cf8-afd5-821c985aa0df" />
 
 Here's a summary of the current entrance shuffle logic:
-General (both modes)
-Entrance markers turn grey (cleared) automatically when their associated key check is collected 
-— Kid, Smith, Mimic, Bat, Sahas, Spike. 
-Connectors and labels feed into synthetic region/entrance tracking which drives check dot colors.
-Label group connectors — when both labels of a pair are placed on any real entrance markers, they act as a through-dungeon connector:
 
-- HC M + HC W + HC E (any 2 of 3) → all three labeled entrances count as found
-- DP M + DP W + DP E (any 2 of 3) → same
-- TR M + TR W (both) → connector pair
-- TR E + TR B (both) → connector pair
-- SW E + SW W (both) → connector pair
-- SW M alone → unlocks Skull Woods Final Section
+General (both modes)
+ - Entrance markers turn grey (cleared) automatically when their associated key check is collected 
+   — Kid, Smith, Mimic, Bat, Sahas, Spike. 
+ - Connectors and labels feed into synthetic region/entrance tracking which drives check dot colors.
+ - Label group connectors — when both labels of a pair are placed on any real entrance markers, they act as a through-dungeon connector:
+   - HC M + HC W + HC E (any 2 of 3) → all three labeled entrances count as found
+   - DP M + DP W + DP E (any 2 of 3) → same
+   - TR M + TR W (both) → connector pair
+   - TR E + TR B (both) → connector pair
+   - SW E + SW W (both) → connector pair
+   - SW M alone → unlocks Skull Woods Final Section
 
 Region cascades — finding an entrance in a region grants access to that region's checks:
 
