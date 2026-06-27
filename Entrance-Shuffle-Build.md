@@ -39,7 +39,7 @@ Total Time: <u>**35 hours**</u>
 |🔴 Not Started| Map/Compass | |
 |🔴 Not Started|  Map/Compass/Small Key  | |
 |🔴 Not Started| Key Sanity | Ran a seed, still working on issues | 
-|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | | 
+|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Ran a seed and worked on logic.  Need to continue testing| 
 |🔴 Not Started| Inverted World - Map/Compass Logic |  |
 |🔴 Not Started| Inverted World - Map/Compass/Small Key Logic |  |
 |🔴 Not Started| Inverted World - Key Sanity Logic | | 
@@ -49,6 +49,7 @@ Total Time: <u>**35 hours**</u>
 | Status | Item | Notes |
 |-|--------------------------------|-----|
 |🟠 IN PROGRESS| Marking | Page is built, just need to refine documentation | 
+|🟠 IN PROGRESS| Logic | Page is built, just need to refine documentation | 
 
 <img width="1258" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
 
