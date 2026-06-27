@@ -35,5 +35,11 @@ Non-inverted entrance shuffle
 Standard item logic applies for most checks. The main additions are:
 
 - Label groups (HC/DP/TR/SW) work the same way
-- Mimic Cave label — marks the entrance as found
+- Entrance labels — marks the entrance as found
+  - There is some logic required to make the entrance turn green
+    - Mimic Cave = Needs Hammer
+    - Kid = Needs Bottle
+    - Sahas = Needs Green Pendant
+    - Bat = Needs Magic Powder
+    - Smith = Requires Titan's Mitts + MoonPearl
 - Pyramid Exit follows same logic as HC South entrance
