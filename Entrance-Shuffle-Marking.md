@@ -2,6 +2,10 @@ The entrance shuffle was built to mimic the ALTTP Community Tracker with a few c
   - For reference here is the ALTTP Community Tracker [Entrance Shuffle Instructions]
 (https://alttprtracker.mfns.dev/instructions.html#entrance)
 
+NOTE: Entrance Shuffle the player needs to mark the map.  There is no autotracking for marking entrances.  
+
+Instructions: On the map, when an entrance is found, the player either needs to click on the entrance to clear it, or mark it with a predefined label.  A connector is used to connect 2 entrances together. 
+
 Map:
 - <img width="867" height="425" alt="image" src="https://github.com/user-attachments/assets/73f7f8bb-397a-4cac-8706-067aa3ec464d" />
 
@@ -103,10 +107,10 @@ Map Pop-up Menu:
 
  - Turtle Rock
    - <img width="189" height="82" alt="image" src="https://github.com/user-attachments/assets/fc2d9d32-2d40-4d65-82d6-35f34ec3e450" />
-   - TR M = Turtle Rock Main Entrance
-   - TR W = Turtle Rock West Entrance 
-   - TR E = Turtle Rock East Entrance (Big Chest)
-   - TR B = Turtle Rock Back Entrance (Laser bridge) 
+   - TR M = Turtle Rock Main Entrance (This acts as a connector to TR W)
+   - TR W = Turtle Rock West Entrance (This acts as a connector to TR M)
+   - TR E = Turtle Rock East Entrance (Big Chest) (This acts as a connector to TR B)
+   - TR B = Turtle Rock Back Entrance (Laser bridge) (This acts as a connector to TR E)
      - The label follows the following logic:
        - Yellow if no cane of samaria 
        - Green if the player has the Cane of Somaria and TR big key
@@ -147,4 +151,11 @@ Map Pop-up Menu:
  - Item
  - Fairy
 
-Add Connector
+Add Connector this will connect 2 enterances together.  For example the Two Brothers house, where the wall needs to be bombed, is connecting 2 entrances together.  Use a connector to connect the entrances. 
+
+<img width="623" height="154" alt="image" src="https://github.com/user-attachments/assets/593a0a4f-0780-4f53-bdf5-e767604d5b0c" />
+
+Setting the connector as One Way, will visually show an arrow on the map 
+
+<img width="307" height="183" alt="image" src="https://github.com/user-attachments/assets/76b39f0c-83c4-4841-b25f-d91410e0a311" />
+
