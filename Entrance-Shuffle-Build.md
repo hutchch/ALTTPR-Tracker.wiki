@@ -18,6 +18,7 @@ Total Time: <u>**36 hours**</u>
 |🟢 Complete| Hide Connector Lines | | | 
 |🟢 Complete| Notes | | |
 |🟢 Complete| View Notes Button | | | 
+|🟡 TESTING| Save and Load the Map | | |
 
 ### Logic
 | Status | Logic build/World  | Notes | Build Time|
@@ -52,6 +53,10 @@ Total Time: <u>**36 hours**</u>
 |🟠 IN PROGRESS| Logic | Page is built, just need to refine documentation | 
 
 <img width="1258" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
+
+Ability to Save and Load a Map:
+ - This will write out a .json file
+ - <img width="362" height="65" alt="image" src="https://github.com/user-attachments/assets/48265527-7a84-46f0-8f96-89482f53ea89" />
 
 Marking Labels:
 
