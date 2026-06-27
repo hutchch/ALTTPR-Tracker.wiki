@@ -1,0 +1,39 @@
+ 
+- <img width="1261" height="673" alt="image" src="https://github.com/user-attachments/assets/518c9956-2c60-4cf8-afd5-821c985aa0df" />
+
+Here's a summary of the current entrance shuffle logic:
+General (both modes)
+Entrance markers turn grey (cleared) automatically when their associated key check is collected 
+— Kid, Smith, Mimic, Bat, Sahas, Spike. 
+Connectors and labels feed into synthetic region/entrance tracking which drives check dot colors.
+Label group connectors — when both labels of a pair are placed on any real entrance markers, they act as a through-dungeon connector:
+
+- HC M + HC W + HC E (any 2 of 3) → all three labeled entrances count as found
+- DP M + DP W + DP E (any 2 of 3) → same
+- TR M + TR W (both) → connector pair
+- TR E + TR B (both) → connector pair
+- SW E + SW W (both) → connector pair
+- SW M alone → unlocks Skull Woods Final Section
+
+Region cascades — finding an entrance in a region grants access to that region's checks:
+
+Any LW entrance found → LW Kakariko area checks become accessible (in inverted, as bunny)
+Mirror + directly found LW Death Mountain entrance → grants DW Death Mountain access
+Upper DDM → cascades down to Lower West/East DDM
+
+Check-specific logic (inverted entrance shuffle)
+
+- Bottle Merchant (65) — green only with any LW entrance connector (kakarikoConnectorFound)
+- Race Minigame (88) — green only with direct connector to Two Brothers House (West)
+- Bumper Cave Ledge (91) — green with connector to Bumper Cave (Top), or connector to Death Mountain Return Cave (West) + mirror; otherwise orange
+- Pyramid Hole (92) — green with connector/label on HC East, HC West, or Agahnim's Tower + Aga2 defeated
+- Water checks (70/74/90/94) — green with flippers + pearl + any lake-area entrance connector
+- Flute Boy Spot (95) — green with shovel + LW access
+- Lake Hylia Island (94) — green with flippers + LW access (moon pearl)
+
+Non-inverted entrance shuffle
+Standard item logic applies for most checks. The main additions are:
+
+- Label groups (HC/DP/TR/SW) work the same way
+- Mimic Cave label — marks the entrance as found
+- Pyramid Exit follows same logic as HC South entrance
