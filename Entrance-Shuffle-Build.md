@@ -24,26 +24,26 @@ Total Time: <u>**36 hours**</u>
 | Status | Logic build/World  | Notes | Build Time|
 |-|--------------------------------|---------------------|-----|
 |🟡 TESTING| Standard/Open Logic | 95-99% complete. Currently testing when I have time | 21 hours | 
-|🔴 Not Started| Map/Compass Logic | | |
-|🔴 Not Started| Map/Compass/Small Key Logic | Logic build along with Key Sanity | | |
+|🟢 Complete| Map/Compass Logic | | |
+|🟠 IN PROGRES| Map/Compass/Small Key Logic | Logic build along with Key Sanity | | |
 |🟠 IN PROGRESS| Key Sanity Logic | Dungeon marking to show correct logic.  Built just need to refine | 2 hours | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Running into a lot of the same issues as inverted without entrance shuffle. | 10 hours | 
-|🔴 Not Started| Inverted World - Map/Compass Logic | | |
-|🔴 Not Started| Inverted World - Map/Compass/Small Key Logic |  | | |
-|🔴 Not Started| Inverted World - Key Sanity Logic | | | 
+|🟠 IN PROGRESS| Inverted World - Map/Compass Logic | | |
+|🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  | | |
+|🟠 IN PROGRES| Inverted World - Key Sanity Logic | | | 
 
 
 ### Testing
 | Status | Item | Notes |
 |-|--------------------------------|-----|
 |🟡 TESTING| Standard/Open World | Manual logic looks good. Need to test several seeds to ensure.   | 
-|🔴 Not Started| Map/Compass | |
-|🔴 Not Started|  Map/Compass/Small Key  | |
-|🔴 Not Started| Key Sanity | Ran a seed, still working on issues | 
+|🟢 Complete| Map/Compass | |
+|🟠 IN PROGRESS|  Map/Compass/Small Key  | |
+|🟠 IN PROGRESS| Key Sanity | Ran a seed, still working on issues | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Ran a seed and worked on logic.  Need to continue testing| 
-|🔴 Not Started| Inverted World - Map/Compass Logic |  |
-|🔴 Not Started| Inverted World - Map/Compass/Small Key Logic |  |
-|🔴 Not Started| Inverted World - Key Sanity Logic | | 
+|🟠 IN PROGRESS| Inverted World - Map/Compass Logic |  |
+|🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  |
+|🟠 IN PROGRESS| Inverted World - Key Sanity Logic | | 
 
 
 ### Documentation
