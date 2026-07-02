@@ -222,3 +222,11 @@ Setting the connector as One Way, will visually show an arrow on the map
 
 <img width="307" height="183" alt="image" src="https://github.com/user-attachments/assets/76b39f0c-83c4-4841-b25f-d91410e0a311" />
 
+***
+
+Checklist
+ - The checklist is a list of all the overworld checks.  
+   - The colors are meaningless, as the entrance could be anywhere
+   - When the player obtains the check, it will grey out
+   - <img width="355" height="900" alt="image" src="https://github.com/user-attachments/assets/a4368335-b776-4111-90d6-141af3fe795f" />
+
