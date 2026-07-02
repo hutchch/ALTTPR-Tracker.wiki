@@ -3,7 +3,7 @@ Many don't understand the amount of time it takes to build a mode into any track
 ---
 This is the current progress for entrance shuffle build 
 
-Total Time: <u>**36 hours**</u>
+Total Time: <u>**40 hours**</u>
 
 
 ### Map
