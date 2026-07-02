@@ -3,7 +3,7 @@ Many don't understand the amount of time it takes to build a mode into any track
 ---
 This is the current progress for entrance shuffle build 
 
-Total Time: <u>**40 hours**</u>
+Total Time: <u>**45 hours**</u>
 
 
 ### Map
@@ -25,8 +25,8 @@ Total Time: <u>**40 hours**</u>
 |-|--------------------------------|---------------------|-----|
 |🟢 Complete| Standard/Open Logic | | 24 hours | 
 |🟢 Complete| Map/Compass Logic | | |
-|🟠 IN PROGRES| Map/Compass/Small Key Logic | Logic build along with Key Sanity | | |
-|🟠 IN PROGRESS| Key Sanity Logic | Dungeon marking to show correct logic.  Built just need to refine | 2 hours | 
+|🟠 IN PROGRES| Map/Compass/Small Key Logic | Logic build along with Key Sanity |  |
+|🟠 IN PROGRESS| Key Sanity Logic | Dungeon marking to show correct logic.  Built just need to refine | 7 hours | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Running into a lot of the same issues as inverted without entrance shuffle. | 10 hours | 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic | | |
 |🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  | | |
@@ -39,7 +39,7 @@ Total Time: <u>**40 hours**</u>
 |🟢 Complete| Standard/Open World | | 
 |🟢 Complete| Map/Compass | |
 |🟠 IN PROGRESS|  Map/Compass/Small Key  | |
-|🟠 IN PROGRESS| Key Sanity | Ran a seed, still working on issues | 
+|🟠 IN PROGRESS| Key Sanity | Tested a couple of seeds.  Almost complete. | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Ran a seed and worked on logic.  Need to continue testing| 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic |  |
 |🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  |
