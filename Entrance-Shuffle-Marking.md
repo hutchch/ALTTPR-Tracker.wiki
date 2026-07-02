@@ -153,32 +153,64 @@ Map Pop-up Menu:
 
 ## Light World Key Locations:
  - Magic Shop
+   - <img width="41" height="37" alt="image" src="https://github.com/user-attachments/assets/c5bacc8b-18a4-439c-a6b8-e73c6add2e3c" />
+   - Requires Mushroom to turn green
  - Sahasrahla 
+   - <img width="48" height="37" alt="image" src="https://github.com/user-attachments/assets/62dc6a00-fcb5-4b9a-becf-ad52c185979a" />
+   - Requires Green Pendant to turn green
  - Sick Kid
+   - <img width="34" height="44" alt="image" src="https://github.com/user-attachments/assets/ee2e8093-86ce-4781-b11f-023aab96e729" />
+   - Requires bottle to turn green
  - Mimic Cave
+   - <img width="48" height="40" alt="image" src="https://github.com/user-attachments/assets/82df8d5b-efe2-4ee2-b9fb-287550f94940" />
+   - Requires Hammer turn green
  - Black Smith
+   - <img width="42" height="40" alt="image" src="https://github.com/user-attachments/assets/ae86d7be-a4b5-457f-8954-df6c77a21624" />
+   - Requires Titan's Mitts to turn green
  - Magic Bat
+   - <img width="37" height="40" alt="image" src="https://github.com/user-attachments/assets/077a9024-f227-4f6b-823d-79eff02a72a9" />
+   - Requires the Powder to turn green
  - Library
+   - <img width="43" height="40" alt="image" src="https://github.com/user-attachments/assets/9446b367-fa7a-4d91-87b3-f552f4d954c3" />
+   - Requires the boots to turn green
  - Dam
+   - <img width="43" height="38" alt="image" src="https://github.com/user-attachments/assets/2c66902b-1a06-4d46-adf0-3c8e1d555105" />
+
 
 ## Dark World Key Locations
  - Big Bomb Shop 
+   - <img width="34" height="31" alt="image" src="https://github.com/user-attachments/assets/40c9b0cb-1918-457d-a777-4b3d0e37b2d1" />
+   - Requires both red crystals to turn green
  - Bumper Cave
+   - <img width="40" height="37" alt="image" src="https://github.com/user-attachments/assets/590785c3-482e-4cfb-a884-146344ac8307" />
+   - This is a connector.  
+     - Ensure you mark the connector points. 
  - Spike Cave
+   - <img width="35" height="32" alt="image" src="https://github.com/user-attachments/assets/79c38245-0744-43bf-99d1-0bddd055fc14" />
+   - Requires Hammer + cape or byrna to turn green
  - Hookshot Cave
 
 
 ## Starting Locations:
  - Links House
+   - <img width="48" height="46" alt="image" src="https://github.com/user-attachments/assets/0d7e0ef6-d828-4818-96fe-464371e2853d" />
  - Sanctuary
+   - <img width="42" height="35" alt="image" src="https://github.com/user-attachments/assets/0514a15f-8afa-426c-83ec-59310bb70e07" />
  - Mountain 
+   - <img width="52" height="46" alt="image" src="https://github.com/user-attachments/assets/2fcb7776-5c46-41d7-8e7c-ac72197e7a6a" />
 
 ## General Key Locations:
  - Rupee Hoard
+   - <img width="27" height="43" alt="image" src="https://github.com/user-attachments/assets/20473d19-5959-489c-80c7-3b9b75722e3d" />
  - Shop
+   - <img width="22" height="43" alt="image" src="https://github.com/user-attachments/assets/e0213b4c-78f9-48ac-b3d2-7be18f9366fc" />
  - Dark Room
+   - <img width="44" height="42" alt="image" src="https://github.com/user-attachments/assets/21202b10-04ee-43fe-a119-703b77e68342" />
  - Item
+   - <img width="35" height="42" alt="image" src="https://github.com/user-attachments/assets/799bdcda-c983-4a3f-b861-c8ee7216d7e4" />
  - Fairy
+   - <img width="31" height="39" alt="image" src="https://github.com/user-attachments/assets/9b968531-c659-4af1-9e0e-8bb90ced1a49" />
+
 
 Add Connector this will connect 2 enterances together.  For example the Two Brothers house, where the wall needs to be bombed, is connecting 2 entrances together.  Use a connector to connect the entrances. 
 
