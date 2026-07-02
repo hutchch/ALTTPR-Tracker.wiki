@@ -38,3 +38,4 @@ Alternative Trackers
  - [EmoTracker](https://github.com/EmoTracker-Community/EmoTracker) (Release is on the right side)
  - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/) (Webpage) 
  - [Stonks Stat Tracker](https://thettracker.vercel.app/) (Webpage) 
+ - [Prize Tracker](https://prize.shortskates.com/) (Webpage)
