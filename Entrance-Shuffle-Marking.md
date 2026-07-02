@@ -3,6 +3,8 @@ The entrance shuffle was built to mimic the ALTTP Community Tracker with a few c
 (https://alttprtracker.mfns.dev/instructions.html#entrance)
 ***
 _NOTE: Entrance Shuffle the player needs to mark the map.  There is no autotracking for marking entrances._
+ - It is up to the player to detirmine if they can defeat an area.  
+ - Colors may be off, I have tried to capture all the logic, but there are instances where I may have missed. 
 ***
 
 ### Entrance Markers
