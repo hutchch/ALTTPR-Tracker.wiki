@@ -60,6 +60,7 @@ For best results here is the launch order that was tested.
 ***
 ## **Logic Reference:**
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
+ - [Entrance Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Logic)
 
 ***
 ## **Troubleshooting:**
