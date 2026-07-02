@@ -1,11 +1,40 @@
 The entrance shuffle was built to mimic the ALTTP Community Tracker with a few changes
   - For reference here is the ALTTP Community Tracker [Entrance Shuffle Instructions]
 (https://alttprtracker.mfns.dev/instructions.html#entrance)
+***
+_NOTE: Entrance Shuffle the player needs to mark the map.  There is no autotracking for marking entrances._
+***
 
-NOTE: Entrance Shuffle the player needs to mark the map.  There is no autotracking for marking entrances.  
+### Entrance Markers
+Each overworld entrance has a dot on the map. By default they're colored based on logic reachability (red = can't reach, clear = can reach). Once you've physically found an entrance in-game, you assign it a label.
 
-Instructions: On the map, when an entrance is found, the player either needs to click on the entrance to clear it, or mark it with a predefined label.  A connector is used to connect 2 entrances together. 
+### Labeling an Entrance
+Click an entrance marker → a popup appears → type the label code (e.g. Kid, Spike, TR M, HC W). This tells the tracker "this entrance leads to that destination."
 
+### Label Codes
+- Single-exit caves: Kid, Smith, Mimic, Bat, Sahas, Spike — named after what's inside
+- Dungeon entrances: EP, DP, ToH, PoD, SP, SW, TT, IP, MM, TR M, TR W, TR E, TR B, GT, HC W, HC E, HC S
+- Other named caves use their short names
+
+### Connector Pairs
+Some labels come in pairs — labeling both sides of a connector unlocks logic for that path:
+
+- TR M + TR W (Turtle Rock main↔west)
+- TR E + TR B (Turtle Rock east↔back)
+
+Once both sides are labeled, the tracker treats them as connected for reachability.
+
+### Clearing an Entrance
+
+Click the marker → check the "Cleared" box. The marker dims/changes appearance. Certain key checks auto-clear their entrance when you collect the item — Kid, Smith, Mimic, Bat, Sahas, and Spike all do this automatically when you mark the check in the checklist.
+
+### Notes
+Click an entrance → there's a notes field for jotting what you found there.
+
+### Save / Load
+Bottom bar has 💾 Save and 📂 Load buttons (entrance shuffle mode only). Saves all labels, connections, cleared state, notes, and check state to a JSON file so you can resume a seed later.
+
+***
 Map:
 - <img width="867" height="425" alt="image" src="https://github.com/user-attachments/assets/73f7f8bb-397a-4cac-8706-067aa3ec464d" />
 
