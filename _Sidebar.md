@@ -30,3 +30,11 @@ Resources
  - [Dark Room Map](https://maplequeensaku.weebly.com/news/a-link-to-the-past-randomizer-dark-room-maps-guide)
  - [Limp_Bagel Prize Tracker](https://prize.shortskates.com/)
  - [DDRKirby's ALTTPR Compendium](https://alttpr.ddrkirby.com/)
+
+Alternative Trackers
+ - [HoellTracker](https://github.com/lordhoell/HoellTracker) (The Man/The Legend - Release is on the right side)
+ - [PopTracker](https://poptracker.github.io/) (Release is on the right side)
+ - [OpenTracker](https://github.com/trippsc2/OpenTracker/) (Release is on the right side) 
+ - [EmoTracker](https://github.com/EmoTracker-Community/EmoTracker) (Release is on the right side)
+ - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/) (Webpage) 
+ - [Stonks Stat Tracker](https://thettracker.vercel.app/) (Webpage) 
