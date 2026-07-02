@@ -32,7 +32,7 @@ Resources
  - [DDRKirby's ALTTPR Compendium](https://alttpr.ddrkirby.com/)
 
 Alternative Trackers
- - [HoellTracker](https://github.com/lordhoell/HoellTracker) (The Man/The Legend - Release is on the right side)
+ - [HoellTracker](https://github.com/lordhoell/HoellTracker) (Release is on the right side)
  - [PopTracker](https://poptracker.github.io/) (Release is on the right side)
  - [OpenTracker](https://github.com/trippsc2/OpenTracker/) (Release is on the right side) 
  - [EmoTracker](https://github.com/EmoTracker-Community/EmoTracker) (Release is on the right side)
