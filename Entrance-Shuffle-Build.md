@@ -23,7 +23,7 @@ Total Time: <u>**36 hours**</u>
 ### Logic
 | Status | Logic build/World  | Notes | Build Time|
 |-|--------------------------------|---------------------|-----|
-|🟡 TESTING| Standard/Open Logic | 95-99% complete. Currently testing when I have time | 21 hours | 
+|🟢 Complete| Standard/Open Logic | | 24 hours | 
 |🟢 Complete| Map/Compass Logic | | |
 |🟠 IN PROGRES| Map/Compass/Small Key Logic | Logic build along with Key Sanity | | |
 |🟠 IN PROGRESS| Key Sanity Logic | Dungeon marking to show correct logic.  Built just need to refine | 2 hours | 
