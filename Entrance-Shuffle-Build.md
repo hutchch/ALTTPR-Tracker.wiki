@@ -49,7 +49,7 @@ Total Time: <u>**40 hours**</u>
 ### Documentation
 | Status | Item | Notes |
 |-|--------------------------------|-----|
-|🟠 IN PROGRESS| Marking | Page is built, just need to refine documentation | 
+|🟢 Complete| Marking |  | 
 |🟠 IN PROGRESS| Logic | Page is built, just need to refine documentation | 
 
 <img width="1258" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
