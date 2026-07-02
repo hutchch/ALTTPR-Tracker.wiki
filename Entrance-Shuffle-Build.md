@@ -36,7 +36,7 @@ Total Time: <u>**40 hours**</u>
 ### Testing
 | Status | Item | Notes |
 |-|--------------------------------|-----|
-|🟡 TESTING| Standard/Open World | Manual logic looks good. Need to test several seeds to ensure.   | 
+|🟢 Complete| Standard/Open World | | 
 |🟢 Complete| Map/Compass | |
 |🟠 IN PROGRESS|  Map/Compass/Small Key  | |
 |🟠 IN PROGRESS| Key Sanity | Ran a seed, still working on issues | 
