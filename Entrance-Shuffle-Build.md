@@ -18,7 +18,7 @@ Total Time: <u>**48 hours**</u>
 |🟢 Complete| Hide Connector Lines | | | 
 |🟢 Complete| Notes | | |
 |🟢 Complete| View Notes Button | | | 
-|🟡 TESTING| Save and Load the Map | | |
+|🟢 Complete| Save and Load the Map | | |
 
 ### Logic
 | Status | Logic build/World  | Notes | Build Time|
