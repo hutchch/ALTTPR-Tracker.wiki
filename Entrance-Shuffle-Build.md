@@ -53,6 +53,7 @@ Total Time: <u>**52 hours**</u>
 |🟠 IN PROGRESS| Logic | Page is built, just need to refine documentation | 
 
 <img width="1258" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
+<img width="1711" height="955" alt="image" src="https://github.com/user-attachments/assets/06bf47eb-ac22-4c36-b298-ae5eff0509f6" />
 
 Ability to Save and Load a Map:
  - This will write out a .json file
