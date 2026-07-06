@@ -13,6 +13,12 @@ Right Click the medallions to mark for Misery Mire or Turtle Rock
 There is also a “BOTH” option if the same medallion opens both dungeons. 
  - <img width="92" height="98" alt="image" src="https://github.com/user-attachments/assets/feb96310-835a-40d4-bf76-095d63e42396" />
 
+
+Right-click Bombos, Ether, or Quake on the item tracker to assign it to MM, TR, or BOTH
+- The dungeon shows red until the assigned medallion is obtained
+- If all three medallions are obtained, assignment doesn't matter
+- If unassigned (no label), dungeon stays red until assigned
+
 ### Map tracker:
 The map will automatically clear the check when they are obtained.
  - <img width="364" height="124" alt="image" src="https://github.com/user-attachments/assets/ae314b15-7c0c-4392-9e5a-8ab0c044df2e" />
