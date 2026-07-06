@@ -12,7 +12,7 @@ Tracker Installation
 
 Using the Tracker
  - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
- - [Marking (All Modes)](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
+ - [Marking ](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
