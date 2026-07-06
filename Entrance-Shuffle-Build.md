@@ -30,7 +30,7 @@ Total Time: <u>**62 hours**</u>
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Most issues are resolved.  Just need to fine tune. | 14 hours | 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic | | |
 |🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  | | |
-|🟠 IN PROGRES| Inverted World - Key Sanity Logic | | | 
+|🟠 IN PROGRESS| Inverted World - Key Sanity Logic | | | 
 
 
 ### Testing
@@ -39,7 +39,7 @@ Total Time: <u>**62 hours**</u>
 |🟢 Complete| Standard/Open World | | 
 |🟢 Complete| Map/Compass | |
 |🟢 Complete| Map/Compass/Small Key | |
-|🟢 Complete| Key Sanity | Finally done | 
+|🟠 IN PROGRESS| Key Sanity | Finding small issues. Not complete yet | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Currently testing| 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic |  |
 |🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  |
