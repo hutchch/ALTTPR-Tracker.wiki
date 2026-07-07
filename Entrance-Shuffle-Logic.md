@@ -44,4 +44,23 @@ Standard item logic applies for most checks. The main additions are:
     - Smith = Requires Titan's Mitts + MoonPearl
 - Pyramid Exit follows same logic as HC South entrance
 
-- [Dungeon Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference#dungeons-entrance-shuffle)
+---
+[Dungeon Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference#dungeons-entrance-shuffle)
+### Dungeons (Entrance Shuffle)
+
+| Dungeon | Green Requirements | Notes |
+|---------|----------|--------|
+| **EP** | Lamp (+ Bow non-Enemizer) | |
+| **DP** | Boots + Glove + Lamp/Firerod | Will Show on "DP N" Label|
+| **TOH** | Lamp or Firerod | |
+| **CT/Aga1** | Lamp + Sword OR Hammer | + 2 small keys KS/MCK |
+| **POD** | Hammer + Lamp + Bow | |
+| **SP** | Flippers + Hookshot + Hammer |  |
+| **SW** | Firerod (+ Sword) | Will show on "SW" Label |
+| **TT** |  Hammer | |
+| **IP** | Bombos/Firerod + Hammer + Hookshot + Glove | 2 keys OR 1 key+Somaria (KS/MCK) |
+| **MM** | Boots/Hookshot + Somaria + Lamp | |
+| **TR** | Somaria + Sword + Firerod + Lamp | Will show on "TR B" Label |
+| **GT/Ganon** | | Usually in a dropdown |
+
+---
