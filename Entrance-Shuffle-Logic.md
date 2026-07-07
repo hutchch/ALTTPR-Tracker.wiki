@@ -43,3 +43,5 @@ Standard item logic applies for most checks. The main additions are:
     - Bat = Needs Magic Powder
     - Smith = Requires Titan's Mitts + MoonPearl
 - Pyramid Exit follows same logic as HC South entrance
+
+- [Dungeon Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference#dungeons-entrance-shuffle)
