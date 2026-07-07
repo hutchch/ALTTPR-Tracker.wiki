@@ -23,9 +23,9 @@ Total Time: <u>**65.5 hours**</u>
 ### Logic
 | Status | Logic build/World  | Notes | Build Time|
 |-|--------------------------------|---------------------|-----|
-|🟢 Complete| Standard/Open Logic | | 24 hours | 
-|🟢 Complete| Map/Compass Logic | | |
-|🟢 Complete| Map/Compass/Small Key Logic | Logic build along with Key Sanity |  |
+|🟠 IN PROGRESS| Standard/Open Logic | | 24 hours | 
+|🟢 Complete| Map/Compass Logic | | Logic is done, relying on Standard/Open |
+|🟢 Complete| Map/Compass/Small Key Logic | Logic is done, relying on Key Sanity |  |
 |🟠 IN PROGRESS| Key Sanity Logic | Still need to refine - Found a lot of issues | 23.5 hours | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Most issues are resolved.  Just need to fine tune. | 14 hours | 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic | | |
@@ -36,9 +36,7 @@ Total Time: <u>**65.5 hours**</u>
 ### Testing
 | Status | Item | Notes |
 |-|--------------------------------|-----|
-|🟢 Complete| Standard/Open World | | 
-|🟢 Complete| Map/Compass | |
-|🟢 Complete| Map/Compass/Small Key | |
+|🟠 IN PROGRESS| Standard/Open World | Finding small issues. Not complete yet | 
 |🟠 IN PROGRESS| Key Sanity | Finding small issues. Not complete yet | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Currently testing| 
 |🟠 IN PROGRESS| Inverted World - Map/Compass Logic |  |
