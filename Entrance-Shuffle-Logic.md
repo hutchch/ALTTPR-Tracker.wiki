@@ -1,5 +1,5 @@
  
-- <img width="1097" height="687" alt="image" src="https://github.com/user-attachments/assets/7b6657c7-fddc-4597-8afc-994064f474cf" />
+- <img width="1097" height="487" alt="image" src="https://github.com/user-attachments/assets/7b6657c7-fddc-4597-8afc-994064f474cf" />
 
 Here's a summary of the current entrance shuffle logic:
 
