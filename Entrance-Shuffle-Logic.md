@@ -1,5 +1,6 @@
  
 - <img width="997" height="510" alt="image" src="https://github.com/user-attachments/assets/7b6657c7-fddc-4597-8afc-994064f474cf" />
+- It is up to the player to mark the entrances.  See [Entrance Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking)
 
 Here's a summary of the current entrance shuffle logic:
 
