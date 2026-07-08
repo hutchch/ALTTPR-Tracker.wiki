@@ -21,9 +21,13 @@ Entrances are shuffled and the option to track entrances is enabled on the Light
 Example: You enter Blind's Hideout and discover it links to Eastern Palace. You can then follow these steps to track the link:
 
 - Right click "Blind's Hideout" from the map
+  - <img width="152" height="57" alt="image" src="https://github.com/user-attachments/assets/6bd638e0-362c-4987-b501-1b60427def21" />
 - Click on Connector button
+  - <img width="147" height="82" alt="image" src="https://github.com/user-attachments/assets/796ad578-37c8-49cd-82b7-60a7aa70b0ff" />
 - Click on the destination in this example "Eastern Palace Entrance"
 - The link is now created, and visually shown on the map
+  - <img width="612" height="80" alt="image" src="https://github.com/user-attachments/assets/e8458162-9b06-43d8-9442-fe487028b111" />
+
 
 ### Entrance Markers
 Each overworld entrance has a dot on the map. By default they're colored based on logic reachability (red = can't reach, clear = can reach). Once you've physically found an entrance in-game, you assign it a label.
