@@ -11,6 +11,20 @@ _NOTE: Entrance Shuffle the player needs to mark the map.  There is no autotrack
    - Red not accessible
 ***
 
+### Entrance Shuffle Settings
+Entrance shuffle adds the option of tracking how overworld entrances (and their underworld/interior counterparts) are linked. You can link entrances a variety of ways and you have the option to quickly mark entrances as junk, dark caves or even add "pins" to the location to help you remember to revisit the location later.
+
+Learn about the randomizer's entrance shuffle options under the Entrance Shuffle section of [alttpr.com/en/options](https://alttpr.com/en/options)
+
+Entrances are shuffled and the option to track entrances is enabled on the Light World and Dark World maps. Rigth Click the Map icon to toggle to tracking entrances, a menu will appear. Tap on the appropriate link text, then select the link you would like to create.
+
+Example: You enter Blind's Hideout and discover it links to Eastern Palace. You can then follow these steps to track the link:
+
+- Right click "Blind's Hideout" from the map
+- Click on Connector button
+- Click on the destination in this example "Eastern Palace Entrance"
+- The link is now created, and visually shown on the map
+
 ### Entrance Markers
 Each overworld entrance has a dot on the map. By default they're colored based on logic reachability (red = can't reach, clear = can reach). Once you've physically found an entrance in-game, you assign it a label.
 
