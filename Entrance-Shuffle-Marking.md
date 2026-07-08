@@ -205,36 +205,43 @@ Map Pop-up Menu:
    - <img width="41" height="37" alt="image" src="https://github.com/user-attachments/assets/c5bacc8b-18a4-439c-a6b8-e73c6add2e3c" />
    - Requires Mushroom to turn green
    - <img width="353" height="248" alt="image" src="https://github.com/user-attachments/assets/7f4510fb-fe20-4f15-a2a8-0e481f055aff" />
+   - When the check is cleared it will clear the Green square and leave the Label above the entrance. - IN-PROGRESS
 
  ### Sahasrahla 
    - <img width="48" height="37" alt="image" src="https://github.com/user-attachments/assets/62dc6a00-fcb5-4b9a-becf-ad52c185979a" />
    - Requires Green Pendant to turn green
    - <img width="329" height="242" alt="image" src="https://github.com/user-attachments/assets/76d94a9a-2a0f-4ac5-8eb3-8a0394751003" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  - Sick Kid
    - <img width="34" height="44" alt="image" src="https://github.com/user-attachments/assets/ee2e8093-86ce-4781-b11f-023aab96e729" />
    - Requires bottle to turn green
    - <img width="334" height="244" alt="image" src="https://github.com/user-attachments/assets/d9fa6130-a1a8-44cb-8bed-4b24e2657987" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  ### Mimic Cave
    - <img width="48" height="40" alt="image" src="https://github.com/user-attachments/assets/82df8d5b-efe2-4ee2-b9fb-287550f94940" />
    - Requires Hammer turn green
    - <img width="358" height="252" alt="image" src="https://github.com/user-attachments/assets/b323abb7-b610-4fcc-870a-3c7bf3673324" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
  
  ### Black Smith
    - <img width="42" height="40" alt="image" src="https://github.com/user-attachments/assets/ae86d7be-a4b5-457f-8954-df6c77a21624" />
    - Requires Titan's Mitts to turn green
    - <img width="329" height="237" alt="image" src="https://github.com/user-attachments/assets/d1b0bcf4-587d-4202-bf9d-259e93da932c" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  ### Magic Bat
    - <img width="37" height="40" alt="image" src="https://github.com/user-attachments/assets/077a9024-f227-4f6b-823d-79eff02a72a9" />
    - Requires the Powder to turn green
    - <img width="358" height="250" alt="image" src="https://github.com/user-attachments/assets/2726a756-8124-45c1-8cf9-22ac40f7b000" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  ### Library
    - <img width="43" height="40" alt="image" src="https://github.com/user-attachments/assets/9446b367-fa7a-4d91-87b3-f552f4d954c3" />
    - Requires the boots to turn green
    - <img width="347" height="247" alt="image" src="https://github.com/user-attachments/assets/aacbd440-1f69-4808-8c8b-8c9752afd0e0" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  ### Dam
    - <img width="43" height="38" alt="image" src="https://github.com/user-attachments/assets/2c66902b-1a06-4d46-adf0-3c8e1d555105" />
@@ -263,6 +270,7 @@ Map Pop-up Menu:
    - Requires Hammer + cape or byrna to turn green
    - <img width="368" height="268" alt="image" src="https://github.com/user-attachments/assets/78f1dbdf-178d-48c6-b3b5-9ebb65cbcd71" />
    - <img width="351" height="253" alt="image" src="https://github.com/user-attachments/assets/02a36aee-de13-41a0-b961-0811ca3d05fe" />
+   - When the check is cleared it will clear the entrance off the map. - IN-PROGRESS
 
  ### Hookshot Cave
    - <img width="75" height="59" alt="image" src="https://github.com/user-attachments/assets/d0f211a4-cc0c-4ba1-abc6-6ec6d10acfa3" />
