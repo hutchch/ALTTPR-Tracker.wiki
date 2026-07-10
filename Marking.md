@@ -1,5 +1,5 @@
 ### Dungeon Prize Marking 
-Click on the crystal to cycle through the various dungeon prizes.  Since the most common is the Crystal, initially all dungeons are marked as the crystal so the user only needs to focus on the pendant and the red crystal markings
+Click on the crystal on the ItemTracker window to cycle through the various dungeon prizes.  Since the most common is the Crystal, initially all dungeons are marked as the crystal so the user only needs to focus on the pendant and the red crystal markings
 
 <img width="245" height="106" alt="image" src="https://github.com/user-attachments/assets/2d5ccfa4-11c1-4c84-bef7-5b6db4faeb90" />
 
@@ -8,7 +8,7 @@ For manual use, the prize can be right clicked to show obtained. Right click the
 <img width="111" height="132" alt="image" src="https://github.com/user-attachments/assets/d0bda0ed-1af8-4560-adab-159bf0d74db8" />
 
 ### Medallion Marking
-Right Click the medallions to mark for Misery Mire or Turtle Rock
+Right Click the medallions on the ItemTracker window to mark for Misery Mire or Turtle Rock
  - <img width="334" height="131" alt="image" src="https://github.com/user-attachments/assets/0ca50357-9260-4a74-a62d-2dd0f5c4a209" />
 There is also a “BOTH” option if the same medallion opens both dungeons. 
  - <img width="92" height="98" alt="image" src="https://github.com/user-attachments/assets/feb96310-835a-40d4-bf76-095d63e42396" />
