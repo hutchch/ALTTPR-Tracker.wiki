@@ -83,9 +83,13 @@ Feature was introduced in v1.1.13
    - The outside box will change colors based on the "Dungeon Complete" setting 
    - <img width="57" height="89" alt="image" src="https://github.com/user-attachments/assets/2861fe2d-9f4e-45af-879b-5d30e9e72d68" />
 
-
-
 ### DUNGEON ITEMS
  - <img width="263" height="75" alt="image" src="https://github.com/user-attachments/assets/9286c34e-7bc0-4dda-ab3d-55f6bf98a480" />
  - User can chose to remove items from the Broadcast view.  
    - Uncheck the items to hide them
+
+### ITEM SOUNDS (v1.1.14)
+ - New with v1.1.14 option for Item Sounds
+ - <img width="280" height="40" alt="image" src="https://github.com/user-attachments/assets/e8150c9c-fe44-4094-ac32-456f95efa63a" />
+ - Each Item can have a sound added to it
+ - <img width="661" height="1367" alt="image" src="https://github.com/user-attachments/assets/3eddde0a-83d1-4ec0-af9a-5bff02d4cc32" />
