@@ -63,7 +63,7 @@ Map:
 - <img width="867" height="425" alt="image" src="https://github.com/user-attachments/assets/73f7f8bb-397a-4cac-8706-067aa3ec464d" />
 
 Map Pop-up Menu:
-- <img width="618" height="356" alt="image" src="https://github.com/user-attachments/assets/14ad1d62-13aa-4e06-9d4a-52e31c69144b" />
+- <img width="613" height="355" alt="image" src="https://github.com/user-attachments/assets/14475c4a-8fa8-43e1-9860-a1044469e2d2" />
 
 ***
 ## Light World Dungeons:
