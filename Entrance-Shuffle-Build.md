@@ -24,7 +24,7 @@ Total Time: <u>**79.5 hours**</u>
 | Status | Logic build/World  | Notes | Build Time|
 |-|--------------------------------|---------------------|-----|
 |🟠 IN PROGRESS| Standard/Open Logic | | 35 hours | 
-|🟢 Complete| Map/Compass Logic | | Logic is done, relying on Standard/Open |
+|🟢 Complete| Map/Compass Logic | Logic is done, relying on Standard/Open | |
 |🟢 Complete| Map/Compass/Small Key Logic | Logic is done, relying on Key Sanity |  |
 |🟢 Complete| Key Sanity Logic | Logic is complete | 26.5 hours | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Most issues are resolved.  | 14 hours | 
