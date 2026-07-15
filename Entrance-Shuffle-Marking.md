@@ -44,7 +44,7 @@ Click an entrance marker → a popup appears → type the label code (e.g. Kid, 
 Some labels come in pairs — labeling both sides of a connector unlocks logic for that path:
 
 - TR M + TR W (Turtle Rock main↔west)
-- TR E + TR B (Turtle Rock east↔back)
+- TR E + TR (Turtle Rock east↔back)
 
 Once both sides are labeled, the tracker treats them as connected for reachability.
 
@@ -63,7 +63,7 @@ Map:
 - <img width="867" height="425" alt="image" src="https://github.com/user-attachments/assets/73f7f8bb-397a-4cac-8706-067aa3ec464d" />
 
 Map Pop-up Menu:
-- <img width="619" height="343" alt="image" src="https://github.com/user-attachments/assets/aeeceab2-48ed-4c55-a9a5-7b37bdaadf63" />
+- <img width="618" height="356" alt="image" src="https://github.com/user-attachments/assets/14ad1d62-13aa-4e06-9d4a-52e31c69144b" />
 
 ***
 ## Light World Dungeons:
@@ -95,7 +95,7 @@ Map Pop-up Menu:
        - Green if the player has the lamp (also bow if non-enemizer)
 
  ### Desert Palace
-   - <img width="103" height="121" alt="image" src="https://github.com/user-attachments/assets/35730d40-20f5-482e-b482-ea3bb86adcda" />
+   - <img width="115" height="78" alt="image" src="https://github.com/user-attachments/assets/78b36c45-01fd-49c4-9c24-d533978e9ce9" />
    - Desert Palace Entrance Marking
      - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the dungeon and exit through the various doors.
      - DP M
@@ -104,8 +104,8 @@ Map Pop-up Menu:
        - <img width="378" height="251" alt="image" src="https://github.com/user-attachments/assets/9fe5f3bb-6086-4392-8877-dfb57a33e6dd" />
      - DP E
        - <img width="355" height="230" alt="image" src="https://github.com/user-attachments/assets/07e43fba-987d-4b1f-a118-07edee793be9" />
-     - DP N = This is the Desert Palace North
-       - <img width="380" height="261" alt="image" src="https://github.com/user-attachments/assets/038f3cde-07ab-4b31-8b22-a03a2819818c" />
+     - DP = This is the Desert Palace North
+       - <img width="28" height="43" alt="image" src="https://github.com/user-attachments/assets/308bafcb-645a-4d7f-a6b8-9210f2a6a794" />
        - This is the back of desert.  Where the boss is
        - The label follows the following logic:
          - Yellow if no DP Big key + lamp or firerod
@@ -178,7 +178,7 @@ Map Pop-up Menu:
        - Green if the player has the (hookshot or boots) + lamp + cane of somaria
 
  ### Turtle Rock
-   - <img width="189" height="82" alt="image" src="https://github.com/user-attachments/assets/fc2d9d32-2d40-4d65-82d6-35f34ec3e450" />
+   - <img width="158" height="69" alt="image" src="https://github.com/user-attachments/assets/c4945b95-02dd-4f5f-8bf1-66a739aa7f48" />
    - TR M = Turtle Rock Main Entrance (This acts as a connector to TR W)
      - <img width="558" height="365" alt="image" src="https://github.com/user-attachments/assets/314d1097-d654-4b94-b458-40589684e367" />
    - TR W = Turtle Rock West Entrance (This acts as a connector to TR M)
@@ -186,10 +186,10 @@ Map Pop-up Menu:
      - This is typically where the laser eyes are.
    - TR E = Turtle Rock East Entrance (Big Chest) (This acts as a connector to TR B)
      - <img width="404" height="345" alt="image" src="https://github.com/user-attachments/assets/c4838e9a-49f9-4dcf-8ef6-79faadc4acf4" />
-   - TR B = Turtle Rock Back Entrance (Laser bridge) (This acts as a connector to TR E)
-     - <img width="542" height="356" alt="image" src="https://github.com/user-attachments/assets/508654bb-9c04-4b47-b819-9c09d1d0f3ce" />
+   - TR = Turtle Rock Back Entrance (Laser bridge) (This acts as a connector to TR E)
+     - <img width="48" height="43" alt="image" src="https://github.com/user-attachments/assets/d36b865b-48ef-4130-886d-93cbb331ba7e" />
      - The label follows the following logic:
-       - Yellow if no cane of samaria 
+       - Yellow if no cane of samaria, and no big key 
        - Green if the player has the Cane of Somaria and TR big key
 
  ### Ganon's Tower
