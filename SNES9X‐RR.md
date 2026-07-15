@@ -24,6 +24,10 @@ Launch the executable - you may get the following:
 - Select the More info option and run anyways
 - <img width="377" height="351" alt="image" src="https://github.com/user-attachments/assets/0f143f10-8300-4f92-88ce-c3e319b26ff7" />
 
+May need to install DirectX 
+- <img width="505" height="367" alt="image" src="https://github.com/user-attachments/assets/0acd7cae-9a3f-40b6-8caf-3658738b5c33" />
+- Follow the directions https://www.microsoft.com/en-us/download/details.aspx?id=35
+
 ### SNI
 Websocket Install
 Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases)
