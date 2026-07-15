@@ -1,4 +1,4 @@
-Many don't understand the amount of time it takes to build a mode into any tracker.  I decided to share the build process with the entrance shuffle.  I expect it will be 50+ hours of build and testing time.  This page will track the progress to release.
+Many don't understand the amount of time it takes to build a mode into any tracker.  I decided to share the build process with the entrance shuffle.  I expect it will be 80+ hours of build and testing time.  This page will track the progress to release.
 
 ---
 This is the current progress for entrance shuffle build 
@@ -28,8 +28,8 @@ Total Time: <u>**79.5 hours**</u>
 |🟢 Complete| Map/Compass/Small Key Logic | Logic is done, relying on Key Sanity |  |
 |🟠 IN PROGRESS| Key Sanity Logic | Still need to refine  | 26.5 hours | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Most issues are resolved.  Just need to fine tune. | 14 hours | 
-|🟠 IN PROGRESS| Inverted World - Map/Compass Logic | | |
-|🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  | | |
+|🟢 Complete| Inverted World - Map/Compass Logic | | |
+|🟢 Complete| Inverted World - Map/Compass/Small Key Logic |  | | |
 |🟠 IN PROGRESS| Inverted World - Key Sanity Logic | | | 
 
 
@@ -39,8 +39,8 @@ Total Time: <u>**79.5 hours**</u>
 |🟢 Complete| Standard/Open World |  | 
 |🟠 IN PROGRESS| Key Sanity | Finding small issues. Not complete yet | 
 |🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Currently testing| 
-|🟠 IN PROGRESS| Inverted World - Map/Compass Logic |  |
-|🟠 IN PROGRESS| Inverted World - Map/Compass/Small Key Logic |  |
+|🟢 Complete| Inverted World - Map/Compass Logic |  |
+|🟢 Complete| Inverted World - Map/Compass/Small Key Logic |  |
 |🟠 IN PROGRESS| Inverted World - Key Sanity Logic | | 
 
 
@@ -48,7 +48,7 @@ Total Time: <u>**79.5 hours**</u>
 | Status | Item | Notes |
 |-|--------------------------------|-----|
 |🟢 Complete| Marking |  | 
-|🟠 IN PROGRESS| Logic | Page is built, just need to refine documentation | 
+|🟢 Complete| Logic | Page is built, just need to refine documentation | 
 
 <img width="1158" height="675" alt="image" src="https://github.com/user-attachments/assets/b1ddcf10-0d30-4add-a3ce-abc0fa5635bf" />
 <img width="1211" height="655" alt="image" src="https://github.com/user-attachments/assets/06bf47eb-ac22-4c36-b298-ae5eff0509f6" />
@@ -59,7 +59,7 @@ Ability to Save and Load a Map:
 
 Marking Labels:
 
-<img width="623" height="365" alt="image" src="https://github.com/user-attachments/assets/afec7871-6d78-480a-9f01-2f1f4357d36e" />
+<img width="613" height="355" alt="image" src="https://github.com/user-attachments/assets/2e0f4d3c-56eb-4846-a4ca-d445f5b5f341" />
 
 Added a checklist for the overworld checks:
  - These are autotracked as well as clickable.
