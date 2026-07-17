@@ -3,7 +3,7 @@ Many don't understand the amount of time it takes to build a mode into any track
 ---
 This is the current progress for entrance shuffle build 
 
-Total Time: <u>**82.5 hours**</u>
+Total Time: <u>**85.5 hours**</u>
 
 
 ### Map
@@ -23,11 +23,11 @@ Total Time: <u>**82.5 hours**</u>
 ### Logic
 | Status | Logic build/World  | Notes | Build Time|
 |-|--------------------------------|---------------------|-----|
-|🟠 IN PROGRESS| Standard/Open Logic | | 38 hours | 
+|🟠 IN PROGRESS| Standard/Open Logic | | 41 hours | 
 |🟢 Complete| Map/Compass Logic | Logic is done, relying on Standard/Open | |
 |🟢 Complete| Map/Compass/Small Key Logic | Logic is done, relying on Key Sanity |  |
 |🟢 Complete| Key Sanity Logic | Logic is complete | 26.5 hours | 
-|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Most issues are resolved.  | 14 hours | 
+|🟢 Complete| Inverted World - Standard/Open Logic | Will test more in next version | 14 hours | 
 |🟢 Complete| Inverted World - Map/Compass Logic | | |
 |🟢 Complete| Inverted World - Map/Compass/Small Key Logic |  | | |
 |🟢 Complete| Inverted World - Key Sanity Logic | | | 
