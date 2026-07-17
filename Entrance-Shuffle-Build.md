@@ -38,7 +38,7 @@ Total Time: <u>**85.5 hours**</u>
 |-|--------------------------------|-----|
 |🟠 IN PROGRESS| Standard/Open World | Really close.  May release this weekend | 
 |🟢 Complete| Key Sanity | Finding small issues. Not complete yet | 
-|🟠 IN PROGRESS| Inverted World - Standard/Open Logic | Currently testing| 
+|🟢 Complete| Inverted World - Standard/Open Logic | Will work on this in next version| 
 |🟢 Complete| Inverted World - Map/Compass Logic |  |
 |🟢 Complete| Inverted World - Map/Compass/Small Key Logic |  |
 |🟢 Complete| Inverted World - Key Sanity Logic | | 
