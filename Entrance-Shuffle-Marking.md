@@ -40,13 +40,6 @@ Click an entrance marker → a popup appears → type the label code (e.g. Kid, 
 - Dungeon entrances: EP, DP, ToH, PoD, SP, SW, TT, IP, MM, TR M, TR W, TR E, TR B, GT, HC W, HC E, HC S
 - Other named caves use their short names
 
-### Connector Pairs
-Some labels come in pairs — labeling both sides of a connector unlocks logic for that path:
-
-- TR M + TR W (Turtle Rock main↔west)
-- TR E + TR (Turtle Rock east↔back)
-
-Once both sides are labeled, the tracker treats them as connected for reachability.
 
 ### Clearing an Entrance
 
