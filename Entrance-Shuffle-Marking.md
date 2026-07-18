@@ -179,12 +179,12 @@ Map Pop-up Menu:
 
  ### Turtle Rock
    - <img width="158" height="69" alt="image" src="https://github.com/user-attachments/assets/c4945b95-02dd-4f5f-8bf1-66a739aa7f48" />
-   - TR M = Turtle Rock Main Entrance (This acts as a connector to TR W)
+   - TR M = Turtle Rock Main Entrance (This acts as a connector to TR W and TR)
      - <img width="558" height="365" alt="image" src="https://github.com/user-attachments/assets/314d1097-d654-4b94-b458-40589684e367" />
-   - TR W = Turtle Rock West Entrance (This acts as a connector to TR M)
+   - TR W = Turtle Rock West Entrance (This acts as a connector to TR M and TR)
      - <img width="453" height="345" alt="image" src="https://github.com/user-attachments/assets/501c27b4-e89b-4038-ace4-6b4e2f85c373" />
      - This is typically where the laser eyes are.
-   - TR E = Turtle Rock East Entrance (Big Chest) (This acts as a connector to TR B)
+   - TR E = Turtle Rock East Entrance (Big Chest) (This acts as a connector to TR, TR W and TR E)
      - <img width="404" height="345" alt="image" src="https://github.com/user-attachments/assets/c4838e9a-49f9-4dcf-8ef6-79faadc4acf4" />
    - TR = Turtle Rock Back Entrance (Laser bridge) (This acts as a connector to TR E)
      - <img width="48" height="43" alt="image" src="https://github.com/user-attachments/assets/d36b865b-48ef-4130-886d-93cbb331ba7e" />
