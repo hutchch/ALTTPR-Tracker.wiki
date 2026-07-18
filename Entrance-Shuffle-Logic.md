@@ -11,8 +11,7 @@ General (both modes)
  - Label group connectors — when both labels of a pair are placed on any real entrance markers, they act as a through-dungeon connector:
    - HC M + HC W + HC E (any 2 of 3) → all three labeled entrances count as found
    - DP M + DP W + DP E (any 2 of 3) → same
-   - TR M + TR W (both) → connector pair
-   - TR E + TR B (both) → connector pair
+   - Any TR Label
    - SW E + SW W (both) → connector pair
    - SW M alone → unlocks Skull Woods Final Section
 
@@ -61,7 +60,7 @@ Standard item logic applies for most checks. The main additions are:
 | **TT** |  Hammer | |
 | **IP** | Bombos/Firerod + Hammer + Hookshot + Glove | 2 keys OR 1 key+Somaria (KS/MCK) |
 | **MM** | Boots/Hookshot + Somaria + Lamp | |
-| **TR** | Somaria + Sword + Firerod + Lamp | Will show on "TR B" Label |
+| **TR** | Somaria + Sword + Firerod + Lamp | Will show on "TR" Label |
 | **GT/Ganon** | | Usually in a dropdown |
 
 ---
