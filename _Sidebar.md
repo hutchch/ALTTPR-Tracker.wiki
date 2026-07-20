@@ -23,6 +23,7 @@ Logic
  - [Entrance Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Logic)
 
 Troubleshooting
+ - [Download gives a Warning](https://github.com/hutchch/ALTTPR-Tracker/wiki/GitHub-download-Fails)
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
 Resources
