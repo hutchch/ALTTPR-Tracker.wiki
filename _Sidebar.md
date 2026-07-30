@@ -17,6 +17,7 @@ Using the Tracker
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
+ - [OpenAPI](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
 
 Logic
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
