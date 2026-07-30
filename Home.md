@@ -56,6 +56,7 @@ For best results here is the launch order that was tested.
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
+ - [OpenAPI](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
 
 ***
 ## **Logic Reference:**
