@@ -2,7 +2,7 @@
 
 ## User Guide
 
-Version 1.0.2 **
+Version 1.0.2 
 
 _A Link to the Past Randomizer — Auto-Tracking Tool_
 
