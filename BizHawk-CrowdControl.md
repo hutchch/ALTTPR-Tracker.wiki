@@ -47,7 +47,7 @@ For ease, Create a Shortcut
      - <img width="158" height="195" alt="image" src="https://github.com/user-attachments/assets/9928f9f5-b41e-4078-9a14-1d479430600d" />
 
 Launch CrowdControl, 
-- <img width="1226" height="742" alt="image" src="https://github.com/user-attachments/assets/dcd6ea6b-683f-49a8-95a5-f9cdeefc4fed" />
+- <img width="1026" height="742" alt="image" src="https://github.com/user-attachments/assets/dcd6ea6b-683f-49a8-95a5-f9cdeefc4fed" />
 - Configure Setting
 - Select the ROM
 - Launch Game
