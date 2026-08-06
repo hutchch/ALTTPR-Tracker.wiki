@@ -15,8 +15,7 @@ The body is a flex column. The top region is the broadcast container
 (items + dungeons), and a sticky bottom bar holds the Settings button.
 
 The view has some customizable options.  
-
-<img width="322" height="967" alt="image" src="https://github.com/user-attachments/assets/f79ec752-6cc4-418d-8a43-85af18baea0f" />
+<img width="597" height="1055" alt="image" src="https://github.com/user-attachments/assets/a5ff8819-8834-490e-bdc6-6cc125a65920" />
 
 
 ### MAIN BACKGROUND
