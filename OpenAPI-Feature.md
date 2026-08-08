@@ -259,6 +259,93 @@ ws.onmessage = (e) => {
   render(state);
 };
 ```
+### Example overlay.html - Copy and paste to overlay.html.  This is a super basic code that will show a couple items.
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { margin: 0; font-family: sans-serif; color: #000; background: transparent; }
+    #status { padding: 6px 10px; font-size: 13px; }
+    .connected { color: #4ade80; } .disconnected { color: #f87171; }
+    #items { padding: 10px; }
+    .have { opacity: 1; } .missing { opacity: 0.25; }
+  </style>
+</head>
+<body>
+  <div id="status" class="disconnected">connecting…</div>
+  <div id="items"></div>
+
+  <script>
+    // Point this at the tracker's Overlay WS Port (launcher → Items API).
+    const WS_URL = 'ws://127.0.0.1:8201';
+
+    const state = {};
+    let connected = false;
+
+    function render() {
+      const statusEl = document.getElementById('status');
+      // This tracker's server does NOT emit 'sni:connection-status', so derive
+      // connection state from the socket itself (see onopen/onclose below).
+      const conn = state['sni:connection-status'];
+      if (conn) {
+        statusEl.textContent = `${conn.status} (${conn.backend || '—'})`;
+        statusEl.className = conn.status === 'connected' ? 'connected' : 'disconnected';
+      } else {
+        statusEl.textContent = connected ? 'connected' : 'disconnected';
+        statusEl.className = connected ? 'connected' : 'disconnected';
+      }
+
+      const items = state['sni:item-update'];
+      if (items) {
+        const show = ['hookshot','hammer','bow','firerod','icerod','lantern','moonpearl','flippers'];
+        document.getElementById('items').innerHTML = show.map(name => {
+          const v = items[name];
+          const have = typeof v === 'number' ? v > 0 : !!v;
+          return `<span class="${have ? 'have' : 'missing'}">${name}</span>`;
+        }).join(' · ');
+      }
+    }
+
+    function connect() {
+      console.log('[overlay] connecting to', WS_URL);
+      const ws = new WebSocket(WS_URL);
+
+      ws.onopen = () => {
+        console.log('[overlay] WebSocket OPEN');
+        connected = true;
+        render();
+      };
+
+      ws.onmessage = (e) => {
+        let msg;
+        try { msg = JSON.parse(e.data); } catch (err) { console.warn('[overlay] bad JSON', e.data); return; }
+        console.log('[overlay] message:', msg.type, msg.data);   // <-- watch this in DevTools
+        if (msg.type === 'full-state') {
+          Object.assign(state, msg.data);
+        } else if (msg.type === 'tracker:seed-reset') {
+          for (const k of Object.keys(state)) delete state[k];
+        } else {
+          state[msg.type] = msg.data;
+        }
+        render();
+      };
+
+      ws.onclose = () => {
+        console.log('[overlay] WebSocket CLOSED — retrying in 1.5s');
+        connected = false;
+        render();
+        setTimeout(connect, 1500);
+      };
+      ws.onerror = (err) => { console.warn('[overlay] WebSocket ERROR', err); ws.close(); };
+    }
+
+    connect();
+  </script>
+</body>
+</html>
+```
 
 ---
 
