@@ -1,6 +1,6 @@
 When Launching, select the game style settings and press the Launch buttons. (The Items/Map can be launched separately if the scaling needs to be adjusted).
 
-<img width="560" height="958" alt="image" src="https://github.com/user-attachments/assets/991bfb89-6c7f-4f65-9a6f-44c9ac1c8d88" />
+<img width="467" height="902" alt="image" src="https://github.com/user-attachments/assets/d8d24390-c404-42af-8492-5145df4aeea8" />
 
 Beginning with v1.1.13, the tracker will look for updates and notify when an update is available 
  - <img width="237" height="129" alt="image" src="https://github.com/user-attachments/assets/131aaccc-a882-44ab-88b1-5c84a255baba" />
@@ -10,11 +10,13 @@ Beginning with v1.1.13, the tracker will look for updates and notify when an upd
 ## Tracker Launch Settings
 Select the settings for the game that was generated.   Each setting has different logic, so for the best experience match the settings on the generated game. 
 
+<img width="222" height="325" alt="image" src="https://github.com/user-attachments/assets/c9151890-35fa-43a3-a739-c0772a642f41" />
+
 ### CONNECTION:
 
-<img width="398" height="142" alt="image" src="https://github.com/user-attachments/assets/5642494f-01a4-4dec-b9e4-fcdfbf46cb7b" />
-
 _The connection is SNI or QUSB2SNES socket information.  The ports are the default._
+### ITEM API:
+This is the OpenAPI configuration.  See [OpenAPI Feature](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
 
 ### DISPLAY:
 
@@ -62,28 +64,45 @@ When Generating a Seed it is referenced as:
   - This is for other play styles.  
     - This is primarily for item tracking.  The Map doesn't support Entrance Shuffle, ShopSanity, or Retro
     - The work involved in adding these features is very demanding and time consuming.
+Entrance Shuffle:
+This is for entrance shuffle mode
+ - <img width="215" height="37" alt="image" src="https://github.com/user-attachments/assets/b207087e-32a9-49e8-a2b1-8f5a06a09d6f" />
 
 Boss Shuffle:
 This option is designed for Boss Tracking (Introduced in v1.1.11) 
- - <img width="288" height="34" alt="image" src="https://github.com/user-attachments/assets/9ee8d9b2-8bea-491d-bed9-ac1b5ffff6a3" />
+ - <img width="205" height="37" alt="image" src="https://github.com/user-attachments/assets/aba82877-4c01-4302-a6f5-9a9474c55dca" />
  - Select No if the Seed was generated with Boss Shuffle "None"
  - Select Yes if the Seed was generated with any other option
  - <img width="326" height="200" alt="image" src="https://github.com/user-attachments/assets/3f7228ca-ce98-4011-85c4-5128cd1fee72" />
 
 Enemizer:
 This option is if enemies are random or shuffled.
- - <img width="311" height="42" alt="image" src="https://github.com/user-attachments/assets/3c9b578c-e0f0-4a99-a165-f3dbed604f49" />
+ - <img width="216" height="30" alt="image" src="https://github.com/user-attachments/assets/c82e77b7-81be-4466-84b6-70c37a844909" />
  - Select No if the Seed was generated with Enemy Shuffle "None"
  - Select Yes if the Seed was generated with any other option
  - <img width="316" height="151" alt="image" src="https://github.com/user-attachments/assets/f924be5c-86da-4217-90ab-108ca1c53a96" />
 
 Swordless:
 This option is if the swordless option was selected. 
- - <img width="304" height="38" alt="image" src="https://github.com/user-attachments/assets/1a140212-350e-45d3-9d8f-cfb8d25b6239" />
+ - <img width="117" height="36" alt="image" src="https://github.com/user-attachments/assets/05f8df72-1874-4158-b54f-0095638ca732" />
  - <img width="343" height="65" alt="image" src="https://github.com/user-attachments/assets/fa19dacf-29b9-4fb4-9fbc-b5f30ae96474" />
  - By default it is set to No. 
 
+Pseudo Boots:
+This option is for the advanced seed types where the player begins with boots, but can only run.  The Boots checks such as bonk rocks are not obtainable until the Pegasus Boots are found
+ - <img width="131" height="41" alt="image" src="https://github.com/user-attachments/assets/d054da34-29e2-4cdd-aef1-c872009c482c" />
+ - <img width="80" height="77" alt="image" src="https://github.com/user-attachments/assets/1ad2c552-61c5-4bef-b8e0-2d974a6036b4" />
+ - Plus who doesn't love answering a ton of questions like "Why are the boots blue?"
+
+Mirror Scroll:
+This option is for advanced seed types where the player begins with a scroll, that allows them to "mirror out" of a dungeon.  This is only a quality of life item, and will be replaced by the Mirror when found.
+ - <img width="135" height="37" alt="image" src="https://github.com/user-attachments/assets/d7618652-11e6-461a-a2c9-980a3a3aa501" />
+ - And more questions like "What is that map looking thing?"
+
 ***
+PRESETS:
+<img width="246" height="162" alt="image" src="https://github.com/user-attachments/assets/d2c7bb45-0235-4d69-bfdd-66db808c8530" />
+This provides a way to load presets, such as Lord Seed, which will load enemizer, Boss shuffle and standard World State.
 
 ## Launch the Various Components
 
