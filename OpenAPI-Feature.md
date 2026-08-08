@@ -259,7 +259,8 @@ ws.onmessage = (e) => {
   render(state);
 };
 ```
-### Example overlay.html - Copy and paste to overlay.html.  This is a super basic code that will show a couple items.
+### Example overlay.html 
+  Copy and paste to overlay.html.  This is a super basic code that will show a couple items.
 ```
 <!DOCTYPE html>
 <html>
