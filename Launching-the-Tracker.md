@@ -64,9 +64,10 @@ When Generating a Seed it is referenced as:
   - This is for other play styles.  
     - This is primarily for item tracking.  The Map doesn't support Entrance Shuffle, ShopSanity, or Retro
     - The work involved in adding these features is very demanding and time consuming.
-Entrance Shuffle:
+Entrance Shuffle (introduced in v1.1.14):
 This is for entrance shuffle mode
  - <img width="215" height="37" alt="image" src="https://github.com/user-attachments/assets/b207087e-32a9-49e8-a2b1-8f5a06a09d6f" />
+ - See [Entrance Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking)
 
 Boss Shuffle:
 This option is designed for Boss Tracking (Introduced in v1.1.11) 
@@ -88,15 +89,16 @@ This option is if the swordless option was selected.
  - <img width="343" height="65" alt="image" src="https://github.com/user-attachments/assets/fa19dacf-29b9-4fb4-9fbc-b5f30ae96474" />
  - By default it is set to No. 
 
-Pseudo Boots:
+Pseudo Boots (introduced in v1.1.16):
 This option is for the advanced seed types where the player begins with boots, but can only run.  The Boots checks such as bonk rocks are not obtainable until the Pegasus Boots are found
  - <img width="131" height="41" alt="image" src="https://github.com/user-attachments/assets/d054da34-29e2-4cdd-aef1-c872009c482c" />
  - <img width="80" height="77" alt="image" src="https://github.com/user-attachments/assets/1ad2c552-61c5-4bef-b8e0-2d974a6036b4" />
  - Plus who doesn't love answering a ton of questions like "Why are the boots blue?"
 
-Mirror Scroll:
+Mirror Scroll (introduced in v1.1.16):
 This option is for advanced seed types where the player begins with a scroll, that allows them to "mirror out" of a dungeon.  This is only a quality of life item, and will be replaced by the Mirror when found.
  - <img width="135" height="37" alt="image" src="https://github.com/user-attachments/assets/d7618652-11e6-461a-a2c9-980a3a3aa501" />
+ - <img width="70" height="72" alt="image" src="https://github.com/user-attachments/assets/d6a185a7-e831-41fe-9d6c-4554e15e882c" />
  - And more questions like "What is that map looking thing?"
 
 ***
