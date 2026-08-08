@@ -103,8 +103,10 @@ This option is for advanced seed types where the player begins with a scroll, th
 
 ***
 PRESETS:
-<img width="246" height="162" alt="image" src="https://github.com/user-attachments/assets/d2c7bb45-0235-4d69-bfdd-66db808c8530" />
 This provides a way to load presets, such as Lord Seed, which will load enemizer, Boss shuffle and standard World State.
+ - Just scroll to the preset to load
+ - Hit the "Load Preset" button and all the settings will change
+ - <img width="246" height="162" alt="image" src="https://github.com/user-attachments/assets/d2c7bb45-0235-4d69-bfdd-66db808c8530" />
 
 ## Launch the Various Components
 
