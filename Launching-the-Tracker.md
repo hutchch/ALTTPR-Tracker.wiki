@@ -83,6 +83,12 @@ This option is if enemies are random or shuffled.
  - Select Yes if the Seed was generated with any other option
  - <img width="316" height="151" alt="image" src="https://github.com/user-attachments/assets/f924be5c-86da-4217-90ab-108ca1c53a96" />
 
+Race Mode:
+This will set the tracker to be TARC Racing compliant.  
+ - <img width="235" height="50" alt="image" src="https://github.com/user-attachments/assets/0ee9dd52-131f-4c98-a673-2918ef2a5c4d" />
+ - Currently the only questionable feature is the Item Sounds
+ - There may be future things that will be added that are not race compliant, and this will shut them off. 
+
 Swordless:
 This option is if the swordless option was selected. 
  - <img width="117" height="36" alt="image" src="https://github.com/user-attachments/assets/05f8df72-1874-4158-b54f-0095638ca732" />
