@@ -7,6 +7,7 @@
 | 🟢 Green | All requirements met — fully accessible |
 | 🟡 Yellow | Accessible but may not be completable (dark room, missing item, back-entrance only) |
 | 🟠 Orange | Visible/reachable but cannot obtain yet |
+| 🟣 Purple | Possible with an approved glitch, but out of logic |
 | 🔴 Red | Not accessible with current items |
 | ⬛ Grey | Cleared |
 
