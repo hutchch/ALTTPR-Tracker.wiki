@@ -1,9 +1,12 @@
 ***
 ## Standard Randomizer
 Standard mode is the most common seed.  This mode will be the basic randomizer seed.
-<img width="641" height="481" alt="image" src="https://github.com/user-attachments/assets/d7ca8933-b801-400b-a569-5dfeb2014012" />
 
-NOTE: Standard Mode will show STD on the bottombar
+<img width="586" height="473" alt="image" src="https://github.com/user-attachments/assets/9441d13c-18ea-4536-92a2-d73209fdb32d" />
+
+NOTE: Standard Mode will show STD on the bottombar.  
+  <img width="136" height="26" alt="image" src="https://github.com/user-attachments/assets/9ea2566e-9f14-47ae-92fb-e40ceee7fb11" />
+
 ***
 
 ## Map/Compass
@@ -18,9 +21,11 @@ In this mode the map and compass are shuffled.
  - The map will update with the appropriate icon
    - <img width="76" height="71" alt="image" src="https://github.com/user-attachments/assets/2837de0c-ed50-4669-8201-008f862eab75" />
 
-<img width="632" height="483" alt="image" src="https://github.com/user-attachments/assets/48396630-a754-4491-92fe-2c8da46a6eea" />
+<img width="582" height="475" alt="image" src="https://github.com/user-attachments/assets/1561f806-3e58-444c-9344-1436c3245c96" />
 
-NOTE: Standard Mode will show MC on the bottombar
+NOTE: Standard Mode will show MC on the bottombar.  
+  <img width="127" height="26" alt="image" src="https://github.com/user-attachments/assets/be3e82c8-0418-4753-b1d3-296139a28561" />
+
 ***
 
 ## Map/Compass/Small Key
@@ -64,17 +69,20 @@ When all small keys are discovered, the keys will turn green
  - <img width="116" height="46" alt="image" src="https://github.com/user-attachments/assets/62e3aa39-6ef4-4064-bec0-47120099ddb7" />
 
 
-<img width="635" height="475" alt="image" src="https://github.com/user-attachments/assets/9c31ac1a-eae4-4c12-b326-50c17705fad0" />
+<img width="583" height="472" alt="image" src="https://github.com/user-attachments/assets/aa575d56-ee78-4379-9507-a9d08d0ebea0" />
 
-NOTE: Standard Mode will show MCK on the bottombar
+NOTE: Standard Mode will show MCK on the bottombar.  
+  <img width="132" height="24" alt="image" src="https://github.com/user-attachments/assets/21f7661b-629d-4457-885c-9ef42cbec2e2" />
+
 
 ***
 ## Key Sanity
 Key sanity refers to big keys, small keys, compasses and maps are shuffled to any check in the game. As with the Map/Compass mode, the item tracker is launched with “?” images for the dungeon prizes. The user must change the dungeon prize. 
 
-<img width="626" height="474" alt="image" src="https://github.com/user-attachments/assets/b3682f36-2a6e-4626-afc4-e0fc4b657337" />
+<img width="578" height="477" alt="image" src="https://github.com/user-attachments/assets/60066a29-6b7f-4334-839d-5f44a06bed07" />
 
-NOTE: Standard Mode will show KS on the bottombar
+NOTE: Standard Mode will show KS on the bottombar.  
+  <img width="124" height="26" alt="image" src="https://github.com/user-attachments/assets/c1116418-695a-4d30-8b95-bb4ae4fb4808" />
 
 ***
 
@@ -84,10 +92,14 @@ NOTE: Standard Mode will show KS on the bottombar
 - The dungeon items are not counted.  
 - The user will need to click on the chest icon to mark the dungeon items as complete.
 - As with the Map/Compass mode, the item tracker is launched with “?” images for the dungeon prizes. 
-- The user must change the dungeon prize. 
 
-<img width="629" height="464" alt="image" src="https://github.com/user-attachments/assets/fc828f3b-ceb4-4ddb-b4e4-b110b17e9556" />
 
+<img width="582" height="468" alt="image" src="https://github.com/user-attachments/assets/85c80063-8ec4-49c0-9b83-4fa16963a32c" />
+
+NOTE: Other Mode will show O on the bottombar.  
+  <img width="116" height="27" alt="image" src="https://github.com/user-attachments/assets/59925afb-8337-4816-ad81-57fd9c9c00c2" />
+
+ 
 It is recommended to uncheck the Dungeon Items in the broadcast view for this version
 
 <img width="282" height="80" alt="image" src="https://github.com/user-attachments/assets/2b18785d-fcad-406f-a930-578be8abab72" />
@@ -101,4 +113,3 @@ Item Counts:
 
 ***
 
-NOTE: _There is no plan on implementing entrance shuffle or shop sanity.  Other trackers exist and implementation would take many hours.  Sorry, I am a single person and only have limited time for this project._
