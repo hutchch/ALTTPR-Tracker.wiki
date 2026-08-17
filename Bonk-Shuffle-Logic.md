@@ -10,9 +10,9 @@ Every bonk location needs a **bonkable item**:
 
 The sword + Quake route is quake-dashing — boots are not strictly required. Without one of these, every bonk location stays red no matter what else you are holding.
 
-## Colours
+## Colors
 
-| Colour | Meaning |
+| Color | Meaning |
 |---|---|
 | Green | Reachable now |
 | Yellow | Reachable, but out of logic — only the lamp case below produces this |
@@ -21,15 +21,6 @@ The sword + Quake route is quake-dashing — boots are not strictly required. Wi
 
 Bonk markers are the small 11px squares, distinguishable from the 18px check dots. They appear only when **Bonk Shuffle** is ticked in the launcher, and they show in both Standard and Entrance Shuffle.
 
-## Worked example — Eastern Palace Tree
-
-Eastern Palace Tree (id 41) belongs to the Agahnim group, so it turns green only when you hold all three of:
-
-1. a bonkable item — boots, or sword + Quake
-2. Agahnim defeated
-3. the lamp
-
-With 1 and 2 but no lamp it sits **yellow**. Missing 1 or 2, it is **red**.
 
 ## Groups
 
