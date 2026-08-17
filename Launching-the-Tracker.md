@@ -89,6 +89,19 @@ This will set the tracker to be TARC Racing compliant.
  - Currently the only questionable feature is the Item Sounds
  - There may be future things that will be added that are not race compliant, and this will shut them off. 
 
+***
+PRESETS:
+This provides a way to load presets, such as Lord Seed, which will load enemizer, Boss shuffle and standard World State.
+ - Just scroll to the preset to load
+ - Hit the "Load Preset" button and all the settings will change
+ - <img width="246" height="162" alt="image" src="https://github.com/user-attachments/assets/d2c7bb45-0235-4d69-bfdd-66db808c8530" />
+
+Seed Link: (v1.1.17)
+ - This will pull the meta data from alttpr.com (Only works will alttpr.com, the other sites will not work)
+ - <img width="398" height="53" alt="image" src="https://github.com/user-attachments/assets/c8854318-8428-4c8b-a65d-71922ccdb522" />
+
+***
+
 Swordless:
 This option is if the swordless option was selected. 
  - <img width="117" height="36" alt="image" src="https://github.com/user-attachments/assets/05f8df72-1874-4158-b54f-0095638ca732" />
@@ -107,12 +120,17 @@ This option is for advanced seed types where the player begins with a scroll, th
  - <img width="70" height="72" alt="image" src="https://github.com/user-attachments/assets/d6a185a7-e831-41fe-9d6c-4554e15e882c" />
  - And more questions like "What is that map looking thing?"
 
-***
-PRESETS:
-This provides a way to load presets, such as Lord Seed, which will load enemizer, Boss shuffle and standard World State.
- - Just scroll to the preset to load
- - Hit the "Load Preset" button and all the settings will change
- - <img width="246" height="162" alt="image" src="https://github.com/user-attachments/assets/d2c7bb45-0235-4d69-bfdd-66db808c8530" />
+Shop Sanity (introduced in v1.1.17):
+This option is for advanced seed types where the shops could have a major item.
+ - <img width="967" height="535" alt="image" src="https://github.com/user-attachments/assets/65aeb0d6-7149-4d4b-82db-ad4d5d1f97a5" />
+ - These are not autotracked, so the user will need to clear it on the map as they verify
+
+Bonk Shuffle (introduced in v1.1.17):
+This option is for advanced seed types where the various bonk locations could contain an item
+ - <img width="964" height="506" alt="image" src="https://github.com/user-attachments/assets/f8474de6-cb41-4048-b88b-dea5d1b44ece" />
+ - Logic is mapped out int [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
+
+
 
 ## Launch the Various Components
 
