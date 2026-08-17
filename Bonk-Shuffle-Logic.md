@@ -1,6 +1,8 @@
-# Bonk Shuffle — check logic
+# Bonk Shuffle logic
 
 Reference for the 41 bonk-drop locations on the map. Taken from `map.html` (`initBonkChecks`), which was transcribed from alttptracker-main's `data/logic/logic_nondungeon_checks.js`.
+
+_8 Require Agahnim 1 to be defeated._
 
 ## The rule that applies to every location
 
