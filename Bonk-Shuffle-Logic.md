@@ -157,8 +157,4 @@ Bonk markers are the small 11px squares, distinguishable from the 18px check dot
 
 ## Notes
 
-**The Agahnim requirement** on those eight Light World trees comes straight from the reference tracker's logic data. No in-game rationale is recorded there, so it is reproduced as-is rather than reasoned out from the map.
-
-**A known simplification.** The reference distinguishes `canBreach` (reachable, possibly out of logic) from `canReach` (in logic). This tracker has a single region test per area, so those two collapse — region-gated bonk locations are green or red with no intermediate state. The Agahnim group's lamp clause is the only surviving yellow.
-
 **Autotracking.** All 41 are auto-detected from SRAM; the offsets already existed in `window.SRAM_FLAGS` under ids 23–63. Clicking a marker also marks it collected manually.
