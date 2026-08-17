@@ -7,6 +7,10 @@ For manual use, the prize can be right clicked to show obtained. Right click the
 
 <img width="111" height="132" alt="image" src="https://github.com/user-attachments/assets/d0bda0ed-1af8-4560-adab-159bf0d74db8" />
 
+Introduced in v1.1.17, the user can set the default dungeon prize. 
+- <img width="181" height="47" alt="image" src="https://github.com/user-attachments/assets/9dfadf38-02c5-4929-a64a-cd358e5a65aa" />
+
+
 ### Medallion Marking
 Right Click the medallions on the ItemTracker window to mark for Misery Mire or Turtle Rock
  - <img width="334" height="131" alt="image" src="https://github.com/user-attachments/assets/0ca50357-9260-4a74-a62d-2dd0f5c4a209" />
