@@ -2,7 +2,7 @@
 
 ## User Guide
 
-Version 1.0.2 
+Version 1.0.3 
 
 _A Link to the Past Randomizer — Auto-Tracking Tool_
 
@@ -62,6 +62,7 @@ For best results here is the launch order that was tested.
 ## **Logic Reference:**
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
  - [Entrance Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Logic)
+ - [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
 
 ***
 ## **Troubleshooting:**
