@@ -92,15 +92,36 @@ Download the SNI Mesen2 LUA Script (This is needed for the emulator to connect t
 
 
 ***
-
 ## Tracker Install:
 Download the Hutch-ALTTPR Tracker from[ https://github.com/hutchch/ALTTPR-Tracker/releases](https://github.com/hutchch/ALTTPR-Tracker/releases)
 - <img width="598" height="483" alt="image" src="https://github.com/user-attachments/assets/a3aa5d17-cc8e-40e7-b128-b96f06132811" />
-- Launch the .dmg file
-  - Drag the application to the Applications folder
-  - <img width="521" height="362" alt="image" src="https://github.com/user-attachments/assets/1ade191a-8672-4fe6-a459-01ed85e911c8" />
 
-***
+Select the Hutch-ALTTPR-Tracker-Win-(version).zip version
+Extract the .zip and run the setup file.
+Select either option
+ NOTE: Anyone option will require administrator privileges.
+
+- <img width="484" height="381" alt="image" src="https://github.com/user-attachments/assets/985bf971-4467-40ee-abba-cf94c9e6c454" />
+
+Select the destination folder:
+- <img width="483" height="379" alt="image" src="https://github.com/user-attachments/assets/4d3f7f17-e4b6-4f86-8203-d88589e42d03" />
+
+Complete the setup
+- <img width="487" height="380" alt="image" src="https://github.com/user-attachments/assets/f9764f1a-8924-4bdd-bd3c-4f0930405233" />
+
+UPGRADE 
+To upgrade versions, proceed exactly the same as the install.
+NOTE about Windows:
+
+The following may popup during install or upgrade:
+
+
+Select "Run Anyways" to upgrade.
+- <img width="406" height="372" alt="image" src="https://github.com/user-attachments/assets/ced3f101-2a04-4cc8-83d0-0e253010d47a" />
+
+The publisher certificate is an expensive purchase, and this is meant as a tool to help others.
+All the code is available in the main repository.
+
 
 
 ***
