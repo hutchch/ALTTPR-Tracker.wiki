@@ -15,7 +15,7 @@ For best results here is the launch order that was tested.
 6. Start the game
 ***
  - Download the latest [Mesen2 release](https://github.com/SourMesen/Mesen2/releases)
- - Download the latest <a href="https://github.com/SourMesen/Mesen2/releases" target="_blank"> Mesen2 release
+ - Download the latest <a href="https://github.com/SourMesen/Mesen2/releases" target="_blank"> Mesen2 release </a>
    - For Windows (Mesen_<version>_Windows.zip 
    - <img width="897" height="286" alt="image" src="https://github.com/user-attachments/assets/77ddb41a-881d-459e-8d89-34ec7203f2e8" />
  - Extract the file and will see the Mesen App
