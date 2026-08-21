@@ -80,6 +80,10 @@ Download the SNI Mesen2 LUA Script (This is needed for the emulator to connect t
    - Set the Allow input when in background setting
     - <img width="280" height="35" alt="image" src="https://github.com/user-attachments/assets/beb63dfe-e6bb-4d9a-8521-8b556c74b10f" />
    - <img width="616" height="531" alt="image" src="https://github.com/user-attachments/assets/0a3b4152-234c-4be7-a602-c8cf4bc9fc59" />
+   - Set the Game Selection Screen
+     - Open Settings -> Preference ->Advanced
+     - <img width="482" height="76" alt="image" src="https://github.com/user-attachments/assets/bc4b1155-da42-4130-8560-1b4b05ac9455" />
+
  - Map the Controller
    - Open Settings -> SNES -> Input
      - <img width="665" height="557" alt="image" src="https://github.com/user-attachments/assets/54f2089a-ca7d-45b7-8abb-909dd356bbb5" />
