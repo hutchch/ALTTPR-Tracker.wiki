@@ -34,8 +34,48 @@ Settings(introduced in v1.1.17):
 - For the various settings See [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
 
 ### Map tracker:
+Colors:
+| Color | Meaning |
+|-------|---------|
+|<img width="21" height="21" alt="image" src="https://github.com/user-attachments/assets/e78211f0-ad34-42e4-85d0-647592293d5e" /> | Available with the Current Items |
+|<img width="24" height="24" alt="image" src="https://github.com/user-attachments/assets/560d25c8-2265-48c1-b74e-4b098bfff181" />| Unavailable - Missing required Item |
+|<img width="27" height="24" alt="image" src="https://github.com/user-attachments/assets/ad270aba-cbbd-48ff-884e-4ccde3878e21" />| Unavailable but can be seen by the Player|
+|<img width="31" height="25" alt="image" src="https://github.com/user-attachments/assets/b1bcb1aa-4c39-406e-aa1e-c978e6a2d55b" />| Possibly obtainable, but Out of Logic|
+
+Dungeon Colors:
+| Color | Meaning |
+|-------|---------|
+|<img width="35" height="41" alt="image" src="https://github.com/user-attachments/assets/caf768dc-d1c9-4d04-9e7e-3d853eaafe88" />| Available with the Current Items, and Clearable|
+| <img width="36" height="34" alt="image" src="https://github.com/user-attachments/assets/9412530a-3255-4e95-9b55-e48e116e43b9" />| Accessible, but missing a required Item|
+| <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/d5e5026d-7208-4e05-a31f-765b340380b5" />|Unavailable |
+| <img width="37" height="35" alt="image" src="https://github.com/user-attachments/assets/76312940-5151-40fb-b8c5-e27aa1e220a2" />|Possibly accessible, but Out of Logic|
+
+### Boss Select 
+- Click the circle (Either right or left click to select)
+- <img width="439" height="300" alt="image" src="https://github.com/user-attachments/assets/99c1a019-40a1-4ffa-a37a-c12e0c320f21" />
+
+Map will show a yellow stripe if the boss is unknown.
+- <img width="122" height="114" alt="image" src="https://github.com/user-attachments/assets/96d607fe-7016-4088-b087-e72e94c17f1d" />
+- <img width="92" height="81" alt="image" src="https://github.com/user-attachments/assets/40c8c73c-c9ab-4926-842c-d397dcca1623" />
+
+The red stripe is if the boss is known, but the required items to beat the boss are not obtained.
+ - <img width="145" height="132" alt="image" src="https://github.com/user-attachments/assets/e7098e6a-2d08-4bde-ada5-f1be156b46b4" />
+ - <img width="92" height="77" alt="image" src="https://github.com/user-attachments/assets/1c08edbf-6152-4a05-a34d-6633fe18e9fc" />
+
+A yellow dungeon with a red stripe = The dungeon is accessible, missing required items (lamp for example) but can be completed with a glitch. The boss is known, but do not have the required items to clear the boss
+ - <img width="146" height="134" alt="image" src="https://github.com/user-attachments/assets/45996fc4-6e9e-4bb6-86d6-34f17ef49d48" />
+ - Boss is marked, and can complete
+   - <img width="109" height="90" alt="image" src="https://github.com/user-attachments/assets/41f661dc-29e3-4aa7-8328-067fbc71e985" />
+
+Cleared:
 The map will automatically clear the check when they are obtained.
  - <img width="364" height="124" alt="image" src="https://github.com/user-attachments/assets/ae314b15-7c0c-4392-9e5a-8ab0c044df2e" />
+The Dungeons will show Cleared if the boss is defeated and all items are collected
+ - <img width="109" height="103" alt="image" src="https://github.com/user-attachments/assets/aebc62b2-5fb8-4263-823f-210c896b9360" />
+If the Boss is defeated, but all items are not collected, it will show a light grey color
+ - <img width="101" height="103" alt="image" src="https://github.com/user-attachments/assets/08b29a4e-de33-46f7-9e27-6d0d0a389bd3" />
+
+
 Hovering the mouse over the check will provide the name
  - <img width="213" height="76" alt="image" src="https://github.com/user-attachments/assets/694736df-48d7-40d8-a9b7-de16bf0c0c0d" />
 If you right click a check, you can mark the 
@@ -44,6 +84,7 @@ If you right click a check, you can mark the
 
 As with any tracker, the user can click on the checks to clear them or reset.
 To reset all checks press the “New Game” and all checks will reset. 
+
 <img width="342" height="64" alt="image" src="https://github.com/user-attachments/assets/87bbccb4-acf8-4a25-978a-37c7f26d1d04" />
 
 If the check has been cleared in the game, it will automatically clear. This is handy if the user cleared a check, but wants to reset the map to see what checks were skipped. 
