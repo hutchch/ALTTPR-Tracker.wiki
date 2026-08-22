@@ -1,4 +1,4 @@
-# Mesen2 
+# Mesen 
 This is an open source emulator.  I could not get the background input to work properly, but didn't spend a lot of time on it. 
 Need to map the controller inputs as well 
 
