@@ -3,7 +3,7 @@ The map will show the various logic for each mode of game play.
 
 It can be set to Vertical or Horizontal
 - Vertical:
-  - <img width="650" height="1348" alt="image" src="https://github.com/user-attachments/assets/2510b1b2-f5af-438f-82b3-56b1821a8e55" />
+  - <img width="450" height="948" alt="image" src="https://github.com/user-attachments/assets/2510b1b2-f5af-438f-82b3-56b1821a8e55" />
 - Horizontal:
   - <img width="1272" height="543" alt="image" src="https://github.com/user-attachments/assets/c85e6aaf-4487-46e3-92b6-f09eb7908f51" />
 
