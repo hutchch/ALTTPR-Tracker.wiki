@@ -1,4 +1,4 @@
-# Mesen2 
+# Mesen
 This is an open source emulator.  
 
 ***
@@ -14,7 +14,7 @@ For best results here is the launch order that was tested.
     - These should all show connected 
 6. Start the game
 ***
- - Download the latest [Mesen2 release](https://github.com/nesdev-org/MesenCE/releases)
+ - Download the latest [Mesen release](https://github.com/nesdev-org/MesenCE/releases)
    - For Windows (Mesen_<version>_Windows.zip 
    - <img width="908" height="392" alt="image" src="https://github.com/user-attachments/assets/143d2acd-c47a-4ee8-be61-0fa19a977d1c" />
  - Extract the file and will see the Mesen App
