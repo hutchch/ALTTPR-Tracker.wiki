@@ -28,9 +28,9 @@ NOTE: If you see this, SDL is not installed:
 <img width="484" height="351" alt="image" src="https://github.com/user-attachments/assets/23da795e-e850-4455-bc0a-d34d4e5e0b52" />
 
 ***
- - Download the latest [Mesen2 release](https://github.com/SourMesen/Mesen2/releases)
+ - Download the latest [Mesen2 release](https://github.com/nesdev-org/MesenCE/releases)
    - For Mac Either Silicon or Intel 
-   - <img width="897" height="286" alt="image" src="https://github.com/user-attachments/assets/77ddb41a-881d-459e-8d89-34ec7203f2e8" />
+   - <img width="908" height="392" alt="image" src="https://github.com/user-attachments/assets/f1f67acd-1e42-4f6a-becd-796cedbf1943" />
  - Extract the file and will see the Mesen App
    - <img width="129" height="223" alt="image" src="https://github.com/user-attachments/assets/25197a8d-275f-4f43-80a5-ea2b0c33f8e9" />
  - Drag and drop this to the Applications folder 
