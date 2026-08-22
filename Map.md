@@ -9,10 +9,18 @@ It can be set to Vertical or Horizontal
 
 Game Specific Maps:
 - Entrance Shuffle:
+  - This option is for advanced seed types where the Entrances are all shuffled
+  - These are not auto-tracked, so the user will need to mark the entrances
+  - For Marking see [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking)
   - <img width="1246" height="421" alt="image" src="https://github.com/user-attachments/assets/6a144f15-960c-4d7a-89bd-12ebc7fba65e" />
-- Bonk Shuffle:
+- Bonk Shuffle (introduced in v1.1.17):
+  - This option is for advanced seed types where the various bonk locations could contain an item
+  - These are auto-tracked using SDRAM from the game
+  - Logic is mapped out int [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
   - <img width="1248" height="419" alt="image" src="https://github.com/user-attachments/assets/08eb434f-0dda-438f-890e-14ecea130be8" />
-- Shop Sanity:
+- Shop Sanity (introduced in v1.1.17):
+  - This option is for advanced seed types where the shops could have a major item.
+  - These are not auto-tracked, so the user will need to clear it on the map as they verify
   - <img width="1250" height="420" alt="image" src="https://github.com/user-attachments/assets/85ab9960-3aab-43f9-bbba-e45af3172817" />
 - Standard map with Bonk Shuffle and Shop Sanity:
   - <img width="1249" height="414" alt="image" src="https://github.com/user-attachments/assets/4fc35aec-02d5-41ff-9904-ca3915aaae16" />
@@ -20,19 +28,10 @@ Game Specific Maps:
   - <img width="1247" height="414" alt="image" src="https://github.com/user-attachments/assets/d754187f-2460-4326-ad7e-f9dc6df9ce19" />
   - NOTE: Shops are part of the entrance shuffle so they don't appear on the map
 
-Settings:
-<img width="234" height="410" alt="image" src="https://github.com/user-attachments/assets/c6f8565d-701f-4eb7-9414-0749b54d8dba" />
-For the various settings See [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
-
-Shop Sanity (introduced in v1.1.17):
-This option is for advanced seed types where the shops could have a major item.
- - <img width="967" height="535" alt="image" src="https://github.com/user-attachments/assets/65aeb0d6-7149-4d4b-82db-ad4d5d1f97a5" />
- - These are not autotracked, so the user will need to clear it on the map as they verify
-
-Bonk Shuffle (introduced in v1.1.17):
-This option is for advanced seed types where the various bonk locations could contain an item
- - <img width="964" height="506" alt="image" src="https://github.com/user-attachments/assets/f8474de6-cb41-4048-b88b-dea5d1b44ece" />
- - Logic is mapped out int [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
+Settings(introduced in v1.1.17):
+- This is to dynamically change the map and ItemTracker without the need to reload the tracker.
+- <img width="234" height="410" alt="image" src="https://github.com/user-attachments/assets/c6f8565d-701f-4eb7-9414-0749b54d8dba" />
+- For the various settings See [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
 
 ### Map tracker:
 The map will automatically clear the check when they are obtained.
