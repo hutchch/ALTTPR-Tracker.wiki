@@ -68,7 +68,7 @@ Download the SNI Mesen2 LUA Script (This is needed for the emulator to connect t
    - <img width="627" height="429" alt="image" src="https://github.com/user-attachments/assets/b93a3766-730c-4c94-9628-edd161104b3d" />
  - Select Debug -> Script Window
    - <img width="312" height="552" alt="image" src="https://github.com/user-attachments/assets/b7c2f6f3-a016-4ffb-a5fc-5c2cbd3b6839" />
-   - <img width="886" height="632" alt="image" src="https://github.com/user-attachments/assets/beb9cfac-6723-4954-a19f-d29e8badb29a" />
+   - <img width="597" height="397" alt="image" src="https://github.com/user-attachments/assets/0305d09c-c41b-4987-ab4a-43a37f9f3573" />
    - Select File-> Open
    - Browse to the MesenSniConnector.lua that was previously downloaded (Note: SNI should be running before this step)
      - <img width="1008" height="477" alt="image" src="https://github.com/user-attachments/assets/9dcdedad-755a-45e9-acfe-b3790f80c9cf" />
