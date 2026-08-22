@@ -5,17 +5,17 @@ It can be set to Vertical or Horizontal
 - Vertical:
   - <img width="650" height="1348" alt="image" src="https://github.com/user-attachments/assets/2510b1b2-f5af-438f-82b3-56b1821a8e55" />
 - Horizontal:
-  - <img width="1272" height="743" alt="image" src="https://github.com/user-attachments/assets/c85e6aaf-4487-46e3-92b6-f09eb7908f51" />
+  - <img width="1272" height="543" alt="image" src="https://github.com/user-attachments/assets/c85e6aaf-4487-46e3-92b6-f09eb7908f51" />
 
 Game Specific Maps:
 - Entrance Shuffle:
-  - <img width="1246" height="621" alt="image" src="https://github.com/user-attachments/assets/6a144f15-960c-4d7a-89bd-12ebc7fba65e" />
+  - <img width="1246" height="421" alt="image" src="https://github.com/user-attachments/assets/6a144f15-960c-4d7a-89bd-12ebc7fba65e" />
 - Bonk Shuffle:
-  - <img width="1248" height="619" alt="image" src="https://github.com/user-attachments/assets/08eb434f-0dda-438f-890e-14ecea130be8" />
+  - <img width="1248" height="419" alt="image" src="https://github.com/user-attachments/assets/08eb434f-0dda-438f-890e-14ecea130be8" />
 - Shop Sanity:
-  - <img width="1250" height="620" alt="image" src="https://github.com/user-attachments/assets/85ab9960-3aab-43f9-bbba-e45af3172817" />
+  - <img width="1250" height="420" alt="image" src="https://github.com/user-attachments/assets/85ab9960-3aab-43f9-bbba-e45af3172817" />
 - Standard map with Bonk Shuffle and Shop Sanity:
-  - <img width="1249" height="614" alt="image" src="https://github.com/user-attachments/assets/4fc35aec-02d5-41ff-9904-ca3915aaae16" />
+  - <img width="1249" height="414" alt="image" src="https://github.com/user-attachments/assets/4fc35aec-02d5-41ff-9904-ca3915aaae16" />
 - Entrance Shuffle with Bonk Shuffle:
   - <img width="1247" height="614" alt="image" src="https://github.com/user-attachments/assets/d754187f-2460-4326-ad7e-f9dc6df9ce19" />
   - NOTE: Shops are part of the entrance shuffle so they don't appear on the map
