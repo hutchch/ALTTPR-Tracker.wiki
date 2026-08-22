@@ -112,6 +112,12 @@ This setting is a throwback to the original The Legend of Zelda. The main concep
   - The Heart Containers are bonus ones in addition to the ones existing in the item pool. However it is not possible to have more than a total of 20 hearts. 
   - The Blue Potion refills require you to already have an empty bottle.
 
+- Castle Tower “CT” has 2 Checks
+  - <img width="188" height="70" alt="image" src="https://github.com/user-attachments/assets/f7d50fa9-5d4c-4d71-94b5-9d3d10c087c9" />
+- The ItemTracker will show only the Maximum Small Keys for the dungeon
+  - <img width="91" height="67" alt="image" src="https://github.com/user-attachments/assets/e63cb32f-f7fb-4325-9026-cdc554dae302" />
+
+
 <img width="584" height="477" alt="image" src="https://github.com/user-attachments/assets/d9c37b0f-a840-472b-b5db-3b9a8fd49eaa" />
 
 ***
