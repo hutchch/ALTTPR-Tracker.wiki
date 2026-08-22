@@ -52,6 +52,7 @@ For best results here is the launch order that was tested.
 ***
 ## **Using the Tracker:**
  - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
+ - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
