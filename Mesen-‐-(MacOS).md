@@ -107,7 +107,8 @@ Download the SNI Mesen2 LUA Script (This is needed for the emulator to connect t
  - Or Click on the link and look for the download raw link
    - <img width="124" height="86" alt="image" src="https://github.com/user-attachments/assets/393b68bd-c274-4c88-8550-bc11f879c305" />
 ***
-## Launch Mesen
+
+ ## Launch Mesen
  - Load a Game
  - Select Debug -> Settings
    - <img width="190" height="427" alt="image" src="https://github.com/user-attachments/assets/9d0d04c2-d2dd-442c-9985-e51784a38303" />
@@ -117,6 +118,13 @@ Download the SNI Mesen2 LUA Script (This is needed for the emulator to connect t
       - Allow network access
       - To make things easier, select the "Load the previous script" setting
    - <img width="627" height="429" alt="image" src="https://github.com/user-attachments/assets/b93a3766-730c-4c94-9628-edd161104b3d" />
+ - Select Debug -> Script Window
+   - <img width="312" height="552" alt="image" src="https://github.com/user-attachments/assets/b7c2f6f3-a016-4ffb-a5fc-5c2cbd3b6839" />
+   - <img width="597" height="397" alt="image" src="https://github.com/user-attachments/assets/0305d09c-c41b-4987-ab4a-43a37f9f3573" />
+   - Select File-> Open
+   - Browse to the MesenSniConnector.lua that was previously downloaded (Note: SNI should be running before this step)
+     - <img width="833" height="146" alt="image" src="https://github.com/user-attachments/assets/e7f3f457-9fc9-445b-95bf-d0e31b34db51" />
+     - <img width="418" height="102" alt="image" src="https://github.com/user-attachments/assets/2673f815-1aa3-4d96-ba53-9ecad3fe1331" />
  - A few tweaks
    - Open Settings -> Preferences
     - <img width="174" height="440" alt="image" src="https://github.com/user-attachments/assets/ec97d6e7-0135-4cbe-9bc5-b278f588c874" />
