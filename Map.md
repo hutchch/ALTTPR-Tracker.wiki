@@ -17,7 +17,7 @@ Game Specific Maps:
 - Standard map with Bonk Shuffle and Shop Sanity:
   - <img width="1249" height="414" alt="image" src="https://github.com/user-attachments/assets/4fc35aec-02d5-41ff-9904-ca3915aaae16" />
 - Entrance Shuffle with Bonk Shuffle:
-  - <img width="1247" height="614" alt="image" src="https://github.com/user-attachments/assets/d754187f-2460-4326-ad7e-f9dc6df9ce19" />
+  - <img width="1247" height="414" alt="image" src="https://github.com/user-attachments/assets/d754187f-2460-4326-ad7e-f9dc6df9ce19" />
   - NOTE: Shops are part of the entrance shuffle so they don't appear on the map
 
 Settings:
