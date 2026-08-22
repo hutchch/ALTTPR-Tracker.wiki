@@ -2,8 +2,6 @@
 
 ## User Guide
 
-Version 1.0.3 
-
 _A Link to the Past Randomizer — Auto-Tracking Tool_
 
 <img width="421" height="314" alt="image" src="https://github.com/user-attachments/assets/8a3577e6-3e27-4df4-b71f-6150eebb326a" />
@@ -13,7 +11,7 @@ Quick Start Guide:
 For best results here is the launch order that was tested.
 
 1. Launch QUSB2SNES or SNI
-2. Open the Emulator (RetroArch)
+2. Open the Emulator 
 3. Launch the game to the title screen
 4. Launch the various tracker components (map, Items, timer)
 5. These should all show connected
@@ -28,6 +26,8 @@ For best results here is the launch order that was tested.
        - https://github.com/alttpo/sni/releases
     - QUSB2SNES (Works on Windows or MacOS)
        - https://skarsnik.github.io/QUsb2snes/
+       - QUSB2SNES only works on non lua script emulators (See Emulator Setup for more information)
+
 - A Link to the Past v1.0 (JP) .sfc game
 - Randomized game created
   - https://alttpr.com/ Has instructions
