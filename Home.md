@@ -41,7 +41,7 @@ For best results here is the launch order that was tested.
  - [Windows CrowdControl Bizhawk](https://github.com/hutchch/ALTTPR-Tracker/wiki/BizHawk-CrowdControl) 
  - [Windows SNES9x-EMUNWA v1.6.3(nwa)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9x%E2%80%90EMUNWA)
  - [Windows SNES9x-RR v1.60 (ReRecording)](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNES9X%E2%80%90RR)
- - [Windows Mesen v2.2.1+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen2-(Windows))
+ - [Windows Mesen v2.2.1+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen-(Windows))
  - [macOs Mesen v2.2.1+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen-%E2%80%90-(MacOS))
 
 ***
