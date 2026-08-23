@@ -79,8 +79,46 @@ NOTE: Standard Mode will show MCK on the bottombar.
 ## Key Sanity
 
 Key sanity refers to big keys, small keys, compasses and maps are shuffled to any check in the game. As with the Map/Compass mode, the item tracker is launched with “?” images for the dungeon prizes. The user must change the dungeon prize. 
+In this mode the small keys, maps, compasses and Big Keys are shuffled.
+- Increasing the dungeon item count. 
+- As with the Map/Compass mode, the item tracker is launched with “?” images for the dungeon prizes. 
+- The user must change the dungeon prize. 
 
-<img width="578" height="477" alt="image" src="https://github.com/user-attachments/assets/60066a29-6b7f-4334-839d-5f44a06bed07" />
+Map/Compass/Small Key, and Key Sanity also introduces 2 more checks on the map.  
+- The are Castle Tower “CT”
+  - <img width="188" height="70" alt="image" src="https://github.com/user-attachments/assets/f7d50fa9-5d4c-4d71-94b5-9d3d10c087c9" />
+  - Inverted 
+    - Logic is a bit different.
+    - Requires Mountain Access but the key count is required to turn the check green
+    - <img width="126" height="43" alt="image" src="https://github.com/user-attachments/assets/e0a842ea-c7f1-4633-aa35-23c5294d3969" />
+
+- <img width="158" height="53" alt="image" src="https://github.com/user-attachments/assets/e373ffa8-e9cd-467f-a514-f64ae849c760" />
+
+To access the first check, the tracker checks for the required items to get past the barrier. 
+-  <img width="183" height="72" alt="image" src="https://github.com/user-attachments/assets/26954355-5ae9-46b3-ae8b-fa7824149790" />
+- Inverted: <img width="106" height="32" alt="image" src="https://github.com/user-attachments/assets/f5f7d30e-005f-4526-b8fd-5fab03ea35a8" />
+
+
+To access the second Check requires 1 small key that is tracked. 
+- <img width="77" height="22" alt="image" src="https://github.com/user-attachments/assets/38ff0e3c-0802-4dbc-be19-15aa05af53bc" />
+- <img width="114" height="48" alt="image" src="https://github.com/user-attachments/assets/eb06a2f4-38f1-4d72-8bc5-77eaf2fb11b9" />
+- Inverted: <img width="114" height="48" alt="image" src="https://github.com/user-attachments/assets/9dd7833c-0782-4b3d-8ae5-5dc82088d233" />
+
+- This is a dark room, so lamp is also required for it to turn green. 
+  -  If the player can navigate the dark rooms, then the check can be cleared. 
+- Aga1 will require the second CT key before the tracker turns green.
+  - <img width="91" height="29" alt="image" src="https://github.com/user-attachments/assets/c343086b-6839-4cae-9bb8-8db8c80cada0" />
+  - <img width="102" height="45" alt="image" src="https://github.com/user-attachments/assets/b32b3d57-8656-405e-8f06-046790feb483" />
+  - Inverted: <img width="112" height="39" alt="image" src="https://github.com/user-attachments/assets/67856495-4105-45fe-a3f8-47e3bad1d2e1" />
+
+
+Because each dungeon can be completed with key logic, the map will show the dungeons green with the required items are discovered. Keys and Big Keys are tracked in the Item Tracker
+
+When all small keys are discovered, the keys will turn green
+ - <img width="116" height="46" alt="image" src="https://github.com/user-attachments/assets/62e3aa39-6ef4-4064-bec0-47120099ddb7" />
+
+
+<img width="587" height="455" alt="image" src="https://github.com/user-attachments/assets/8253c641-caf5-4e91-b397-9ff993c2b9bb" />
 
 NOTE: Standard Mode will show KS on the bottombar.  
   <img width="124" height="26" alt="image" src="https://github.com/user-attachments/assets/c1116418-695a-4d30-8b95-bb4ae4fb4808" />
