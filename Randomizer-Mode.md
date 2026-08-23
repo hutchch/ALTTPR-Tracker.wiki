@@ -77,6 +77,7 @@ NOTE: Standard Mode will show MCK on the bottombar.
 
 ***
 ## Key Sanity
+
 Key sanity refers to big keys, small keys, compasses and maps are shuffled to any check in the game. As with the Map/Compass mode, the item tracker is launched with “?” images for the dungeon prizes. The user must change the dungeon prize. 
 
 <img width="578" height="477" alt="image" src="https://github.com/user-attachments/assets/60066a29-6b7f-4334-839d-5f44a06bed07" />
