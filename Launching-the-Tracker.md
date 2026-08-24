@@ -1,6 +1,7 @@
 When Launching, select the game style settings and press the Launch buttons. (The Items/Map can be launched separately if the scaling needs to be adjusted).
 
-<img width="467" height="902" alt="image" src="https://github.com/user-attachments/assets/d8d24390-c404-42af-8492-5145df4aeea8" />
+<img width="537" height="945" alt="image" src="https://github.com/user-attachments/assets/759a3d95-b001-47e3-93d8-6e84b9ac508b" />
+
 
 Beginning with v1.1.13, the tracker will look for updates and notify when an update is available 
  - <img width="237" height="129" alt="image" src="https://github.com/user-attachments/assets/131aaccc-a882-44ab-88b1-5c84a255baba" />
@@ -104,9 +105,16 @@ Seed Link: (v1.1.17)
 
 Swordless:
 This option is if the swordless option was selected. 
- - <img width="117" height="36" alt="image" src="https://github.com/user-attachments/assets/05f8df72-1874-4158-b54f-0095638ca732" />
+ - <img width="178" height="30" alt="image" src="https://github.com/user-attachments/assets/0e611fce-896f-42f6-9bfa-7ba88340693f" />
  - <img width="343" height="65" alt="image" src="https://github.com/user-attachments/assets/fa19dacf-29b9-4fb4-9fbc-b5f30ae96474" />
  - By default it is set to No. 
+
+Universal Keys (Introduced in v1.1.17)
+This options is for advanced seed types where all the small keys can be used in any dungeon.  
+ - <img width="121" height="33" alt="image" src="https://github.com/user-attachments/assets/7d9a6b40-0fdf-4220-9dd8-760deed5cdab" />
+ - Keys can be purchased at the shops 
+ - Can be found in dungeons
+ - Same Dungeon Item Count as the Retro Mode.
 
 Pseudo Boots (introduced in v1.1.16):
 This option is for the advanced seed types where the player begins with boots, but can only run.  The Boots checks such as bonk rocks are not obtainable until the Pegasus Boots are found
