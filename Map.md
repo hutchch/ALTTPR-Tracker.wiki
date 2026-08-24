@@ -30,7 +30,7 @@ Game Specific Maps:
 
 Settings(introduced in v1.1.17):
 - This is to dynamically change the map and ItemTracker without the need to reload the tracker.
-- <img width="234" height="410" alt="image" src="https://github.com/user-attachments/assets/c6f8565d-701f-4eb7-9414-0749b54d8dba" />
+- <img width="235" height="393" alt="image" src="https://github.com/user-attachments/assets/04e103fd-e309-40d6-b517-e3f443fb090b" />
 - For the various settings See [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
 
 ### Map tracker:
