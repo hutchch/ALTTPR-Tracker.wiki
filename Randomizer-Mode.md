@@ -179,6 +179,10 @@ It is recommended to uncheck the Dungeon Items in the broadcast view for this ve
 
 <img width="282" height="80" alt="image" src="https://github.com/user-attachments/assets/2b18785d-fcad-406f-a930-578be8abab72" />
 
+###
+Seed Options
+Universal Small Keys
+ - This is similar to Retro Mode.  The Item Counts in the dungeon are the same as Retro, but all the small keys work in all dungeons. 
 
 ***
 Item Counts:
