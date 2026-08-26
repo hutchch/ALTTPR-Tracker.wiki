@@ -38,7 +38,7 @@ Dungeon | STD | MC | MCK | KS |
 HC | 6 | 7 | 8 | 8 |
 EP | 3 | 5 | 6 | 7 |
 DP | 2 | 4 | 8 | 9 |
-TOH | | | | 
+TOH | 1 | x | x | x| 
 CT | 0 | 0 | 2 | 2 |
 POD | 5 | 7 | 13 | 14 |
 SP | 6 | 8 | 14 | 15 |
