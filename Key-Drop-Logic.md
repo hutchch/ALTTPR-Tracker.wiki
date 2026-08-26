@@ -5,7 +5,7 @@ Dungeon | Standard Keys | Pot Keys | Enemy Keys | Maximum Keys|
 HC | 1 | 0 | 3 | 4 |
 EP | 0 | 1 | 1 | 2 |
 DP | 1 | 3 | 0 | 4 |
-TOH | | | | 
+TOH | 1 | 0 | 0 | 1 |
 CT | 2 | 0 | 2 | 4 |
 POD | 6 | 0 | 0 | 6 |
 SP | 1 | 5 | 0 | 6 |
