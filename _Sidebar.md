@@ -41,6 +41,7 @@ Troubleshooting
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
 Resources
+ - [All Dungeons KeyDrop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-ADKDF)
  - [Practice ROM](https://github.com/hutchch/ALTTPR-Tracker/wiki/Practice-ROM)
  - [Dark Room Map](https://maplequeensaku.weebly.com/news/a-link-to-the-past-randomizer-dark-room-maps-guide)
  - [Limp_Bagel Prize Tracker](https://prize.shortskates.com/)
