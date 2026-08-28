@@ -33,6 +33,7 @@ Logic
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
  - [Entrance Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Logic)
  - [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
+ - [Shop Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Shop-Sanity)
  - [Key Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Key-Drop-Logic)
 
 Troubleshooting
