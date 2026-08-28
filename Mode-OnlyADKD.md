@@ -8,7 +8,7 @@ This is a mode that all dungeons are in Kakariko Village, with Entrance Shuffle 
 
 For reference here is a good map
 
-<img width="576" height="940" alt="ALTTP-ADKD" src="https://github.com/user-attachments/assets/c7ac4ce2-4c8e-462e-b6ea-9ddba4a13ad7" />
+<img width="776" height="940" alt="ALTTP-ADKD" src="https://github.com/user-attachments/assets/c7ac4ce2-4c8e-462e-b6ea-9ddba4a13ad7" />
 
 ---
 
@@ -16,7 +16,7 @@ The map can be loaded with the .json file below:
  - On the bottom of the map, Select Load
  - <img width="415" height="42" alt="image" src="https://github.com/user-attachments/assets/b2205dcb-e2b9-482f-ad60-4479b606759b" />
  - Browse to the onlyadkd.json file
- - <img width="1572" height="831" alt="image" src="https://github.com/user-attachments/assets/4c3e3fcd-1f7f-4fff-99a0-9bf56e4e8633" />
+ - <img width="1372" height="831" alt="image" src="https://github.com/user-attachments/assets/4c3e3fcd-1f7f-4fff-99a0-9bf56e4e8633" />
 
 
 [onlyadkd.json](https://github.com/user-attachments/files/31566828/onlyadkd.json)
