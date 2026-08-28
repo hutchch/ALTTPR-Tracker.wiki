@@ -1,4 +1,5 @@
-### All Dungeons KeyDrop Follower Shuffle
+### OnlyDungeons(All) KeyDrop
+This is a mode that all dungeons are in Kakariko Village, with Entrance Shuffle and KeyDrop.  The entrances are known.
 
 ```
 /generate preset: jem041/onlyadkdf
@@ -14,11 +15,12 @@ For reference here is a good map
 The map can be loaded with the .json file below:
  - On the bottom of the map, Select Load
  - <img width="415" height="42" alt="image" src="https://github.com/user-attachments/assets/b2205dcb-e2b9-482f-ad60-4479b606759b" />
- - Browse to the adkdf.json file
+ - Browse to the onlyadkd.json file
  - <img width="1572" height="831" alt="image" src="https://github.com/user-attachments/assets/4c3e3fcd-1f7f-4fff-99a0-9bf56e4e8633" />
 
 
-[adkdf.json](https://github.com/user-attachments/files/31560568/adkdf.json)
+[onlyadkd.json](https://github.com/user-attachments/files/31566828/onlyadkd.json)
+
 
 - Right click and save link as
 - <img width="506" height="565" alt="image" src="https://github.com/user-attachments/assets/3d7b5af1-a477-40de-b844-387edb17f573" />
