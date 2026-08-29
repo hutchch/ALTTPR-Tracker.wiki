@@ -67,6 +67,7 @@ For best results here is the launch order that was tested.
  - [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
  - [Shop Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Shop-Sanity)
  - [Key Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Key-Drop-Logic)
+ - [Pots and Enemy Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pots-and-Enemy-Drops)
 
 ***
 ## **Troubleshooting:**
