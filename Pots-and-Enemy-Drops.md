@@ -1,3 +1,4 @@
+# Pots and Enemy Drop
 With this mode, the tracker will read the dungeon counts from the Seed. 
 A bit of technical information
 - Maximum Locations per Dungeon
@@ -12,7 +13,7 @@ A bit of technical information
   - $F5F403
 - Key-Count Seen flag
   - $F5F474 
-
+***
 ## Enemy Drops
 |Location | Enemy | Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
@@ -29,7 +30,7 @@ A bit of technical information
 |MM | 45 | 4 | 1 | 1 | 1 | 52 |
 |TR | 30 | 4 | 1 | 1 | 1 | 39 |
 |GT | 98 | 5 | 1 | 1 | 1 | 106 |
-
+***
 ## Pot Drops
 |Location | Pots| Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
@@ -46,7 +47,7 @@ A bit of technical information
 |MM | 39 | 5 | 1 | 1 | 1 | 47 |
 |TR | 54 | 4 | 1 | 1 | 1 | 61 |
 |GT | 109 | 7 | 1 | 1 | 1 | 119 |
-
+***
 ## Pots and Bones Seed
 |Location | Pots/Enemy| Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
