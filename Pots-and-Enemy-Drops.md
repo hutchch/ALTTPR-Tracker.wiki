@@ -14,6 +14,7 @@ A bit of technical information
 - Key-Count Seen flag
   - $F5F474 
 ***
+
 ## Enemy Drops
 |Location | Enemy | Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
@@ -28,9 +29,10 @@ A bit of technical information
 |TT | 71 | 1 | 1 | 1 | 1 | 75 |
 |IP | 78 | 4 | 1 | 1 | 1 | 85 |
 |MM | 45 | 4 | 1 | 1 | 1 | 52 |
-|TR | 30 | 4 | 1 | 1 | 1 | 39 |
+|TR | 30 | 6 | 1 | 1 | 1 | 39 |
 |GT | 98 | 5 | 1 | 1 | 1 | 106 |
 ***
+
 ## Pot Drops
 |Location | Pots| Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
@@ -38,7 +40,7 @@ A bit of technical information
 |EP | 53 | 1 | 1 | 1 | 1 | 57 |
 |DP | 49 | 4 | 1 | 1 | 1 | 56 |
 |TOH | 39 | 1 | 1 | 1 | 1 | 43 |
-|CT | 23 | 4 | 0 | 0 | 0 | 27 |
+|CT | 25 | 2 | 0 | 0 | 0 | 27 |
 |POD | 44 | 6 | 1 | 1 | 1 | 53 |
 |SP | 62 | 6 | 1 | 1 | 1 | 71 |
 |SW | 83 | 4 | 1 | 1 | 1 | 90 |
@@ -48,12 +50,13 @@ A bit of technical information
 |TR | 54 | 4 | 1 | 1 | 1 | 61 |
 |GT | 109 | 7 | 1 | 1 | 1 | 119 |
 ***
+
 ## Pots and Bones Seed
 |Location | Pots/Enemy| Keys | Big Key | Map | Compass | Total |
 |---|---|---|---|---|---|---|
 |HC | 102 | 4 | 1 | 1 | 0 | 108 |
-|EP | 100 | 1 | 2 | 1 | 1 | 105 |
-|DP | 100 | 1 | 4 | 1 | 1 | 107 |
+|EP | 100 | 2 | 1 | 1 | 1 | 105 |
+|DP | 100 | 4 | 1 | 1 | 1 | 107 |
 |TOH | 71 | 1 | 1 | 1 | 1 | 42 |
 |CT | 55 | 4 | 0 | 0 | 0 | 59 |
 |POD | 96 | 6 | 1 | 1 | 1 | 105 |
