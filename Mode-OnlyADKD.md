@@ -18,9 +18,7 @@ The map can be loaded with the .json file below:
  - Browse to the onlyadkd.json file
  - <img width="1372" height="631" alt="image" src="https://github.com/user-attachments/assets/4c3e3fcd-1f7f-4fff-99a0-9bf56e4e8633" />
 
-
-[onlyadkd.json](https://github.com/user-attachments/files/31566828/onlyadkd.json)
-
+[onlyadkd.json](https://github.com/user-attachments/files/31578773/onlyadkd.json)
 
 - Right click and save link as
 - <img width="506" height="565" alt="image" src="https://github.com/user-attachments/assets/3d7b5af1-a477-40de-b844-387edb17f573" />
