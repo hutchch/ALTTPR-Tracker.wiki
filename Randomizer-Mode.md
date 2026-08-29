@@ -135,6 +135,7 @@ This setting is a throwback to the original The Legend of Zelda. The main concep
   - The Rupee Quiver costs 80 rupees and only appears in one randomly chosen shop!
   - Each Wooden Arrow costs 10 rupees and each Silver Arrow costs 50 rupees.
 - Shops
+  - NOTE: _These are not auto-tracked, and must be manually marked off_
   - Five shops out of a possible nine will be randomly chosen to contain new stock. 
   - This does not include the Bomb Shop or the Potion Shop. One of these shops will contain the Rupee Quiver at a price of 80 rupees. 
   - Additionally, small keys will be available in multiple shops for a price of 100 rupees and there is no limit on how many may be purchased.
@@ -145,11 +146,13 @@ This setting is a throwback to the original The Legend of Zelda. The main concep
   - Keys under pots and keys dropped by enemies remain unchanged. Ten keys have been removed from the item pool (fifteen on harder difficulties). Big keys, maps and compasses remain dungeon-specific and have not been randomized outside of their respective dungeons.
 
 - Take-Any Caves
+  - NOTE: _These are not auto-tracked, and must be manually marked off_
   - Five randomly chosen single-entrance caves/houses (which do not ordinarily lead to an item location) now lead to take-any caves. 
   - Four of these caves offer players the choice between a Heart Container and a Blue Potion refill, and the fifth leads to a sword upgrade (which has been taken from the item pool). 
   - This means there are only 3 swords to be found in the regular item pool.
   - The Heart Containers are bonus ones in addition to the ones existing in the item pool. However it is not possible to have more than a total of 20 hearts. 
   - The Blue Potion refills require you to already have an empty bottle.
+
 
 - Castle Tower “CT” has 2 Checks
   - <img width="188" height="70" alt="image" src="https://github.com/user-attachments/assets/f7d50fa9-5d4c-4d71-94b5-9d3d10c087c9" />
