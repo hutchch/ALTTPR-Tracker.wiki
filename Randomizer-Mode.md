@@ -155,7 +155,7 @@ This setting is a throwback to the original The Legend of Zelda. The main concep
 
 - The Map will show Shops, and The relevant Entrances. 
   - NOTE: _The Shops and Entrances are not auto-tracked, and must be manually marked off_
-  - <img width="875" height="477" alt="image" src="https://github.com/user-attachments/assets/e2a6d08e-9dd0-4311-af88-d92271cf95f3" />
+  - <img width="866" height="467" alt="image" src="https://github.com/user-attachments/assets/435c6f75-bdb3-47c0-ad27-0b6f01de038d" />
 
 - Castle Tower “CT” has 2 Checks
   - <img width="188" height="70" alt="image" src="https://github.com/user-attachments/assets/f7d50fa9-5d4c-4d71-94b5-9d3d10c087c9" />
