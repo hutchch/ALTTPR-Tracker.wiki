@@ -31,6 +31,13 @@ A bit of technical information
 |MM | 45 | 4 | 1 | 1 | 1 | 52 |
 |TR | 30 | 6 | 1 | 1 | 1 | 39 |
 |GT | 98 | 5 | 1 | 1 | 1 | 106 |
+
+NOTE:
+  There are some enemies that need to be destroyed by a certain weapon
+  - <img width="71" height="72" alt="image" src="https://github.com/user-attachments/assets/4ea6d62a-7b69-41d6-9f39-24c67f0f9fe3" />
+  - Although these can be destroyed with a sword, they only count if firerod or bombos destroy them
+  - I don't make the rules.  This is what I observed while testing the logic. 
+
 ***
 
 ## Pot Drops
