@@ -30,7 +30,7 @@ Game Specific Maps:
 
 Settings(introduced in v1.1.17):
 - This is to dynamically change the map and ItemTracker without the need to reload the tracker.
-- <img width="235" height="393" alt="image" src="https://github.com/user-attachments/assets/04e103fd-e309-40d6-b517-e3f443fb090b" />
+- <img width="229" height="522" alt="image" src="https://github.com/user-attachments/assets/e48e6e0d-b167-4f59-9f68-2f140fb20a59" />
 - For the various settings See [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
 
 ### Map tracker:
@@ -78,8 +78,13 @@ If the Boss is defeated, but all items are not collected, it will show a light g
 
 Hovering the mouse over the check will provide the name
  - <img width="213" height="76" alt="image" src="https://github.com/user-attachments/assets/694736df-48d7-40d8-a9b7-de16bf0c0c0d" />
+ - A change with v1.1.18 the checks can be seen
+   - <img width="228" height="70" alt="image" src="https://github.com/user-attachments/assets/9cc9d664-3dd8-4e6e-9c2e-27f7385d7435" />
+   - <img width="249" height="145" alt="image" src="https://github.com/user-attachments/assets/34331011-4a4d-4d2b-afa8-1f8bc388035c" />
+
+
 If you right click a check, you can mark the 
- - <img width="343" height="262" alt="image" src="https://github.com/user-attachments/assets/32b02e7b-0102-416e-a2f4-54dbc2921d79" />
+ - <img width="249" height="185" alt="image" src="https://github.com/user-attachments/assets/e1cc2be6-c5fd-4696-8ec6-53a6b2e4908f" />
  - <img width="124" height="89" alt="image" src="https://github.com/user-attachments/assets/73fd9468-23c8-4e6a-96e1-d16a5a625fb2" />
 
 As with any tracker, the user can click on the checks to clear them or reset.
