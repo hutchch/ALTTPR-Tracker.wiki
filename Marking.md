@@ -63,3 +63,5 @@ A yellow dungeon with a red stripe = The dungeon is accessible, missing required
 Dungeon Cleared (All items collected on Left, and missing an item on Right)
 - <img width="313" height="291" alt="image" src="https://github.com/user-attachments/assets/a8b105ab-bc1d-4524-af66-30bc5e9d2a93" />
 
+v1.1.18 (coming soon) Introduces the ability to see the dungeon chests
+- <img width="272" height="297" alt="image" src="https://github.com/user-attachments/assets/68015bae-f7a0-4015-a935-be5e3a1ee63a" />
