@@ -68,6 +68,10 @@ Because each dungeon can be completed with key logic, the map will show the dung
 When all small keys are discovered, the keys will turn green
  - <img width="116" height="46" alt="image" src="https://github.com/user-attachments/assets/62e3aa39-6ef4-4064-bec0-47120099ddb7" />
 
+With v1.1.18 (coming soon), the dungeon checks can be seen with a mouse over
+ - <img width="275" height="290" alt="image" src="https://github.com/user-attachments/assets/b26b1ee7-82b6-44a1-9a7a-0fd888b0ef63" />
+ - For Map/Compass/SmallKey and KeySanity modes, the dungeon colors will show in quadrants.  If there are checks available a quarter of the dungeon box will show green
+
 
 <img width="583" height="472" alt="image" src="https://github.com/user-attachments/assets/aa575d56-ee78-4379-9507-a9d08d0ebea0" />
 
@@ -117,6 +121,9 @@ Because each dungeon can be completed with key logic, the map will show the dung
 When all small keys are discovered, the keys will turn green
  - <img width="116" height="46" alt="image" src="https://github.com/user-attachments/assets/62e3aa39-6ef4-4064-bec0-47120099ddb7" />
 
+With v1.1.18 (coming soon), the dungeon checks can be seen with a mouse over
+ - <img width="275" height="290" alt="image" src="https://github.com/user-attachments/assets/b26b1ee7-82b6-44a1-9a7a-0fd888b0ef63" />
+ - For Map/Compass/SmallKey and KeySanity modes, the dungeon colors will show in quadrants.  If there are checks available a quarter of the dungeon box will show green
 
 <img width="587" height="455" alt="image" src="https://github.com/user-attachments/assets/8253c641-caf5-4e91-b397-9ff993c2b9bb" />
 
