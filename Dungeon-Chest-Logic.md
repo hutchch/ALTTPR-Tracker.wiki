@@ -86,7 +86,7 @@ Rows are in the order the panel lists them — the order a player normally meets
 | Big Chest | big key | unavailable |
 | Big Key Chest | lamp | **out of logic** |
 | Boss | big key; bow unless enemizer | unavailable |
-| | then lamp | **out of logic** |
+| | then lamp or fire rod | **out of logic** |
 
 ### Desert Palace
 
