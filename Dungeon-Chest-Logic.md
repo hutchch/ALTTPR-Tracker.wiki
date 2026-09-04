@@ -86,7 +86,7 @@ Rows are in the order the panel lists them — the order a player normally meets
 | Big Chest | big key | unavailable |
 | Big Key Chest | lamp | **out of logic** |
 | Boss | big key; bow unless enemizer | unavailable |
-| | then lamp or firerod | **out of logic** |
+| | then lamp | **out of logic** |
 
 ### Desert Palace
 
@@ -257,7 +257,26 @@ Mini Moldorm Cave (5) · Kakariko Well (5) · Blind's Hut (5) · Paradox Cave (7
 Hype Cave (5) · Sahasrahla's Hut (3) · Hookshot Cave (3) · Mire Shed (2) · Super Bunny Cave (2) ·
 Waterfall Fairy (2) · Pyramid Fairy (2) · Escape Sewers (3) · Hyrule Castle (3) · Uncle + Passage (2)
 
-Sub-chests show the parent check's status; there is no per-chest logic for them yet.
+Sub-chests show the parent check's status unless a per-chest rule in `CHECK_SUB_RULES` (map.html)
+says otherwise. A rule only applies while the cave itself is reachable, and can only downgrade a line.
+
+| Check | Chest | Requirement | Without it |
+|---|---|---|---|
+| Kakariko Well | Top | bombs (the bombable wall) | unavailable |
+| Blind's Hut | Top | bombs | unavailable |
+| Paradox Cave | Upper - Left | bombs | unavailable |
+| Paradox Cave | Upper - Right | bombs | unavailable |
+
+In a cave that has rules, a chest **without** one is free by definition and reads `available` even
+while the check as a whole is only possible.
+
+**The check's own colour reflects partial access**: all three read *possible* (yellow) without bombs
+and *available* (green) with them, because some but not all of their chests are obtainable. Kakariko
+Well and Blind's Hut are otherwise free in a normal world and need light-world village access in
+**inverted**; Paradox Cave still needs east Death Mountain, and reads *out of logic* without a light
+source. None of the three is gated on bombs outright any more — most of their chests never needed them.
+
+The other eleven caves have no per-chest rules yet.
 
 ---
 
