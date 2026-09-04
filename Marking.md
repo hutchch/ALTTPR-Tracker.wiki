@@ -28,6 +28,11 @@ The map will automatically clear the check when they are obtained.
  - <img width="364" height="124" alt="image" src="https://github.com/user-attachments/assets/ae314b15-7c0c-4392-9e5a-8ab0c044df2e" />
 Hovering the mouse over the check will provide the name
  - <img width="213" height="76" alt="image" src="https://github.com/user-attachments/assets/694736df-48d7-40d8-a9b7-de16bf0c0c0d" />
+ - With v1.1.18 the mouse over will show the checks and a status
+   - <img width="276" height="65" alt="image" src="https://github.com/user-attachments/assets/7238cdce-db03-4f62-9cf5-e95d7d8f8694" />
+   - <img width="297" height="177" alt="image" src="https://github.com/user-attachments/assets/fcdcc7cf-4220-4bc1-b432-be5bc3087688" />
+   - _Bombs are needed for the Top chest in Kakariko Well_
+
 If you right click a check, you can mark the 
  - <img width="343" height="262" alt="image" src="https://github.com/user-attachments/assets/32b02e7b-0102-416e-a2f4-54dbc2921d79" />
  - <img width="124" height="89" alt="image" src="https://github.com/user-attachments/assets/73fd9468-23c8-4e6a-96e1-d16a5a625fb2" />
