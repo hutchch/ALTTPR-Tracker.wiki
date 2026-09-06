@@ -93,8 +93,8 @@ Rows are in the order the panel lists them — the order a player normally meets
 | Location | Requirement | Without it |
 |---|---|---|
 | Map Chest | — | |
-| Compass Chest | 1+ small key | possible |
-| Big Key Chest | 1+ small key | possible |
+| Compass Chest | 1+ small key | possible with gloves, else unavailable |
+| Big Key Chest | 1+ small key | possible with gloves, else unavailable |
 | Torch | boots | **visible only** |
 | Big Chest | big key | unavailable |
 | Boss | big key + gloves + (lamp or fire rod) + boss item | unavailable |
@@ -106,7 +106,7 @@ Rows are in the order the panel lists them — the order a player normally meets
 | Basement Cage | — | |
 | Map Chest | — | |
 | Big Key Chest | 1+ small key **and** (fire rod or lamp) | unavailable |
-| Compass Chest | big key | unavailable |
+| Compass Chest | big key | **out of logic** with hookshot + (bombs or boots), else unavailable |
 | Big Chest | big key | unavailable |
 | Boss | big key + boss item | unavailable |
 
