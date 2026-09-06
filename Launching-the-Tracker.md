@@ -39,7 +39,7 @@ Dungeon Item Mode is for the Dungeon Item Shuffle from the generated seed.  Typi
 ---
 ### Goal
 
-**GOAL** 
+**GOAL:** 
 The Goal has zero logic features.  It is purely cosmetic and chose not to add to the tracker.  If added, it has no logic behind it. 
  - <img width="368" height="439" alt="image" src="https://github.com/user-attachments/assets/a55f9f52-b1ad-457f-b957-1d15ed22b7c7" />
  - I chose not to have a goal setting in the tracker. Goals: in various trackers the goal setting is almost all cosmetic. The only useful logical item is crystals to open GT.
