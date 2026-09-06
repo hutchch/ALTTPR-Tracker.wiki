@@ -36,12 +36,28 @@ Dungeon Item Mode is for the Dungeon Item Shuffle from the generated seed.  Typi
 * Map/Compasses/Small Key: Maps, Compasses and small keys for the dungeons are shuffled. 
 * Key Sanity: Maps, Compasses, small keys and big keys for the dungeons are shuffled. 
   - <img width="346" height="138" alt="image" src="https://github.com/user-attachments/assets/f9f2b1a4-a06d-433d-b8c4-86e3033f3ca9" />
+---
+### Goal
 
+**GOAL** 
+The Goal has zero logic features.  It is purely cosmetic and chose not to add to the tracker.  If added, it has no logic behind it. 
+ - <img width="368" height="439" alt="image" src="https://github.com/user-attachments/assets/a55f9f52-b1ad-457f-b957-1d15ed22b7c7" />
+ - I chose not to have a goal setting in the tracker. Goals: in various trackers the goal setting is almost all cosmetic. The only useful logical item is crystals to open GT.
+  -  My take: skip the dropdown; if you want anything, a "Ganon Vulnerable: N / all dungeons" readout beside the GT Requirement is only cosmetic and hold no value in the actual logic. 
+  - I chose not to add fluff due to this reason.  Adding a section is meaningless and does nothing in my view, especially if it is only cosmetic.  
+  - This may change and I may conform the other trackers, by adding a meaningless dropdown to the launch page. 
 
 **Ganon Tower Crystal Requirement:**
 This is the setting that the tracker will use to show if GT is green or not on the map.  Match the “Open Tower” in the Goal settings.
 - <img width="405" height="49" alt="image" src="https://github.com/user-attachments/assets/3b441ceb-e85f-4a98-bc60-1ba3551efa94" />
 - <img width="618" height="75" alt="image" src="https://github.com/user-attachments/assets/bc905755-470e-4716-afed-35e40f3c9835" />
+
+**Ganon Vulnerable**
+The Ganon Vulnerable has zero logic features.  It is purely cosmetic and chose not to add to the tracker.  If added, it has no logic behind it. 
+- <img width="351" height="79" alt="image" src="https://github.com/user-attachments/assets/e2791478-eb2e-46c4-be47-07e9ba09d88a" />
+
+---
+### Gameplay
 
 **World State Mode:**
 Mode refers to the World state.  Standard is the typical escape, and Open is without escape. 
@@ -84,6 +100,8 @@ This option is if enemies are random or shuffled.
  - Select Yes if the Seed was generated with any other option
  - <img width="316" height="151" alt="image" src="https://github.com/user-attachments/assets/f924be5c-86da-4217-90ab-108ca1c53a96" />
 
+---
+
 Race Mode:
 This will set the tracker to be TARC Racing compliant.  
  - <img width="235" height="50" alt="image" src="https://github.com/user-attachments/assets/0ee9dd52-131f-4c98-a673-2918ef2a5c4d" />
@@ -99,7 +117,7 @@ This provides a way to load presets, such as Lord Seed, which will load enemizer
 
 Seed Link: (v1.1.17)
  - This will pull the meta data from alttpr.com (Only works will alttpr.com, the other sites will not work)
- - <img width="398" height="53" alt="image" src="https://github.com/user-attachments/assets/c8854318-8428-4c8b-a65d-71922ccdb522" />
+ - <img width="495" height="39" alt="image" src="https://github.com/user-attachments/assets/769e3f06-fb35-421b-abca-382c7459ef4c" />
 
 ***
 
@@ -154,5 +172,4 @@ This option is for advanced seed types where the various bonk locations could co
 - Launch Both
   - This will launch both the ItemTracker and the Map
 
-## Goal Settings
- I chose not to have a goal setting in the tracker. Goals: in various trackers the goal setting is almost all cosmetic. It derives from — opentowercount (crystals to open GT), which is the only one logic reads and which you already have as "Ganon's Tower Requirement". My take: skip the dropdown; if you want anything, a "Ganon Vulnerable: N / all dungeons" readout beside the GT Requirement is only cosmetic and hold no value in the actual logic. I chose not to add fluff due to this reason.  Adding a section is meaningless and does nothing in my view, especially if it is only cosmetic.  This may change and I may conform the other trackers, by adding a meaningless dropdown to the launch page. 
+
