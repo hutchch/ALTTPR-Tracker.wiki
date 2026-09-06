@@ -36,6 +36,7 @@ Logic
  - [Shop Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Shop-Sanity)
  - [Key Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Key-Drop-Logic)
  - [Pots and Enemy Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pots-and-Enemy-Drops)
+ - [Glitch Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Glitch-Logic)
 
 Troubleshooting
  - [Download gives a Warning](https://github.com/hutchch/ALTTPR-Tracker/wiki/GitHub-download-Fails)
