@@ -74,3 +74,277 @@ NOTE:
 |MM | 82 | 6 | 1 | 1 | 1 | 91 |
 |TR | 79 | 6 | 1 | 1 | 1 | 88 |
 |GT | 187 | 8 | 1 | 1 | 1 | 198 |
+
+---
+# Pottery shuffle & enemy drops — v1.1.18
+
+Three related shuffles put items in places that are not chests:
+
+| Shuffle | What becomes a location | Setting |
+|---|---|---|
+| **Key Drop** | the handful of pots and enemies that hold a *small key, big key or map/compass* | Pottery = Keys / Cave + Keys, Enemy Drop = Keys |
+| **Pottery Shuffle** | *every* pot in the selected pool (~830 pots game-wide) | Pottery = Cave / Reduced / Clustered / Non-empty / Dungeon / Lottery |
+| **Enemy Drop** | *every* underworld enemy (~1,175 drops) | Enemy Drop = Underworld |
+
+Key Drop is a named-location feature — the drops appear by name on the dungeon
+hover card (`KEYDROP_LOCS` in `js/dngpanel.js`) and are documented in
+`DUNGEON-LOGIC-README.md`. This file covers the two *bulk* shuffles, where
+hundreds of locations exist and naming each one on a card is not useful.
+
+---
+
+## 1. The settings and what they derive
+
+Launcher (`index.html`) has two dropdowns:
+
+```
+Pottery Shuffle : None | Keys | Cave | Cave + Keys | Reduced |
+                  Clustered | Non-empty | Dungeon | Lottery
+Enemy Drop      : None | Keys | Underworld
+```
+
+Those two values drive six legacy boolean flags, which is what the rest of the
+tracker actually reads. The derivation lives in `index.html` (`getSettings`) and
+is mirrored by `applyDropModes()` in `map.html` for the Seed Options menu:
+
+| Flag | True when |
+|---|---|
+| `alttp-pottery` | (the mode name itself, verbatim) |
+| `alttp-keydrop` | Pottery is `keys` or `cavekeys` |
+| `alttp-pot-drops` | Pottery is any *full* mode: `cave`, `cavekeys`, `reduced`, `clustered`, `nonempty`, `dungeon`, `lottery` (`POTTERY_FULL`) |
+| `alttp-enemy-keydrop` | Enemy Drop is `keys` |
+| `alttp-enemy-drops` | Enemy Drop is `all` (labelled "Underworld") |
+| `alttp-keydrop-all`, `alttp-pots-bones` | never — the two combined toggles were retired when the dropdowns landed |
+
+Which modes shuffle pots **inside dungeons** matters for the dungeon hover card:
+
+```js
+POTTERY_DUNGEON_MODES = { dungeon, lottery, reduced, clustered, nonempty }
+```
+
+`cave`, `cavekeys` and `keys` do not touch dungeon pots, so a dungeon card shows
+no pot rows in those modes even though pot markers appear out on the map.
+
+The settings reach the two windows three ways, all of which are idempotent:
+the map's URL query string at launch, `localStorage`, and a
+`{type:'setting'}` BroadcastChannel relay when they are changed from the map's
+gear menu.
+
+---
+
+## 2. Where the bits live
+
+Both shuffles publish into one SRAM block, the same one Key Drop uses:
+
+```
+KEYDROP_START = SAVEDATA_START + 0x7018 = $F66018
+KEYDROP_LEN   = 0x4a0
+    +0x000 .. +0x24F   pot drops      (2 bytes per room, room*2)
+    +0x250 .. +0x49F   enemy drops    (same layout)
+```
+
+`js/items.js` issues that read whenever `anyKeyDropFlag() || potteryFlag()`,
+stores the array as `window._lastKeyDropData`, calls
+`window.updateKeyDropFlags(data)` and broadcasts `{type:'keydrops'}` so the map
+gets the same array without a second WebSocket.
+
+The map never reads this block itself. If the item tracker is closed, pot and
+drop rows show as un-collected — logic still works, progress does not.
+
+---
+
+## 3. The location table — `js/potlocations.js`
+
+71 KB, generated, **not hand-edited**. Converted from Muffins Tracker 2.0
+(`../alttptracker-react_rewrite`): `src/data/sramLocations.ts` for the SRAM
+bits, `src/data/logic/logic_regions.ts` for the requirements. Regenerate from
+those rather than patching it.
+
+```
+window.POT_LOCATIONS[roomId] = {
+  name : "Eastern Big Key",     // room name from the source
+  dng  : "ep",                  // dungeon key, or null outside one
+  pots : [[offset, mask, label, isKeyPot?, reqIndex?], …],
+  drops: [[offset, mask, label, isKeyPot?, reqIndex?], …]
+}
+```
+
+| | |
+|---|---|
+| Rooms | 221 |
+| Pots | 831 (19 of them key pots) |
+| Enemy drops | 1,175 |
+| Distinct requirements | 20 entries in `POT_REQS` (index 0 = none) |
+| Pots carrying a requirement | 786 |
+| Rooms attributed to a dungeon | 166 — hc 19, ip 21, gt 20, mm 16, tr 14, pod 13, ep 12, sp 12, tt 11, dp 9, sw 8, toh 6, ct 5 |
+
+`offset` indexes the **key-drop block**, absolute — pots already sit in the
+first half and drops already carry their `+0x250`, so no adjustment is applied
+when reading them (unlike named Key Drop entries, which are stored as
+`{kind:'drop'}` and get `+0x250` at read time).
+
+`dng` comes from the room name's prefix, because the source has no dungeon field
+for these types. A room whose name does not start with a dungeon word is treated
+as overworld and gets a map marker instead of a card row.
+
+`reqIndex` points into `POT_REQS`, where each entry is
+`[openRequirement, invertedRequirement]`:
+
+```
+''            nothing needed
+'a+b'         all of
+'a|b'         any of
+{allOf/anyOf} a nested tree, for the handful that need one
+```
+
+The reference logic covers 1,514 of the 2,006 locations; the rest default to
+free.
+
+---
+
+## 4. Logic — what gates a pot
+
+Two independent gates, both applied everywhere a pot is drawn or counted:
+
+**Can you get to the room?** `potEntranceReachable(name)` calls
+`window.EntLogic.checkEntranceAvailability(name, window._entLogicItems(), prizes)`
+— the same entrance logic the entrance markers use, so pots follow the selected
+Logic Mode (No Glitches / OWG / HMG / No Logic) for free.
+
+> This is deliberately the *entrance* test, not `entranceUnavailable()`, which
+> returns false whenever entrance shuffle is off and would paint every pot green.
+
+**Do you hold what the pot asks for?** `window.potReqMet(reqIndex)` in
+`js/dngpanel.js` evaluates the requirement with `evalPotReq` / `potToken`:
+
+| Token | Means |
+|---|---|
+| `moonpearl`, `hammer`, `boots`, `bomb`, `cape`, `byrna`, `somaria`, `hookshot`, `flippers` | the item |
+| `lantern` | `items.lamp` |
+| `glove` | gloves ≥ 1 |
+| `canHitSwitch` | bomb, sword, hammer, bow, boomerang, somaria, byrna, fire rod or ice rod |
+| `canExtendMagic` | half magic **or** a bottle — an approximation of the reference tracker's magic budget |
+| anything else | **true** — an unknown token never blocks |
+
+`canExtendMagic|16` carries its own pipe, so it is matched before `|` is treated
+as "any of".
+
+**The known ceiling:** there is no region graph. The reference tracker models
+933 regions and their exits; this tracker checks "can you reach the entrance"
+and "do you hold the items", nothing in between. A pot behind a big-key door
+inside a reachable dungeon therefore reads as available. That is the one piece
+of pot logic still to port.
+
+---
+
+## 5. On the map
+
+Pots attach to the map in two ways.
+
+**Rooms that already have a check dot** get their pots as extra hover rows.
+`checkSubsFor(id)` folds them into the same `CHECK_SUBS` shape the multi-chest
+caves use, with kind `'potloc'`; `checkSubSummary` then drives both the dot's
+colour and its quadrant fill, so a cave with 2 chests and 5 pots is one dot with
+one combined count. Two lookup tables handle the awkward cases:
+
+```js
+POT_ROOM_TO_CHECK = {           // room whose pots belong to an existing check
+  'Sick Kids House'        : 68,   // check's flag is an NPC flag, not a room flag
+  'Blinds Hideout'         : 15,   // 0x119 is the rest of Blind's Hut (0x11d)
+  'Hookshot Cave (Middle)' : 22,
+  'Superbunny Cave (Bottom)': 11,
+  'Old Man Cave (East)'    : 75
+};
+POT_CHECK_SKIP = { 21: 1 };     // Hookshot Cave Bot. R — check 22 lists them
+```
+
+**Rooms with no check at all** — Lumberjack's House, for instance — get a marker
+of their own, placed on the entrance that leads there. `ENTRANCES` already has
+every door's position, so this costs a lookup rather than a new table. Marker
+positions apply `ENT_OFFSET_X/Y = -2.0`, because the entrance table's
+coordinates sit 2% down and right of where the doors draw. Sub-rooms fold into
+their parent by name (`Old Man House Back`, `Bumper Cave (bottom)`), so a cave's
+pots land on one marker rather than three overlapping ones.
+
+Colours come from the same two gates as everything else: the header word in
+`showPotHover` and the dot colour in `refreshPotDots` both read
+`potEntranceReachable` and `potReqMet`, so the hover can never disagree with the
+dot under it.
+
+---
+
+## 6. On the dungeon hover card
+
+`dropRollup(key)` in `js/dngpanel.js` (exposed as `window.dungeonDropRollup`)
+returns one row per room, appended below the dungeon's named chests:
+
+```
+Eastern Big Key      3/9
+Eastern Courtyard    0/12
+```
+
+* pot entries are included when the mode is in `POTTERY_DUNGEON_MODES`
+* enemy entries are included when Enemy Drop = Underworld
+* neither on → no rows at all, and `js/potlocations.js` is never even loaded
+
+Row colour, from `done`, `total` and `blocked` (blocked = not taken *and*
+`potReqMet` false):
+
+| Condition | Shown as |
+|---|---|
+| `done >= total` | cleared |
+| everything left is blocked | unavailable |
+| some blocked | possible |
+| otherwise | inherits the dungeon's own status |
+
+**Enemizer collapses the enemy side.** When enemizer is on, which enemy died in
+which room is randomised, so naming the room tells you nothing. Every enemy drop
+in the dungeon folds into a single row instead, while pots stay listed per room:
+
+```
+Eastern Rupees       0/2
+…
+Enemies              0/57
+```
+
+**Hyrule Castle** has no dungeon square, so its rollup is reached from the map's
+check hovers instead — `CHECK_SUB_DUNGEON` maps checks 96, 98 and 104 to `hc`
+and `dungeonRollupRows(id)` appends the same rows there. It is the same
+function, so the two can never drift.
+
+---
+
+## 7. Loading and gating
+
+`js/potlocations.js` is **not** in a `<script>` tag. It is fetched on demand:
+
+```js
+window.potDataNeeded()      // pottery !== 'none' || enemyDrops === 'yes'
+window.ensurePotLocations(cb)  // injects the script once, then rebuilds dots,
+                               // refreshes logic and any open hover card
+```
+
+The map calls it at startup when the settings need it, and again from
+`applyDropModes()` the moment either dropdown is changed — so switching Pottery
+Shuffle on mid-session works without a reload, and a seed with no pottery never
+pays the 71 KB.
+
+Both `js/dngpanel.js` and `js/potlocations.js` are versioned (`?v=NNNN`).
+**Bump the version whenever either changes** — Electron caches `file://` scripts
+across relaunches and a stale copy fails silently.
+
+---
+
+## 8. Known gaps
+
+1. **No region reachability** — section 4. The single biggest source of
+   optimistic pot colours.
+2. **Unknown requirement tokens return true**, same convention as the entrance
+   logic. Safe direction (never hides something obtainable), but not exact.
+3. **Pot progress needs the item tracker open** — the map does not read the
+   key-drop SRAM block itself.
+4. **Mode pools are not modelled.** The tracker treats every full pottery mode
+   the same: `POT_LOCATIONS` lists all ~830 pots, so Reduced, Clustered and
+   Non-empty show the full pool rather than their actual subset. The cartridge's
+   per-dungeon totals (`$F65410` / `$F5F4B0`) are the accurate count in those
+   modes; the room rows are an upper bound.
