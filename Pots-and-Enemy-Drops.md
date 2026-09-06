@@ -114,7 +114,6 @@ is mirrored by `applyDropModes()` in `map.html` for the Seed Options menu:
 | `alttp-pot-drops` | Pottery is any *full* mode: `cave`, `cavekeys`, `reduced`, `clustered`, `nonempty`, `dungeon`, `lottery` (`POTTERY_FULL`) |
 | `alttp-enemy-keydrop` | Enemy Drop is `keys` |
 | `alttp-enemy-drops` | Enemy Drop is `all` (labelled "Underworld") |
-| `alttp-keydrop-all`, `alttp-pots-bones` | never — the two combined toggles were retired when the dropdowns landed |
 
 Which modes shuffle pots **inside dungeons** matters for the dungeon hover card:
 
