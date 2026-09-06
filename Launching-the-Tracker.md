@@ -153,3 +153,6 @@ This option is for advanced seed types where the various bonk locations could co
   - The Various Settings will effect the logic
 - Launch Both
   - This will launch both the ItemTracker and the Map
+
+## Goal Settings
+ I chose not to have a goal setting in the tracker. Goals: in various trackers the goal setting is almost all cosmetic. It derives two numbers — opentowercount (crystals to open GT), which is the only one logic reads and which you already have as "Ganon's Tower Requirement". My take: skip the dropdown; if you want anything, a "Ganon Vulnerable: N / all dungeons" readout beside the GT Requirement is only cosmetic and hold no value in the actual logic. 
