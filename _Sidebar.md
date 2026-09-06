@@ -54,5 +54,6 @@ Resources
    - [OpenTracker](https://github.com/trippsc2/OpenTracker/) (Release on right side) 
    - [EmoTracker](https://github.com/EmoTracker-Community/EmoTracker) (Release on right side)
    - [ALTTPR Community Tracker](https://alttprtracker.mfns.dev/) (Webpage) 
+   - [MFNs2.0 Tracker](https://volatile.alttprtracker.mfns.dev/) (Webpage)
    - [Stonks Stat Tracker](https://thettracker.vercel.app/) (Webpage) 
    - [Prize Tracker](https://prize.shortskates.com/) (Webpage)
