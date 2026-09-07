@@ -76,7 +76,7 @@ If the Boss is defeated, but all items are not collected, it will show a light g
  - <img width="101" height="103" alt="image" src="https://github.com/user-attachments/assets/08b29a4e-de33-46f7-9e27-6d0d0a389bd3" />
  - With v1.1.18 - if there are items remaining it will show in a quadrant, and no longer show a light grey. 
    - <img width="286" height="292" alt="image" src="https://github.com/user-attachments/assets/5a666d19-efda-4e21-aa75-5072196dbac2" />
-   - ![Uploading image.png…]()
+   - <img width="286" height="292" alt="image" src="https://github.com/user-attachments/assets/75fc48d6-f863-4875-8bd4-3477257ec195" />
 
 
 Hovering the mouse over the check will provide the name
