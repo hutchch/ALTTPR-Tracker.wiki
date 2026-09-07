@@ -74,6 +74,9 @@ The Dungeons will show Cleared if the boss is defeated and all items are collect
  - <img width="109" height="103" alt="image" src="https://github.com/user-attachments/assets/aebc62b2-5fb8-4263-823f-210c896b9360" />
 If the Boss is defeated, but all items are not collected, it will show a light grey color
  - <img width="101" height="103" alt="image" src="https://github.com/user-attachments/assets/08b29a4e-de33-46f7-9e27-6d0d0a389bd3" />
+ - With v1.1.18 - if there are items remaining it will show in a quadrant, and no longer show a light grey. 
+   - <img width="286" height="292" alt="image" src="https://github.com/user-attachments/assets/5a666d19-efda-4e21-aa75-5072196dbac2" />
+   - ![Uploading image.png…]()
 
 
 Hovering the mouse over the check will provide the name
