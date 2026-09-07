@@ -14,6 +14,10 @@ document covers everything you need to integrate with **GET** and **POST**.
 ## 1. Enabling the API
 
 In the launcher, open **App Settings** (the ⚙ button) → **Items API**:
+ - <img width="681" height="235" alt="image" src="https://github.com/user-attachments/assets/a6225beb-9529-4d7d-a050-4f9ed6b86757" />
+Enable the checkbox
+ - <img width="320" height="537" alt="image" src="https://github.com/user-attachments/assets/add8647d-97b4-4d2d-a1c4-535000c35f60" />
+
 
 | Setting          | Default       | Notes                                                        |
 | ---------------- | ------------- | ------------------------------------------------------------ |
