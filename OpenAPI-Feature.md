@@ -382,3 +382,5 @@ A few notes worth knowing when you test with your overlay:
  - Two tier mappings are best-effort guesses at your tracker's encoding: tunic and flute (→ 2=have / 3=activated). 
  - The WS server only has data to send while the Item Tracker window is open (it's the source), same as the REST API.
 
+An example:
+[Racing_Overlay.zip](https://github.com/user-attachments/files/31961010/Racing_Overlay.zip)
