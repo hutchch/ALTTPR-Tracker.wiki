@@ -96,7 +96,7 @@ Feature was introduced in v1.1.13
  - Will support sounds that a standard browser will play.  Recommend a 1-10 second .mp3, or .wav soundclip
  - This was moved to the Item Sounds iv v1.1.18 (See image below)
 
-### ITEM SOUNDS (v1.1.14)
+### ITEM SOUNDS
  - New with v1.1.14 option for Item Sounds
  - <img width="280" height="40" alt="image" src="https://github.com/user-attachments/assets/e8150c9c-fe44-4094-ac32-456f95efa63a" />
  - Each Item can have a sound added to it
