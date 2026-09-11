@@ -26,6 +26,7 @@ Using the Tracker
    - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#other-mode)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
+   - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View/_edit#item-animation)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
  - [OpenAPI](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
 
