@@ -2,14 +2,14 @@
 This is a mode that all dungeons are in Kakariko Village, with Entrance Shuffle and KeyDrop.  The entrances are known.
  - It is launched using the button from the launch page 
  - <img width="946" height="420" alt="image" src="https://github.com/user-attachments/assets/d1796985-ff32-4aae-a3a6-4038a1ef6812" />
-
-
+---
+The seed can be generated using the bot "PedChicken" on Discord
 ```
 /generate preset: jem041/onlyadkdf
 ```
 ---
 
-For reference here is a good map
+For reference here is a good map for [Original Imgur Map](https://i.imgur.com/5pOZ6Pv.png)
 
 <img width="776" height="940" alt="ALTTP-ADKD" src="https://github.com/user-attachments/assets/c7ac4ce2-4c8e-462e-b6ea-9ddba4a13ad7" />
 
