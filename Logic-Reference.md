@@ -47,7 +47,7 @@
 | **SP** | Moon Pearl + Mirror + Flippers + DW South | Hookshot (+ Hammer) |
 | **SW** | Moon Pearl + DW NW | Firerod (+ Sword) |
 | **TT** | Moon Pearl + DW NW | Hammer |
-| **IP** | Moon Pearl + Flippers + Titans Mitt + Bombos/Firerod | Hammer+Hookshot; 2 keys OR 1 key+Somaria (KS/MCK) |
+| **IP** | Moon Pearl + Flippers + Titans Mitt + Bombos/Firerod | Hammer+Hookshot OR Hammer+Somaria; 2 keys OR 1 key+Somaria (KS/MCK) |
 | **MM** | Flute + Titans Mitt + assigned Medallion + Boots/Hookshot | Somaria + Lamp |
 | **TR** | Moon Pearl + Hammer + Titans Mitt + Somaria + assigned Medallion + Sword | Firerod + Lamp |
 | **GT** | N crystals (configurable 1–7) | N crystals |
