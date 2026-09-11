@@ -25,6 +25,7 @@ Using the Tracker
    - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#key-sanity)
    - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#other-mode)
+   - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
    - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-animation)
    - [Item Sounds](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-sounds)
