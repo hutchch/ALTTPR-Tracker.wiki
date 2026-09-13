@@ -43,10 +43,7 @@ Setup LUA Scripting in SNES9x-rr
 - It will load 
 
 ## Tweaks 
-- <img width="381" height="257" alt="image" src="https://github.com/user-attachments/assets/4a96654e-d44a-413b-8a75-ac6d1405b09c" />
-- <img width="377" height="352" alt="image" src="https://github.com/user-attachments/assets/d3fac0b4-0bfb-4c65-aab7-4e8ba9c44b04" />
-- <img width="232" height="285" alt="image" src="https://github.com/user-attachments/assets/d1613f1a-4f93-43e4-b3ae-cf5fe5ad99f8" />
- 
+<img width="731" height="1236" alt="image" src="https://github.com/user-attachments/assets/5c71b274-4b3b-4331-bd9c-05c4a54a11ed" />
 
 
 ***
