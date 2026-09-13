@@ -43,6 +43,9 @@ Setup LUA Scripting in SNES9x-rr
 - It will load 
 
 ## Tweaks 
+- Unselect Pause When Inactive in the Emulation Settings
+- Uncheck Bilinear Filtering in Display Settings
+
 <img width="731" height="1236" alt="image" src="https://github.com/user-attachments/assets/5c71b274-4b3b-4331-bd9c-05c4a54a11ed" />
 
 
