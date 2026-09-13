@@ -17,19 +17,13 @@ Download SNES9x-emunwa
 [Releases · Skarsnik/snes9x-emunwa](https://github.com/Skarsnik/snes9x-emunwa/releases)
 
 Right click and Extract All
-- <img width="304" height="241" alt="image" src="https://github.com/user-attachments/assets/463a31ab-c155-4085-a06a-9abb01471a2a" />
-- <img width="601" height="302" alt="image" src="https://github.com/user-attachments/assets/9ca7d7dc-06fb-4c9a-a0de-be8e231a49a2" />
 
-Launch the executable - you may get the following:
-- <img width="376" height="341" alt="image" src="https://github.com/user-attachments/assets/ed140cc5-e1ee-4b9b-bc3b-a9d6e217405f" />
+Launch the executable - you may get the an error
 - Select the More info option and run anyways
-- <img width="377" height="351" alt="image" src="https://github.com/user-attachments/assets/0f143f10-8300-4f92-88ce-c3e319b26ff7" />
 
 Under Netplay select the Enable Emu  Network Control
-- <img width="480" height="258" alt="image" src="https://github.com/user-attachments/assets/06319842-2d43-4f41-afa9-9451c48b672c" />
 
 Under Emulation, turn off the Pause/Pause when Inactive
-- <img width="235" height="157" alt="image" src="https://github.com/user-attachments/assets/d3552caf-e79b-48ae-a6d1-b857927ea0ae" />
 
 
 Websocket Install
