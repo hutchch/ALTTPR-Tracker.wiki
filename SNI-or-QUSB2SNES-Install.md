@@ -1,7 +1,8 @@
 # WINDOWS 
 ### SNI
 (PREFERRED APPLICATION)
-- Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases) NOTE: Most common is the Windows-amd64.zip 
+- Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases) 
+  - NOTE: Most common is the Windows-amd64.zip 
 - Extract the .zip Launch the sni application
 
 - For ease, Create a Shortcut
@@ -25,6 +26,19 @@
 # MacOS
 ### SNI
 (PREFERRED APPLICATION)
+- Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases) 
+  - NOTE: darwin-universal.tar.gz is the one for macOS
+ 
+- Extract the .zip Launch the sni application
+  - sni in the folder 
+
+If you get a prompt (Apple cound not verify sni...), select Done
+ - Open Settings from applications
+ - Scroll to Privacy and Security. Look for “sni” was blocked and select “Open Anyways”
+NOTE SNI will launch a terminal window unless it is set up as an app.
+NOTE: It may work better if launched after opening RetroArch and loading the game.
+In the taskbar there should be an icon
+
 - Create SNI as an app
   - Create a folder called SNI.app on your desktop
   - Inside the folder, created the following folders Contents, MacOS, Resources
@@ -46,3 +60,8 @@
 - Copy the sni executable to the MacOS folder
 - Copy the files into the Resources folder
 - I created my own icon.icns but you can do whatever
+
+Now that sni.app copy it to your applications and you are done. 
+
+
+
