@@ -65,3 +65,7 @@ Dungeon Cleared (All items collected on Left, and missing an item on Right)
 
 v1.1.18 (coming soon) Introduces the ability to see the dungeon chests
 - <img width="272" height="297" alt="image" src="https://github.com/user-attachments/assets/68015bae-f7a0-4015-a935-be5e3a1ee63a" />
+- Can skip chests by clicking on the check
+  - <img width="220" height="242" alt="image" src="https://github.com/user-attachments/assets/fec1af85-350b-43ee-b3bf-e2157eddf6ca" />
+  - <img width="211" height="241" alt="image" src="https://github.com/user-attachments/assets/3623fc38-bf0f-47d2-ad09-2fafd3d64f83" />
+  - It will remove the check from the count and mark it as skipped. (Only useful if it is an item.  if map or compass then it can be ignored). 
