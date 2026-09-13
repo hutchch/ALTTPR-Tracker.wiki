@@ -15,17 +15,10 @@ For best results here is the launch order that was tested.
 # RetroArch Download and Install 
 Download Retroarch https://www.retroarch.com/
 
-Click on the DOWNLOAD tab
-- <img width="436" height="159" alt="image" src="https://github.com/user-attachments/assets/5c7dc569-0011-4371-a097-f06cde29f082" />
-
-Scroll down and find macOS 10.13 and later(Apple Silicon/Intel)
-- <img width="254" height="653" alt="image" src="https://github.com/user-attachments/assets/771ad77e-0d1a-486a-82a6-8511fbe36dfa" />
-
-Download the Universal 
-- <img width="335" height="96" alt="image" src="https://github.com/user-attachments/assets/e8e15c8a-5108-44ce-888d-7affd210a4f3" />
-
-Run the installation
-- <img width="529" height="139" alt="image" src="https://github.com/user-attachments/assets/79ef93ba-9df9-4417-9f8f-6265af02b959" />
+- Click on the DOWNLOAD tab
+- Scroll down and find macOS 10.13 and later(Apple Silicon/Intel)
+- Download the Universal 
+- Run the installation
 - Drag the App into the Applications Folder
 - The install is complete
 
@@ -70,61 +63,6 @@ Select the start directory.  For convenience I created a folder called Games in 
 <img width="1514" height="260" alt="image" src="https://github.com/user-attachments/assets/069574ec-53d8-417b-817a-86191f449101" />
 
 
-***
-
-Websocket Install
-SNI or QUSB2SNES
-The requirement is an emulator that supports LUA bridge or websocket access. - EmoTracker has it built in.  
-
-### SNI
-Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases)
-
-Extract the .zip
-Launch the sni application
-- If you get a prompt as shown, select Done
-  - <img width="574" height="422" alt="image" src="https://github.com/user-attachments/assets/9640353e-22db-4f08-a175-f43e5443453b" />
-  - Open Settings from application
-    - <img width="122" height="144" alt="image" src="https://github.com/user-attachments/assets/8fd17959-95ec-4a6e-8a96-d768026a82e8" />
-    - Scroll to Privacy and Security.  Look for “sni” was blocked and select “Open Anyways” 
-    - <img width="481" height="194" alt="image" src="https://github.com/user-attachments/assets/b1a11870-54c1-40c4-93be-c8d7a1b95673" />
-
-
-- <img width="600" height="63" alt="image" src="https://github.com/user-attachments/assets/b20c46d0-9329-4d90-92d3-592e5bad6874" />
-- it will launch a terminal window 
-  - NOTE: It may work better if launched after opening RetroArch and loading the game.
-  - <img width="666" height="394" alt="image" src="https://github.com/user-attachments/assets/2569250f-5469-47b2-a4e9-098b3e37ff6c" />
-
-In the taskbar there should be an icon
-- <img width="337" height="252" alt="image" src="https://github.com/user-attachments/assets/0f93b9be-23c0-475c-a854-84cf451ad530" />
-
-When RetroArch is running it will show under the devices
-- <img width="604" height="246" alt="image" src="https://github.com/user-attachments/assets/0fa7e5ee-435b-4cfa-8e48-6cf9a8305b3e" />
-
-### Create SNI as an app
-  - Create a folder called SNI.app on your desktop
-  - Inside the folder, created the following folders Contents, MacOS, Resources
-  - create a file called info.plist at the root of the Contents folder
-   - Using a file editor past the following:
-
-```
- <?xml version="1.0" encoding="UTF-8" standalone="no"?><plist version="1.0">
-  <dict>
-    <key>CFBundleDisplayName</key>
-    <string>SNI</string>
-    <key>CFBundleExecutable</key>
-    <string>SNI</string>
-    <key>CFBundleIconFile</key>
-    <string>icon.icns</string>
-</dict>
-</plist>
-```
- - <img width="657" height="210" alt="image" src="https://github.com/user-attachments/assets/0cf18a85-7bef-4db5-9d93-3b37f5efbd15" />
- - Copy the sni executable to the MacOS folder
- - Copy the files into the Resources folder
- - <img width="488" height="396" alt="image" src="https://github.com/user-attachments/assets/53da6687-6b94-49b3-a367-143879672739" />
- - I created my own icon.icns but you can do whatever 
-
-***
 
 ### QUSB2SNES (Either this or SNI)
 
@@ -133,13 +71,6 @@ Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik
 
 
 ***
-
-## Tracker Install:
-Download the Hutch-ALTTPR Tracker from[ https://github.com/hutchch/ALTTPR-Tracker/releases](https://github.com/hutchch/ALTTPR-Tracker/releases)
-- <img width="598" height="483" alt="image" src="https://github.com/user-attachments/assets/a3aa5d17-cc8e-40e7-b128-b96f06132811" />
-- Launch the .dmg file
-  - Drag the application to the Applications folder
-  - <img width="521" height="362" alt="image" src="https://github.com/user-attachments/assets/1ade191a-8672-4fe6-a459-01ed85e911c8" />
 
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
