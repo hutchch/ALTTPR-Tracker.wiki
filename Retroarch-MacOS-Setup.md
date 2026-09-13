@@ -27,50 +27,17 @@ Download Retroarch https://www.retroarch.com/
 
 ## SETUP:
 
-Select Settings:
+Follow the settings from https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup#setup
 
-<img width="515" height="424" alt="image" src="https://github.com/user-attachments/assets/e8367b0a-2c52-4dee-8d84-ca8b6c2da146" />
+### Websocket Install 
+**THIS IS REQUIRED**
 
-In Settings under “User Interface”  turn off the pause content settings as shown below.
+SNI or QUSB2SNES
 
-<img width="607" height="206" alt="image" src="https://github.com/user-attachments/assets/71447ebc-b453-42be-b296-075759b2be1b" />
-
-Next set your Game Directory - Scroll down to file browser
-
-<img width="547" height="404" alt="image" src="https://github.com/user-attachments/assets/4801badf-3ef1-45f9-9152-c6589f7be52e" />
-
-Select the start directory.  For convenience I created a folder called Games in the root of the C: This is where all games are downloaded to.
-
-<img width="615" height="109" alt="image" src="https://github.com/user-attachments/assets/b0b952e8-b2ba-417e-acff-e0a0a24282ba" />
-
-
-
-
-- Setup the network.
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/28016797-fc42-4d2b-8e9e-a449b44f5dc9" />
-
-- Select Network
-<img width="698" height="104" alt="image" src="https://github.com/user-attachments/assets/819b702c-d4b0-4ad4-b7a6-ba0907da3311" />
-
-    - Scroll to the bottom, and set the Network Commands to ON
-<img width="1576" height="224" alt="image" src="https://github.com/user-attachments/assets/9a4174e5-8dc4-49f4-b4b6-0d6d7f70ee69" />
-
-- Install the Core 
-  - Navigate to the Main Menu, and Select Load Core
-<img width="1346" height="234" alt="image" src="https://github.com/user-attachments/assets/27ddceec-9e7b-47e5-b26d-24c64207cdfe" />
-
-  - Search for SNES and look for the “bsnes-mercury Balanced” or “bsnes-mercury Performance” Core
-<img width="1514" height="260" alt="image" src="https://github.com/user-attachments/assets/069574ec-53d8-417b-817a-86191f449101" />
-
-
-
-### QUSB2SNES (Either this or SNI)
-
-Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
-- <img width="617" height="240" alt="image" src="https://github.com/user-attachments/assets/9b68447e-6462-4bda-ba07-031da193a27b" />
-
-
-***
+The requirement is an emulator that supports LUA bridge or websocket access. 
+ - EmoTracker has it built in.  
+ - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
+ - SNI is preferred
 
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
