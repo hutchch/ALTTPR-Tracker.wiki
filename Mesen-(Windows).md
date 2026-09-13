@@ -16,10 +16,7 @@ For best results here is the launch order that was tested.
 ***
  - Download the latest [Mesen release](https://github.com/nesdev-org/MesenCE/releases)
    - For Windows (Mesen_<version>_Windows.zip 
-   - <img width="908" height="392" alt="image" src="https://github.com/user-attachments/assets/143d2acd-c47a-4ee8-be61-0fa19a977d1c" />
  - Extract the file and will see the Mesen App
-   - <img width="782" height="228" alt="image" src="https://github.com/user-attachments/assets/391b4549-7a79-4688-83d2-baf25331ed14" />
-
  - Launch the app 
  
   
