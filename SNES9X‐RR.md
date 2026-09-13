@@ -17,53 +17,30 @@ SNES9x will work with the SNES9x-rr with SNI
 Download SNES9x-rr
 https://github.com/gocha/snes9x-rr/releases
 Right click and Extract All
-- <img width="300" height="238" alt="image" src="https://github.com/user-attachments/assets/5e6e7cf9-db68-439a-b57e-cbe43ee3e3dc" />
 
-Launch the executable - you may get the following:
-- <img width="376" height="341" alt="image" src="https://github.com/user-attachments/assets/ed140cc5-e1ee-4b9b-bc3b-a9d6e217405f" />
+Launch the executable - you may get the an error
 - Select the More info option and run anyways
-- <img width="377" height="351" alt="image" src="https://github.com/user-attachments/assets/0f143f10-8300-4f92-88ce-c3e319b26ff7" />
 
 May need to install DirectX 
-- <img width="505" height="367" alt="image" src="https://github.com/user-attachments/assets/0acd7cae-9a3f-40b6-8caf-3658738b5c33" />
-- Follow the directions https://www.microsoft.com/en-us/download/details.aspx?id=35
+  - Follow the directions https://www.microsoft.com/en-us/download/details.aspx?id=35
 
 ### SNI
-Websocket Install
-Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases)
- - NOTE: Most common is the Windows-amd64.zip
-Extract the .zip
-Launch the sni application
+### Websocket Install 
+SNI is the only websocke that supports SNES9x-RR Follow the SNI instructions
 
-- <img width="600" height="63" alt="image" src="https://github.com/user-attachments/assets/b20c46d0-9329-4d90-92d3-592e5bad6874" />
-
-In the taskbar there should be an icon
-- <img width="257" height="93" alt="image" src="https://github.com/user-attachments/assets/c92a3130-aa2c-4386-a7ab-c58075f29132" />
-
-For ease, Create a Shortcut 
- - Right click on the sni.exe
-   - <img width="480" height="578" alt="image" src="https://github.com/user-attachments/assets/eb76065d-9b08-4798-b755-3443c2dabd2f" />
- - Select "Show more options"
-   - Create shortcut
-   - <img width="347" height="628" alt="image" src="https://github.com/user-attachments/assets/5753002b-77ba-44a1-b111-eccf41fdf379" />
-   - Drag it to your desktop
-     - <img width="158" height="195" alt="image" src="https://github.com/user-attachments/assets/9928f9f5-b41e-4078-9a14-1d479430600d" />
+The requirement is an emulator that supports LUA bridge or websocket access. 
+ - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
 
 
 ******* NOTE: At this point a game can be launched ******
 
 Setup LUA Scripting in SNES9x-rr
 - Under File -> Lua Scripting
- - <img width="497" height="395" alt="image" src="https://github.com/user-attachments/assets/b10e4c34-ea31-47e9-8ed2-5682d5f30689" />
 - A window will open
- - <img width="399" height="269" alt="image" src="https://github.com/user-attachments/assets/2efda005-925a-4f9b-b040-f1469cd38871" />
 - Browse to the SNI folder
 - Look for lua folder
- - <img width="662" height="172" alt="image" src="https://github.com/user-attachments/assets/c692550e-f627-4fc3-921a-dfa2639d5787" />
 - Select the Connector.lua file
- - <img width="425" height="209" alt="image" src="https://github.com/user-attachments/assets/32cc1ced-ab78-432c-a5f5-4607a1ece201" />
 - It will load 
-- <img width="392" height="217" alt="image" src="https://github.com/user-attachments/assets/abe4a8c5-623c-4448-a3e6-7434cff1ce44" />
 
 ## Tweaks 
 - <img width="381" height="257" alt="image" src="https://github.com/user-attachments/assets/4a96654e-d44a-413b-8a75-ac6d1405b09c" />
@@ -71,36 +48,6 @@ Setup LUA Scripting in SNES9x-rr
 - <img width="232" height="285" alt="image" src="https://github.com/user-attachments/assets/d1613f1a-4f93-43e4-b3ae-cf5fe5ad99f8" />
  
 
-
-## Tracker Install:
-Download the Hutch-ALTTPR Tracker from[ https://github.com/hutchch/ALTTPR-Tracker/releases](https://github.com/hutchch/ALTTPR-Tracker/releases)
-- <img width="598" height="483" alt="image" src="https://github.com/user-attachments/assets/a3aa5d17-cc8e-40e7-b128-b96f06132811" />
-
-Select the Hutch-ALTTPR-Tracker-Win-(version).zip version
-Extract the .zip and run the setup file.
-Select either option
- NOTE: Anyone option will require administrator privileges.
-
-- <img width="484" height="381" alt="image" src="https://github.com/user-attachments/assets/985bf971-4467-40ee-abba-cf94c9e6c454" />
-
-Select the destination folder:
-- <img width="483" height="379" alt="image" src="https://github.com/user-attachments/assets/4d3f7f17-e4b6-4f86-8203-d88589e42d03" />
-
-Complete the setup
-- <img width="487" height="380" alt="image" src="https://github.com/user-attachments/assets/f9764f1a-8924-4bdd-bd3c-4f0930405233" />
-
-UPGRADE 
-To upgrade versions, proceed exactly the same as the install.
-NOTE about Windows:
-
-The following may popup during install or upgrade:
-
-
-Select "Run Anyways" to upgrade.
-- <img width="406" height="372" alt="image" src="https://github.com/user-attachments/assets/ced3f101-2a04-4cc8-83d0-0e253010d47a" />
-
-The publisher certificate is an expensive purchase, and this is meant as a tool to help others.
-All the code is available in the main repository.
 
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
