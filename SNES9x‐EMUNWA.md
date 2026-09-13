@@ -22,9 +22,10 @@ Launch the executable - you may get the an error
 - Select the More info option and run anyways
 
 Under Netplay select the Enable Emu  Network Control
+- <a target="_blank" href="https://img.ge/en/QYUWGLmYbp8ouXX"><img  src="https://img.ge/i/sDCMM90.png" alt="image.png"/></a>
 
 Under Emulation, turn off the Pause/Pause when Inactive
-
+- <a target="_blank" href="https://img.ge/en/PiDfXZZsnvTeFau"><img  src="https://img.ge/i/FBSJA67.png" alt="image.png"/></a>
 ---
 ### Websocket Install 
 SNI or QUSB2SNES
