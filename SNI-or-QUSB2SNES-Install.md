@@ -13,16 +13,19 @@
 ---
 ### QUSB2SNES (Either this or SNI)
 - Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
-- Windows may require Microsoft Visual C++ redistributable from Microsoft. After launch the toolbar will have a QUSB2SNES Icon.
+- Windows may require Microsoft Visual C++ redistributable from Microsoft.
+  - <a target="_blank" href="https://img.ge/en/oa8ZVwpvPiUDKYK"><img  src="https://img.ge/i/8Li4s77.png" alt="image.png"/></a>
+- After Installing launch the toolbar will have a QUSB2SNES Icon.
   - Search for Look for something similar to "Microsoft Visual C++ redistributable" and install it
 - After launch the toolbar will have a QUSB2SNES Icon.  
+  - <a target="_blank" href="https://img.ge/en/qwgeOl7JM4TX9VU"><img  src="https://img.ge/i/kDFu050.png" alt="image.png"/></a>
 
 - For ease, Create a Shortcut
   - Right click on the sni.exe
   - Select "Show more options"
   - Create shortcut
   - Drag it to your desktop
-
+  - <a target="_blank" href="https://img.ge/en/Z4Vppxqs7tSQx72"><img  src="https://img.ge/i/TGlTA7.png" alt="image.png"/></a>
 
 ---
 # MacOS
