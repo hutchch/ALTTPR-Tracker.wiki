@@ -15,6 +15,7 @@ For best results here is the launch order that was tested.
 Download bizhawk https://github.com/TASEmulators/BizHawk/releases 
 
 Extract the .zip file.  
+- <a target="_blank" href="https://img.ge/en/irI0iM4tBTMyzAN"><img  src="https://img.ge/i/TBUPd42.png" alt="image.png"/></a>
 
 Launch the EmuHawk.exe
 
@@ -22,7 +23,7 @@ Disable a couple of setting:
 - Under Config → Customize
   - Uncheck “Pause when menu activated“
   - Check “Accept background input” → Check “From controller only”
-
+  - <a target="_blank" href="https://img.ge/en/qNnWKoKOnXcluzy"><img  src="https://img.ge/i/fimMS71.png" alt="image.png"/></a>
 ***
 
 There are 2 methods that can be used for auto tracking:
@@ -37,10 +38,15 @@ In the taskbar there should be an sni icon
 
 
 Launch BizHawk, (EmuHawk.exe) → Tools → Lua Console
+  - <a target="_blank" href="https://img.ge/en/V0zhbY3Scl5FNoS"><img  src="https://img.ge/i/umzKx20.png" alt="image.png"/></a>
 - A window will appear 
+  - <a target="_blank" href="https://img.ge/en/GdIMddVw0Bc4Cjl"><img  src="https://img.ge/i/BrSgC57.png" alt="image.png"/></a>
 - From here open the SNI folder, and look for the Lua folder
+  - <a target="_blank" href="https://img.ge/en/8oj8LhEYT10XYJU"><img  src="https://img.ge/i/7skgI9.png" alt="image.png"/></a>
 - Look for the Connector.lua file
+  - <a target="_blank" href="https://img.ge/en/wlpMLIf8cF0TsGK"><img  src="https://img.ge/i/n6aoQ68.png" alt="image.png"/></a>
 - Drag that into the Lua Console.
+  - <a target="_blank" href="https://img.ge/en/8OJKYrgFal9sAqJ"><img  src="https://img.ge/i/pcwTY35.png" alt="image.png"/></a>
 Bizhawk is now setup. (The LUA script will need to be launched each time)
 
 
