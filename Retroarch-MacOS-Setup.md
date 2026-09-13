@@ -37,9 +37,9 @@ SNI or QUSB2SNES
 
 The requirement is an emulator that supports LUA bridge or websocket access. 
  - EmoTracker has it built in.  
- - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
- - SNI is preferred
-
+ - Install one of the following using these instructions 
+   - SNI is preferred [SNI MacOS](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install#macos)
+   - [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
 ***
