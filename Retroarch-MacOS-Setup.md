@@ -29,6 +29,7 @@ Download Retroarch https://www.retroarch.com/
 
 Follow the settings from https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup#setup
 
+---
 ### Websocket Install 
 **THIS IS REQUIRED**
 
