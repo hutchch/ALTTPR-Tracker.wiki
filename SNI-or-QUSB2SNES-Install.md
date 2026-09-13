@@ -11,6 +11,8 @@
   - Select "Show more options"
   - Create shortcut
   - Drag it to your desktop
+  - <a target="_blank" href="https://img.ge/en/TqafBFSnXrdHrVO"><img  src="https://img.ge/i/0iHnN5.png" alt="image.png"/></a>
+
 ---
 ### QUSB2SNES (Either this or SNI)
 - Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
