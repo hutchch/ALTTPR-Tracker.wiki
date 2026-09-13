@@ -24,9 +24,8 @@ Launch the executable - you may get the an error
 May need to install DirectX 
   - Follow the directions https://www.microsoft.com/en-us/download/details.aspx?id=35
 
-### SNI
-### Websocket Install 
-SNI is the only websocke that supports SNES9x-RR Follow the SNI instructions
+### SNI Websocket Install 
+SNI is the only websocket that supports SNES9x-RR Follow the SNI instructions
 
 The requirement is an emulator that supports LUA bridge or websocket access. 
  - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
