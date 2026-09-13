@@ -25,81 +25,14 @@ Under Netplay select the Enable Emu  Network Control
 
 Under Emulation, turn off the Pause/Pause when Inactive
 
-
-Websocket Install
+---
+### Websocket Install 
 SNI or QUSB2SNES
-The requirement is an emulator that supports LUA bridge or websocket access. - EmoTracker has it built in.  
 
-### SNI
-Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases)
- - NOTE: Most common is the Windows-amd64.zip
-Extract the .zip
-Launch the sni application
-
-- <img width="600" height="63" alt="image" src="https://github.com/user-attachments/assets/b20c46d0-9329-4d90-92d3-592e5bad6874" />
-
-In the taskbar there should be an icon
-- <img width="257" height="93" alt="image" src="https://github.com/user-attachments/assets/c92a3130-aa2c-4386-a7ab-c58075f29132" />
-
-For ease, Create a Shortcut 
- - Right click on the sni.exe
-   - <img width="480" height="578" alt="image" src="https://github.com/user-attachments/assets/eb76065d-9b08-4798-b755-3443c2dabd2f" />
- - Select "Show more options"
-   - Create shortcut
-   - <img width="347" height="628" alt="image" src="https://github.com/user-attachments/assets/5753002b-77ba-44a1-b111-eccf41fdf379" />
-   - Drag it to your desktop
-     - <img width="158" height="195" alt="image" src="https://github.com/user-attachments/assets/9928f9f5-b41e-4078-9a14-1d479430600d" />
-
-### QUSB2SNES (Either this or SNI)
-
-Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
-
-Windows may require Microsoft Visual C++ redistributable from Microsoft. 
-
-- <img width="601" height="295" alt="image" src="https://github.com/user-attachments/assets/3f90ad04-5a11-43c1-a37a-7073977915de" />
-
-Search for Look for something similar to the link below to install it. 
-- <img width="609" height="64" alt="image" src="https://github.com/user-attachments/assets/03467438-8139-4cfa-9968-f06d079fc62c" />
-
-After launch the toolbar will have a QUSB2SNES Icon.  
-- <img width="606" height="224" alt="image" src="https://github.com/user-attachments/assets/45fd9a96-58b9-4aad-84cd-8880897d88cf" />
-
-Expand Devices, and Enable EmuNetworkAccess
-- <img width="239" height="452" alt="image" src="https://github.com/user-attachments/assets/48345524-fa2b-4a5c-9424-e99965e0c700" />
-
-It should show as connected
-- <img width="430" height="259" alt="image" src="https://github.com/user-attachments/assets/930f3a49-4831-4a50-a519-bbbf9825d42f" />
-
-
-## Tracker Install:
-Download the Hutch-ALTTPR Tracker from[ https://github.com/hutchch/ALTTPR-Tracker/releases](https://github.com/hutchch/ALTTPR-Tracker/releases)
-- <img width="598" height="483" alt="image" src="https://github.com/user-attachments/assets/a3aa5d17-cc8e-40e7-b128-b96f06132811" />
-
-Select the Hutch-ALTTPR-Tracker-Win-(version).zip version
-Extract the .zip and run the setup file.
-Select either option
- NOTE: Anyone option will require administrator privileges.
-
-- <img width="484" height="381" alt="image" src="https://github.com/user-attachments/assets/985bf971-4467-40ee-abba-cf94c9e6c454" />
-
-Select the destination folder:
-- <img width="483" height="379" alt="image" src="https://github.com/user-attachments/assets/4d3f7f17-e4b6-4f86-8203-d88589e42d03" />
-
-Complete the setup
-- <img width="487" height="380" alt="image" src="https://github.com/user-attachments/assets/f9764f1a-8924-4bdd-bd3c-4f0930405233" />
-
-UPGRADE 
-To upgrade versions, proceed exactly the same as the install.
-NOTE about Windows:
-
-The following may popup during install or upgrade:
-
-
-Select "Run Anyways" to upgrade.
-- <img width="406" height="372" alt="image" src="https://github.com/user-attachments/assets/ced3f101-2a04-4cc8-83d0-0e253010d47a" />
-
-The publisher certificate is an expensive purchase, and this is meant as a tool to help others.
-All the code is available in the main repository.
+The requirement is an emulator that supports LUA bridge or websocket access. 
+ - EmoTracker has it built in.  
+ - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
+ - SNI is preferred
 
 
 
