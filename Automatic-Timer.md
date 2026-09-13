@@ -39,9 +39,47 @@ Exiting that menu, the timer will automatically start.
 PAUSE ONLY WORKS IN A MENU!!
 
 ***
+### Customization
+Change the number color from settings on the timer, or on the launch window
+  - Launch Window
+    - <img width="362" height="115" alt="image" src="https://github.com/user-attachments/assets/367a120d-acc8-4250-8c9d-a69419684b4e" />
+  - Timer Settings
+    - <img width="268" height="73" alt="image" src="https://github.com/user-attachments/assets/0842d9bf-3dd3-4397-a7ea-35cdd3ce34f7" />
+The timer font can be changed
+  - Feature added in v1.1.18
+  - <img width="224" height="347" alt="image" src="https://github.com/user-attachments/assets/b98bb548-6de7-49c1-b119-70eeff511ff8" />
+Can hide the hundredth's 
+  - Feature added in v1.1.18
+  - <img width="182" height="50" alt="image" src="https://github.com/user-attachments/assets/ace3c43a-1854-45ea-9757-b027e28d4029" />
+Background is fairly basic
+  - Change from the settings or the launch window as shown above
+  - <img width="259" height="42" alt="image" src="https://github.com/user-attachments/assets/a8947f93-d0c7-4525-969a-7e06b2f5ea60" />
 
+
+***
 ### The Workings:
-  The timer is setup to watch for GameMode.  It will start when the game sends gamemode "0x07, 0x09, or 0x0B".  It will stop when the Triforce room is entered and the game sends gamemode "0x19"
+Prior to v1.1.18, the timer was using the network time from the host computer using date.now().  With v1.1.18, the timer was changed to be within a frame, as equvilant to the LiveSplit timer.
+- The function Date.now()
+  - This was prior to v1.1.18 and ultimately replaced by performance.now()
+  - This relies on the computer time and can be influenced by NTP (Network Time Protocol) corrections.
+  - The computer will adjust time based on NTP updates.
+  - Could be a fractions of a second off during a time update
+- The function performance.now().
+  - Introduced in v1.1.18
+  - Counts from a fixed origin and cant jump
+- Polling the game for SRAM memory reads
+  - v1.1.18 introduced some optimizations.
+    - Game is polled at 60ms and one extra 1-byte SNES read every other byte until it starts
+    - the polling backed off to 500 ms once it is running
+  - Prior to v1.1.18
+    - The game was polled at 250 ms until it starts
+    - The start time difference could be upto 1 second off
+    - The polling backed off to 500 ms once it is running
+- The timer uses a broadcast channel to stay in sync with the other components and read the game ROM from QUSB2SNES or SNI
+
+- The timer is setup to watch for GameMode.  
+  - It will start when the game sends gamemode "0x07, 0x09, or 0x0B". 
+  - It will stop when the Triforce room is entered and the game sends gamemode "0x19"
 
 The following are known game modes:
 *   0x00, // Startup / boot
