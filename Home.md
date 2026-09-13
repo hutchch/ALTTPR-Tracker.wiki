@@ -1,4 +1,5 @@
 # Hutch-ALTTPR Tracker
+NOTE: Some images were removed due to space issues with GitHub.  I am working on recreating them.  
 
 ## User Guide
 
