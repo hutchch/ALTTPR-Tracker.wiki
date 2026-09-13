@@ -16,71 +16,47 @@ For best results here is the launch order that was tested.
 Download Retroarch https://www.retroarch.com/
 
 Click on the DOWNLOAD tab
-- <img width="436" height="159" alt="image" src="https://github.com/user-attachments/assets/5c7dc569-0011-4371-a097-f06cde29f082" />
 
 Scroll down and find the Installer (64bit)
-- <img width="264" height="678" alt="image" src="https://github.com/user-attachments/assets/ce6b49d0-47ac-409d-af32-19480d169af8" />
-
-Save The installer
-- <img width="348" height="129" alt="image" src="https://github.com/user-attachments/assets/f68ec298-c42c-4b36-b9ad-685c5d5e6560" />
-
-Run the installation
-- <img width="484" height="373" alt="image" src="https://github.com/user-attachments/assets/e6c7b35f-e73c-4ba4-8c9b-8516307c181f" />
-
-Select the location to install  (Default is fine)
-- <img width="494" height="384" alt="image" src="https://github.com/user-attachments/assets/5143d0ca-1ed0-4155-840c-ffa8b57095e5" />
-
-Check the box to install Directx 9.0
-- <img width="479" height="374" alt="image" src="https://github.com/user-attachments/assets/4c3271ca-1478-4894-b957-9396524ea645" />
-
-Accept the Agreement
-- <img width="397" height="306" alt="image" src="https://github.com/user-attachments/assets/7606c2f7-4857-42b8-a652-eb74caf20df6" />
-
-Remove this garbage.  No reason to have it
-- <img width="398" height="303" alt="image" src="https://github.com/user-attachments/assets/5a080571-e797-4c3e-bf64-bc5e37ffd10f" />
-
-The install is complete
-- <img width="422" height="327" alt="image" src="https://github.com/user-attachments/assets/81287ae5-f29f-4875-a852-3f05b6a2e10e" />
+- <img width="340" height="1171" alt="image" src="https://github.com/user-attachments/assets/b110e32c-6a58-440c-98a3-1232c5b1cd1f" />
+- Save The installer
+- Run the installation
+  - <img width="612" height="475" alt="image" src="https://github.com/user-attachments/assets/e21bd978-28e3-4e41-bf38-8bc123e8d733" />
+- Select the location to install  (Default is fine)
+  - <img width="607" height="472" alt="image" src="https://github.com/user-attachments/assets/abd2b62d-0eb4-4bf6-87c8-09dfcdb143ab" />
+- Check the box to install Directx 9.0
+  - <img width="621" height="471" alt="image" src="https://github.com/user-attachments/assets/190cf30a-4846-49a8-8d2d-fccb6abf6a2c" />
+- Accept the Agreement
+  - <img width="612" height="467" alt="image" src="https://github.com/user-attachments/assets/6b8740f5-a811-49e5-b76b-651a4f0b3767" />
+- Remove this garbage 
+  - <img width="612" height="476" alt="image" src="https://github.com/user-attachments/assets/f24447a0-11b9-4031-87b7-6e02474389a6" />
+- Proceed with the install. 
+- The install is complete
 
 ***
 
 ## SETUP:
 
 Select Settings:
+- <img width="960" height="667" alt="image" src="https://github.com/user-attachments/assets/251d9998-a051-47a9-b285-1acb0f4446ae" />
+- In Settings under “User Interface”  turn off the pause content settings as shown below.
+  - <img width="865" height="277" alt="image" src="https://github.com/user-attachments/assets/a51f9ece-2645-4310-a24c-db4bdd0f2461" />
+- Next set your Game Directory - Scroll down to file browser
+  - <img width="890" height="382" alt="image" src="https://github.com/user-attachments/assets/79add4f4-ca1a-475a-89f4-078cc78f60ef" />
+  - Select the start directory.  For convenience I created a folder called Games in the root of the C: This is where all games are downloaded to.
+    - <img width="950" height="205" alt="image" src="https://github.com/user-attachments/assets/d489eeab-f652-437e-b830-7343cca4d3f7" />
 
-<img width="515" height="424" alt="image" src="https://github.com/user-attachments/assets/e8367b0a-2c52-4dee-8d84-ca8b6c2da146" />
-
-In Settings under “User Interface”  turn off the pause content settings as shown below.
-
-<img width="607" height="206" alt="image" src="https://github.com/user-attachments/assets/71447ebc-b453-42be-b296-075759b2be1b" />
-
-Next set your Game Directory - Scroll down to file browser
-
-<img width="547" height="404" alt="image" src="https://github.com/user-attachments/assets/4801badf-3ef1-45f9-9152-c6589f7be52e" />
-
-Select the start directory.  For convenience I created a folder called Games in the root of the C: This is where all games are downloaded to.
-
-<img width="615" height="109" alt="image" src="https://github.com/user-attachments/assets/b0b952e8-b2ba-417e-acff-e0a0a24282ba" />
-
-
-
-
-- Setup the network.
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/28016797-fc42-4d2b-8e9e-a449b44f5dc9" />
-
-- Select Network
-<img width="698" height="104" alt="image" src="https://github.com/user-attachments/assets/819b702c-d4b0-4ad4-b7a6-ba0907da3311" />
-
-    - Scroll to the bottom, and set the Network Commands to ON
-<img width="1576" height="224" alt="image" src="https://github.com/user-attachments/assets/9a4174e5-8dc4-49f4-b4b6-0d6d7f70ee69" />
+- Setup the network. (Settings -> Network)
+  - <img width="932" height="362" alt="image" src="https://github.com/user-attachments/assets/8a34cc6f-0af9-4c74-b2da-d540272dce5d" />
+  - Scroll to the bottom, and set the Network Commands to ON
+    - <img width="930" height="635" alt="image" src="https://github.com/user-attachments/assets/f44b4d02-50c3-4558-90dc-8ecb0fbf8e1b" />
 
 - Install the Core 
   - Navigate to the Main Menu, and Select Load Core
-<img width="1346" height="234" alt="image" src="https://github.com/user-attachments/assets/27ddceec-9e7b-47e5-b26d-24c64207cdfe" />
-
-  - Search for SNES and look for the “bsnes-mercury Balanced” or “bsnes-mercury Performance” Core
-<img width="1514" height="260" alt="image" src="https://github.com/user-attachments/assets/069574ec-53d8-417b-817a-86191f449101" />
-
+  - <img width="942" height="162" alt="image" src="https://github.com/user-attachments/assets/b49d2a88-5788-4660-8cc0-7445c36402f3" />
+  - Select Download a core
+    - Search for SNES and look for the “bsnes-mercury Balanced” or “bsnes-mercury Performance” Core
+    - <img width="875" height="631" alt="image" src="https://github.com/user-attachments/assets/e5531f22-4e3a-4515-b21f-6f78038da02a" />
 
 ***
 
