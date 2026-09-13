@@ -37,33 +37,10 @@ Websocket Install
 SNI or QUSB2SNES
 The requirement is an emulator that supports LUA bridge or websocket access. - EmoTracker has it built in.  
 
-### SNI
-Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases)
- NOTE: Most common is the Windows-amd64.zip
-Extract the .zip
-Launch the sni application
+### SNI or QUSB2SNES
 
-<img width="965" height="767" alt="image" src="https://github.com/user-attachments/assets/4fef48a9-ecad-45fd-9719-073403dfba98" />
-
-For ease, Create a Shortcut 
- - Right click on the sni.exe
- - Select "Show more options"
-   - Create shortcut
-   - Drag it to your desktop
-
-
-### QUSB2SNES (Either this or SNI)
-
-Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
-Windows may require Microsoft Visual C++ redistributable from Microsoft. 
-After launch the toolbar will have a QUSB2SNES Icon.  
-
-
-For ease, Create a Shortcut 
- - Right click on the qusb2snes 
- - Select "Show more options"
-   - Create shortcut
-   - Drag it to your desktop
+Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
+ - SNI is preferred
 
 
 ***
