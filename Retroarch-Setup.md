@@ -18,18 +18,12 @@ Download Retroarch https://www.retroarch.com/
 Click on the DOWNLOAD tab
 
 Scroll down and find the Installer (64bit)
-- <img width="340" height="1171" alt="image" src="https://github.com/user-attachments/assets/b110e32c-6a58-440c-98a3-1232c5b1cd1f" />
 - Save The installer
 - Run the installation
-  - <img width="612" height="475" alt="image" src="https://github.com/user-attachments/assets/e21bd978-28e3-4e41-bf38-8bc123e8d733" />
 - Select the location to install  (Default is fine)
-  - <img width="607" height="472" alt="image" src="https://github.com/user-attachments/assets/abd2b62d-0eb4-4bf6-87c8-09dfcdb143ab" />
 - Check the box to install Directx 9.0
-  - <img width="621" height="471" alt="image" src="https://github.com/user-attachments/assets/190cf30a-4846-49a8-8d2d-fccb6abf6a2c" />
 - Accept the Agreement
-  - <img width="612" height="467" alt="image" src="https://github.com/user-attachments/assets/6b8740f5-a811-49e5-b76b-651a4f0b3767" />
-- Remove this garbage 
-  - <img width="612" height="476" alt="image" src="https://github.com/user-attachments/assets/f24447a0-11b9-4031-87b7-6e02474389a6" />
+ - Remove this garbage the bing toolbar install 
 - Proceed with the install. 
 - The install is complete
 
