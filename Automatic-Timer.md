@@ -59,14 +59,18 @@ Background is fairly basic
 ***
 ### The Workings:
 Prior to v1.1.18, the timer was using the network time from the host computer using date.now().  With v1.1.18, the timer was changed to be within a frame, as equvilant to the LiveSplit timer.
+
+- The timer uses a broadcast channel to stay in sync with the other components and read the game ROM from QUSB2SNES or SNI
+- The function performance.now().
+  - Introduced in v1.1.18
+  - Counts from a fixed origin and cant jump
+  - Accuracy to within 1 frame. 
+    - This is constistant with LiveSplit 
 - The function Date.now()
   - This was prior to v1.1.18 and ultimately replaced by performance.now()
   - This relies on the computer time and can be influenced by NTP (Network Time Protocol) corrections.
   - The computer will adjust time based on NTP updates.
   - Could be a fractions of a second off during a time update
-- The function performance.now().
-  - Introduced in v1.1.18
-  - Counts from a fixed origin and cant jump
 - Polling the game for SRAM memory reads
   - v1.1.18 introduced some optimizations.
     - Game is polled at 60ms and one extra 1-byte SNES read every other byte until it starts
@@ -75,8 +79,6 @@ Prior to v1.1.18, the timer was using the network time from the host computer us
     - The game was polled at 250 ms until it starts
     - The start time difference could be upto 1 second off
     - The polling backed off to 500 ms once it is running
-- The timer uses a broadcast channel to stay in sync with the other components and read the game ROM from QUSB2SNES or SNI
-
 - The timer is setup to watch for GameMode.  
   - It will start when the game sends gamemode "0x07, 0x09, or 0x0B". 
   - It will stop when the Triforce room is entered and the game sends gamemode "0x19"
