@@ -1,3 +1,4 @@
+# WINDOWS 
 ### SNI
 (PREFERRED APPLICATION)
 - Download the latest from[ https://github.com/alttpo/sni/releases](https://github.com/alttpo/sni/releases) NOTE: Most common is the Windows-amd64.zip 
@@ -21,7 +22,9 @@
 
 
 ---
-## MacOS
+# MacOS
+### SNI
+(PREFERRED APPLICATION)
 - Create SNI as an app
   - Create a folder called SNI.app on your desktop
   - Inside the folder, created the following folders Contents, MacOS, Resources
