@@ -45,7 +45,7 @@ Setup LUA Scripting in SNES9x-rr
 - Unselect Pause When Inactive in the Emulation Settings
 - Uncheck Bilinear Filtering in Display Settings
 
-<img width="731" height="1236" alt="image" src="https://github.com/user-attachments/assets/5c71b274-4b3b-4331-bd9c-05c4a54a11ed" />
+<a target="_blank" href="https://img.ge/en/mVMpJLN3MIC3w87"><img  src="https://img.ge/i/uhVuW17.png" alt="image.png"/></a>
 
 
 ***
