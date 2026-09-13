@@ -19,7 +19,8 @@
   - Search for Look for something similar to "Microsoft Visual C++ redistributable" and install it
 - After launch the toolbar will have a QUSB2SNES Icon.  
   - <a target="_blank" href="https://img.ge/en/qwgeOl7JM4TX9VU"><img  src="https://img.ge/i/kDFu050.png" alt="image.png"/></a>
-
+- You may get a popup like this:
+  - <a target="_blank" href="https://img.ge/en/ZF5gKG5ovaDSFCn"><img  src="https://img.ge/i/fGYN787.png" alt="image.png"/></a>
 - For ease, Create a Shortcut
   - Right click on the sni.exe
   - Select "Show more options"
