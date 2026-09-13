@@ -55,12 +55,9 @@ For ease, Create a Shortcut
 ### QUSB2SNES (Either this or SNI)
 
 Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
-
 Windows may require Microsoft Visual C++ redistributable from Microsoft. 
-
 After launch the toolbar will have a QUSB2SNES Icon.  
 
-Windows will look like this when launched Select RetroArch:
 
 For ease, Create a Shortcut 
  - Right click on the qusb2snes 
