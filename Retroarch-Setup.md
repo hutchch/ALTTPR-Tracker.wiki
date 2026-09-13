@@ -30,7 +30,7 @@ Scroll down and find the Installer (64bit)
 
 ## SETUP:
 
-<img width="970" height="1127" alt="image" src="https://github.com/user-attachments/assets/09e256a8-40d2-44d9-9c22-a5ff1fb5f809" />
+<a target="_blank" href="https://img.ge/en/uSvMjMUB6HXjkRb"><img  src="https://img.ge/i/dggWs12.png" alt="651007130-09e256a8-40d2-44d9-9c22-a5ff1fb5f809.png"/></a>
 ***
 
 ### Websocket Install 
