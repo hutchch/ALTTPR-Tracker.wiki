@@ -55,7 +55,7 @@ For best results here is the launch order that was tested.
  - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
- - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
+ - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
  - [OpenAPI](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
