@@ -17,12 +17,17 @@ Using the Tracker
  - [Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
+ - World State Mode
+   - Standard
+   - Open 
+   - Inverted 1.0
+   - Inverted 2.0 
+   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
  - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
    - [Standard Randomizer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#standard-randomizer)
    - [Map/Compass](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#mapcompass)
    - [Map/Compass/SmallKey](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#mapcompasssmall-key)
    - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#key-sanity)
-   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#other-mode)
    - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
