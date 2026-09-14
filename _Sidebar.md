@@ -23,12 +23,12 @@ Using the Tracker
    - Inverted 1.0
    - Inverted 2.0 
    - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
- - [Randomizer Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode)
-   - [Standard Randomizer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#standard-randomizer)
-   - [Map/Compass](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#mapcompass)
-   - [Map/Compass/SmallKey](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#mapcompasssmall-key)
-   - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#key-sanity)
-   - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#other-mode)
+ - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
+   - [Standard Randomizer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#standard-randomizer)
+   - [Map/Compass](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompass)
+   - [Map/Compass/SmallKey](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompasssmall-key)
+   - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#key-sanity)
+   - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#other-mode)
    - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
    - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-animation)
