@@ -1,7 +1,7 @@
 ### Dungeon Prize Marking 
 Click on the crystal on the ItemTracker window to cycle through the various dungeon prizes.  Since the most common is the Crystal, initially all dungeons are marked as the crystal so the user only needs to focus on the pendant and the red crystal markings
 
-<img width="245" height="106" alt="image" src="https://github.com/user-attachments/assets/2d5ccfa4-11c1-4c84-bef7-5b6db4faeb90" />
+<a target="_blank" href="https://img.ge/en/4RoV96kRqwE72yS"><img  src="https://img.ge/i/VWqi918.png" alt="image.png"/></a>
 
 For manual use, the prize can be right clicked to show obtained. Right click the prize to show as obtained. A left click will override it.
 
