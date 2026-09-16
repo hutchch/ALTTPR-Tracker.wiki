@@ -22,7 +22,7 @@ Using the Tracker
    - Open 
    - Inverted 1.0
    - Inverted 2.0 
-   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Randomizer-Mode#retro-mode)
+   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#retro-mode)
  - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
    - [Standard Randomizer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#standard-randomizer)
    - [Map/Compass](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompass)
