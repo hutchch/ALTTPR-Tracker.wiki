@@ -77,6 +77,14 @@ NOTE:
 
 ---
 # Pottery shuffle & enemy drops — v1.1.18
+The map will show locations
+<a target="_blank" href="https://img.ge/en/uGzZvtkGIvDxADd"><img  src="https://img.ge/i/tk83q2.png" alt="image.png"/></a>
+
+Here is the Lumberjack pot:
+- <a target="_blank" href="https://img.ge/en/ZkFompPaiRoG9Ad"><img  src="https://img.ge/i/JoiW817.png" alt="image.png"/></a>
+
+Combined with other checks as well:
+- <a target="_blank" href="https://img.ge/en/P91pPLwSHKbOzSZ"><img  src="https://img.ge/i/nwHYI75.png" alt="image.png"/></a>
 
 Three related shuffles put items in places that are not chests:
 
