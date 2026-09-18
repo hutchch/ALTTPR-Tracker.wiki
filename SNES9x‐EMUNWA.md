@@ -1,3 +1,4 @@
+**ATTENTION: SNES9x has multiple versions, only SNES9x-EMUNWA and SNES9x-RR will work.**
 NOTE: Launch Order 
 
 For best results here is the launch order that was tested.
