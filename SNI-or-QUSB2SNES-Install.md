@@ -6,6 +6,8 @@
   - <a target="_blank" href="https://img.ge/en/PgrXmH8HISH8x2v"><img  src="https://img.ge/i/9XtoZ61.png" alt="image.png"/></a>
 - Extract the .zip Launch the sni application
 
+When launched, there will be an icon in your task menu. 
+
 - For ease, Create a Shortcut
   - Right click on the sni.exe
   - Select "Show more options"
