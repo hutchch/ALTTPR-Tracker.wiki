@@ -6,13 +6,15 @@ A bit of technical information
 - Max Small Key per Dungeon
   - $F65430 (one byte at i)
 - Checks done per Dungeon
-  - $F5F4B0 (byte at 2i)
+  - $F5F4C0 (one byte at i) — DungeonLocationsChecked
 - Small Keys collected per Dungeon
-  - $F5F4E0 (one byte at i) 
-- Item-Count Seen flag
-  - $F5F403
-- Key-Count Seen flag
-  - $F5F474 
+  - $F5F4E0 (one byte at i) — DungeonCollectedKeys
+
+Slot order for both, and for $F65410/$F65430:
+  0 Sewers · 1 HC · 2 EP · 3 DP · 4 CT · 5 SP · 6 PD
+  7 MM · 8 SW · 9 IP · 10 TH · 11 TT · 12 TR · 13 GT
+
+
 ***
 
 ## Enemy Drops
@@ -122,6 +124,7 @@ is mirrored by `applyDropModes()` in `map.html` for the Seed Options menu:
 | `alttp-pot-drops` | Pottery is any *full* mode: `cave`, `cavekeys`, `reduced`, `clustered`, `nonempty`, `dungeon`, `lottery` (`POTTERY_FULL`) |
 | `alttp-enemy-keydrop` | Enemy Drop is `keys` |
 | `alttp-enemy-drops` | Enemy Drop is `all` (labelled "Underworld") |
+| `alttp-keydrop-all`, `alttp-pots-bones` | never — the two combined toggles were retired when the dropdowns landed |
 
 Which modes shuffle pots **inside dungeons** matters for the dungeon hover card:
 
@@ -157,6 +160,48 @@ gets the same array without a second WebSocket.
 
 The map never reads this block itself. If the item tracker is closed, pot and
 drop rows show as un-collected — logic still works, progress does not.
+
+### The per-dungeon counters
+
+In a drop mode the tracker stops counting its own location bits and takes both
+halves of every dungeon's `x/y` from the cartridge. Counting bits can only ever
+undercount here: these shuffles add locations the tracker has no table for.
+
+| What | Address | Layout | Read by |
+|---|---|---|---|
+| Max locations per dungeon | `$F65410` | **16-bit little-endian**, at `2i` | `processSeedCounts` |
+| Max small keys per dungeon | `$F65430` | one byte, at `i` | `processSeedCounts` |
+| Checks done per dungeon | `$F5F4C0` | **one byte**, at `i` | `checksDoneFor` |
+| Small keys collected per dungeon | `$F5F4E0` | one byte, at `i` | `processInventoryData` |
+
+Slot order is the same for all four, and matches the ROM's own:
+
+```
+0 Sewers   1 HC   2 EP   3 DP   4 CT   5 SP   6 PD
+7 MM       8 SW   9 IP  10 TH  11 TT  12 TR  13 GT
+```
+
+`$F65410` and `$F65430` are contiguous, so one `0x30` read at `$F65410` covers
+both. `$F5F4C0` and `$F5F4E0` sit inside the `0x500` room read the tracker
+already issues, so they cost nothing.
+
+> **Corrected in v1.1.19.** The checks-done table was documented and read as
+> `$F5F4B0` at `2i` — wrong twice. `$7EF4B0` is `DungeonAbsorbedKeys` (14 × one
+> byte, ending `$7EF4BD`, then two reserved bytes); the locations-checked table
+> is `DungeonLocationsChecked` at `$7EF4C0`, and its entries are one byte, not
+> two. Swamp Palace (slot 5) was reading `$7EF4BA`, Tower of Hera's absorbed key
+> count; Ganon's Tower read Hera's location count. The displayed figure then
+> froze, because the high-water mark keeps whatever the bit counting reached
+> before the counter overwrote it — 51 of 81 on a Swamp Palace that had been
+> cleared out. Addresses are from z3randomizer `sram.asm`, which is the
+> authority; two earlier notes described `$F5F403` and `$F5F474` as "item-count
+> seen" and "key-count seen" flags, but those are `CompassCountDisplay` and
+> `MapCountDisplay`, per-dungeon HUD bitfields, and nothing reads them.
+
+Whether any of `$F65410` is believed is decided by `seedCountsUsable()`, not by
+a flag in SRAM: outside a drop mode each row's location total must match what
+the tracker computed, and inside one — where there is nothing to check against —
+the whole block has to be plausible and non-empty before any row is taken.
 
 ---
 
@@ -353,5 +398,5 @@ across relaunches and a stale copy fails silently.
 4. **Mode pools are not modelled.** The tracker treats every full pottery mode
    the same: `POT_LOCATIONS` lists all ~830 pots, so Reduced, Clustered and
    Non-empty show the full pool rather than their actual subset. The cartridge's
-   per-dungeon totals (`$F65410` / `$F5F4B0`) are the accurate count in those
-   modes; the room rows are an upper bound.
+   per-dungeon totals (`$F65410` / `$F5F4C0`, section 2) are the accurate count
+   in those modes; the room rows are an upper bound.
