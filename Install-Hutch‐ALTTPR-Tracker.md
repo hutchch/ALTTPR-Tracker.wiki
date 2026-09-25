@@ -32,5 +32,11 @@ The following may popup during install or upgrade
 * Run the .dmg file and drag the program into the Application folder
  <img width="391" height="261" alt="image" src="https://github.com/user-attachments/assets/e2ec1faa-a3b7-40cc-869d-0070974f870d" />
 
+NOTE: You may get a warning:
+
+<a target="_blank" href="https://img.ge/en/K5hP3qfpyIcvNZX"><img src="https://img.ge/ib/DQqyV36.png" width="391" height="429" alt="image.png"/></a>
+
+If so, open a terminal window and 
+
 ### UPGRADE 
 To upgrade versions, proceed exactly the same as the install.
