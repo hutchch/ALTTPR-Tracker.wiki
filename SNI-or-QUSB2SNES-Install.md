@@ -80,12 +80,6 @@ In the taskbar there should be an icon
 - I created my own icon.icns but you can do whatever
 
 Now that sni.app copy it to your applications and you are done. 
-
-- Contents
-  - info.plist
-  - MacOS
-    - sni
-  - Resources
-    - icon.icns
-    - All other files
+Here is what the folder structure should look like for the SNI.app
+<a target="_blank" href="https://img.ge/en/LZd6cNF49E0jhwX"><img  src="https://img.ge/i/TMwFW12.png" alt="image.png"/></a>
 
