@@ -58,7 +58,8 @@ In the taskbar there should be an icon
 
 - Create SNI as an app
   - Create a folder called SNI.app on your desktop
-  - Inside the folder, created the following folders Contents, MacOS, Resources
+  - Inside the SNI.app folder, created another folder called Contents
+    - Inside Contents, create 2 more folders called MacOS and Resources
   - create a file called info.plist at the root of the Contents folder
   - Using a file editor past the following:
 ```
@@ -80,5 +81,11 @@ In the taskbar there should be an icon
 
 Now that sni.app copy it to your applications and you are done. 
 
-
+- Contents
+  - info.plist
+  - MacOS
+    - sni
+  - Resources
+    - icon.icns
+    - All other files
 
