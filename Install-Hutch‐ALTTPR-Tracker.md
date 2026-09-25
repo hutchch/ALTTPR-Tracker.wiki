@@ -36,7 +36,10 @@ NOTE: You may get a warning:
 
 <a target="_blank" href="https://img.ge/en/K5hP3qfpyIcvNZX"><img src="https://img.ge/ib/DQqyV36.png" width="391" height="429" alt="image.png"/></a>
 
-If so, open a terminal window and 
+If so, open a terminal window and run the following:
+```
+sudo xattr -cr "/Applications/Hutch-ALTTPR Tracker.app"
+```
 
 ### UPGRADE 
 To upgrade versions, proceed exactly the same as the install.
