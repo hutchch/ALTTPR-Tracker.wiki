@@ -141,6 +141,15 @@ Dungeon ids: `ep, dp, toh, pod, sp, sw, tt, ip, mm, tr, gt`.
 | `bossOk`        | boolean | boss's item requirement currently met                        |
 
 ---
+### `GET /location` (v1.1.20)
+
+Where the player is right now, read from the game (`$7E040C`) about once a second. `dungeon` is `null` on the overworld and in ordinary caves; it also covers Hyrule Castle (`hc`) and Agahnim's Tower (`ct`), which have no `/dungeons` entry.
+
+```json
+{ "dungeon": "ip", "name": "Ice Palace" }
+```
+
+---
 
 ## 5. GET — reading state
 
