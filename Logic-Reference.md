@@ -53,7 +53,7 @@
 | **GT** | N crystals (configurable 1–7) | N crystals |
 
 
-## 5. The rules, dungeon by dungeon
+## The rules, dungeon by dungeon
 
 Rows are in the order the panel lists them — the order a player normally meets them.
 "—" means no requirement beyond entering the dungeon.
