@@ -52,6 +52,214 @@
 | **TR** | Moon Pearl + Hammer + Titans Mitt + Somaria + assigned Medallion + Sword | Firerod + Lamp |
 | **GT** | N crystals (configurable 1–7) | N crystals |
 
+
+## 5. The rules, dungeon by dungeon
+
+Rows are in the order the panel lists them — the order a player normally meets them.
+"—" means no requirement beyond entering the dungeon.
+
+### Eastern Palace
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Cannonball Chest | — | |
+| Map Chest | — | |
+| Compass Chest | — | |
+| Big Chest | big key | unavailable |
+| Big Key Chest | lamp; Key Drop: 2 small keys | no lamp: **out of logic**; Key Drop, 1 key: possible |
+| Boss | big key; bow unless enemizer | unavailable |
+| | then lamp or fire rod | **out of logic** |
+
+### Desert Palace
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Map Chest | — | |
+| Compass Chest | 1+ small key | possible with gloves, else unavailable |
+| Big Key Chest | 1+ small key | possible with gloves, else unavailable |
+| Torch | boots | **visible only** |
+| Big Chest | big key | unavailable |
+| Boss | big key + gloves + (lamp or fire rod) + boss item | unavailable |
+
+### Tower of Hera
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Basement Cage | — | |
+| Map Chest | — | |
+| Big Key Chest | 1+ small key **and** (fire rod or lamp) | unavailable |
+| Compass Chest | big key | **out of logic** with hookshot + (bombs or boots), else unavailable |
+| Big Chest | big key | unavailable |
+| Boss | big key + boss item | unavailable |
+
+### Agahnim's Tower
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Room 03 | — | |
+| Dark Maze | 1+ small key | unavailable |
+| Boss | 2 small keys | unavailable |
+
+In Key Sanity the *dungeon itself* reads unavailable until both keys are held, so the reachability
+guard shows every CT line as unavailable until then — Room 03 included, despite having no requirement
+of its own.
+
+### Palace of Darkness
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Shooter Room | — | |
+| The Arena - Bridge | 1+ small key | unavailable |
+| The Arena - Ledge | (bow unless enemizer) + (bombs or boots) | unavailable |
+| Map Chest | bow unless enemizer | unavailable |
+| Stalfos Basement | 1+ small key | unavailable |
+| Compass Chest | 1 key + bow (or enemizer) → possible; 2 keys → possible, 4+ → available | unavailable |
+| Dark Basement - Left | as Compass Chest | unavailable |
+| | then lamp or fire rod | **out of logic** |
+| Dark Basement - Right | as above | |
+| Harmless Hellway | 2 keys → possible, 6 → available | unavailable |
+| Big Key Chest | 2 keys → possible, 6 → available | unavailable |
+| Dark Maze - Top | 2 keys → possible, 6 → available | unavailable |
+| | then lamp | **out of logic** |
+| Dark Maze - Bottom | as above | |
+| Big Chest | big key; 2 keys → possible, 6 → available | unavailable |
+| | then lamp | **out of logic** |
+| Boss | big key + bow + hammer + boss item; 1 key → possible, 6 → available | unavailable |
+
+### Swamp Palace
+
+Everything past the entrance wants the hammer, and missing it is **out of logic** rather than
+unavailable.
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Entrance | — | |
+| Map Chest | 1+ small key | unavailable |
+| Compass Chest | hammer | **out of logic** |
+| West Chest | hammer | **out of logic** |
+| Big Key Chest | hammer | **out of logic** |
+| Big Chest | big key | unavailable |
+| | then hammer | **out of logic** |
+| Flooded Room - Left | hookshot | unavailable |
+| | then hammer | **out of logic** |
+| Flooded Room - Right | as above | |
+| Waterfall Room | as above | |
+| Boss | hookshot + boss item | unavailable |
+| | then hammer | **out of logic** |
+
+**Key Drop** (six keys). Items as above; the key counts:
+
+| Location | Out of logic | Possible | Available |
+|---|---|---|---|
+| Map Chest, Pot Row Pot Key | | | 1 |
+| Trench 1 Pot Key | | | 2 |
+| Compass Chest | 2 | | 3 |
+| Hookshot Pot Key, Trench 2 Pot Key, Big Chest | 2 | | 3 |
+| West Chest, Big Key Chest | 3 | | 4 |
+| Flooded Rooms, Waterfall Room, Waterway Pot Key | 3 | 4 | 5 |
+| Boss | 4 | 5 | 6 |
+
+### Skull Woods
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Map Chest | — | |
+| Pot Prison | — | |
+| Compass Chest | — | |
+| Pinball Room | — | |
+| Big Key Chest | — | |
+| Big Chest | big key | unavailable |
+| Bridge Room | fire rod — entrance shuffle: nothing beyond the SW label | unavailable |
+| Spike Corner Key Drop (Key Drop) | fire rod + sword; 3 small keys | 1–2 keys: possible |
+| Boss | fire rod + sword (not swordless) + boss item — entrance shuffle: 1 small key + (fire rod, or lamp + bombs); Key Drop: 4 small keys | Key Drop, 2–3 keys: possible |
+
+Entrance shuffle, on the map: each section also needs its entrance label placed
+— **SW M** for Map Chest, West Lobby Pot Key, Pot Prison, Compass Chest,
+Pinball Room and Big Chest; **SW E** or **SW W** for Big Key Chest; **SW** for
+Bridge Room, Spike Corner Key Drop and Boss. Without it the line is
+unavailable. (The item tracker has no labels to read and doesn't gate this.)
+
+### Thieves' Town
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Map Chest | — | |
+| Ambush Chest | — | |
+| Compass Chest | — | |
+| Big Key Chest | — | |
+| Attic | big key; Key Drop: 3 small keys | unavailable; Key Drop, 2 keys: possible |
+| Blind's Cell | big key; Key Drop: 1 small key | unavailable |
+| Big Chest | big key + 1 small key | unavailable |
+| Boss | big key + boss item; Key Drop without Boss Shuffle: 3 small keys | unavailable; Key Drop, 2 keys: possible |
+
+### Ice Palace
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Compass Chest | — | |
+| Big Key Chest | hammer; Key Drop: 3 small keys + hammer + hookshot (2 keys → possible) | unavailable; cane of somaria (Key Drop: + 1 small key) → out of logic |
+| Spike Room | — | |
+| Map Chest | hammer | unavailable |
+| Freezor Chest | — | |
+| Iced T Room | — | |
+| Big Chest | big key; hookshot or cane of somaria, unless every small key is held | unavailable; no hookshot/cane → out of logic (one small key short → possible) |
+| Boss | big key + boss item; Key Sanity: 2 keys → available, or 1 key with the cane of somaria; Key Drop: hammer + 6 keys → available, 4–5 keys (or 3 with the cane of somaria) → possible; hookshot or cane of somaria, unless every small key and the big key are held | unavailable; no hookshot/cane → out of logic |
+
+### Misery Mire
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Bridge Chest | — | |
+| Spike Chest | — | |
+| Compass Chest | lamp or fire rod | unavailable |
+| Main Lobby | — | |
+| Map Chest | — | |
+| Big Key Chest (Cutscene) | lamp or fire rod | unavailable |
+| Big Chest | big key | unavailable |
+| Boss | big key + cane of somaria + boss item | unavailable |
+
+**Key Drop** (six keys; the last key door, at the back, leads nowhere that
+matters, so nothing needs the sixth):
+
+| Location | Possible | Available |
+|---|---|---|
+| Main Lobby | | 1 |
+| Conveyor Crystal Key Drop | 1 | 3 |
+| Fishbone Pot Key | 1 | 4 |
+| Map Chest | 1 | 5 |
+| Compass Chest, Big Key Chest | 2 | 5 |
+| | then lamp | **out of logic** |
+
+### Turtle Rock
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Compass Chest | — | |
+| Roller Room - Left | fire rod | unavailable |
+| Roller Room - Right | fire rod | unavailable |
+| Chain Chomps | 1+ small key | unavailable |
+| Big Key Chest (Lava) | **no big key needed**; 2 keys → possible, all 4 → available (Key Drop: 4 → possible, 6 → available) | unavailable |
+| Big Chest | big key + 2+ small keys | unavailable |
+| Crystaroller Room | big key + 2+ small keys | unavailable |
+| Eye Bridge ×4 | big key; 2 keys → possible, 3+ → available (Key Drop: 3 → possible, 5+ → available); lamp | unavailable; no lamp → out of logic |
+| Boss | big key + boss item; 3 keys → possible, 4 → available | unavailable |
+
+### Ganon's Tower
+
+No Boss line — Agahnim 2 isn't tracked.
+
+| Location | Requirement | Without it |
+|---|---|---|
+| Hope Room - Left / Right | — | |
+| Tile Room | cane of somaria | unavailable |
+| Bob's Torch | boots | unavailable |
+| DMs Room ×4, Map Chest, Firesnake Room, Randomizer Room ×4, Bob's Chest, Big Key Chest, Big Key Room L/R | hammer + hookshot | unavailable |
+| Compass Room ×4 | cane of somaria + fire rod | unavailable |
+| Big Chest, Mini Helmasaur Room L/R, Pre-Moldorm Chest | big key | unavailable |
+| Validation Chest | big key + hookshot | unavailable |
+
+---
+
 ---
 ## Boss Items Required
 
