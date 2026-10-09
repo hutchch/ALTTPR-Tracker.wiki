@@ -16,3 +16,5 @@ The following may popup during install or upgrade
 * Download the Hutch-ALTTPR Tracker from the [Release Page](https://github.com/hutchch/ALTTPR-Tracker/releases)
 * Run the .dmg file and drag the program into the Application folder
  <img width="391" height="261" alt="image" src="https://github.com/user-attachments/assets/e2ec1faa-a3b7-40cc-869d-0070974f870d" />
+
+Beginning with v1.1.20, there will be a small download to apply to upgrade the tracker. 
