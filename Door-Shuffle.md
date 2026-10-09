@@ -13,9 +13,10 @@ Chests and keys are tracked as counts — there's no room-by-room mapping.
     - **yellow**, 
     - **green** once the bow, hookshot, bombs, firerod, a glove, lamp, hammer, flippers, cane of somaria and boots (for the torches you bonk) are all in hand — plus, where keys are shuffled, all of the dungeon's small keys (once the game has shown how many) and its big key — and **red** only when the way in is shut. The same in every world state. "The way in" is the normal rule with everything a dungeon only needs inside counted as held: fire rod, cane of somaria, boots, bow, small keys and big keys. For Agahnim's Tower that leaves the barrier (master sword or cape) — the lamp and a swordless hammer are inside too. The Hyrule Castle dots on the map (Escape Sewers, Hyrule Castle, Dark Cross) are castle rooms, so they follow the castle's color.
 
--  *Hover card.* 
+*Hover card* 
   - No per-chest list — where a chest sits no longer says what reaches it — and no marker quadrants.
-- *Counts.* 
+
+*Counts* 
   - Each dungeon's chest and key totals read **?** until the game shows them; then they fill in from the seed. 
   - Autotracking counts with the game's own per-dungeon tallies instead of room flags, which point at whichever dungeon a room ended up in. Without autotracking, click the count as usual. 
   - Once shown, a total stays: a save & quit no longer puts the dungeons (and CT) back to **?**. 
