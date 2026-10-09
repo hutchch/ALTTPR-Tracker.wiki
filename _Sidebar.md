@@ -30,6 +30,7 @@ Using the Tracker
    - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#key-sanity)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#other-mode)
    - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
+   - [Door Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Door-Shuffle)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
    - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-animation)
    - [Item Sounds](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-sounds)
