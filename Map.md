@@ -52,47 +52,27 @@ Dungeon Colors:
 
 ### Boss Select 
 - Click the circle (Either right or left click to select)
-- <img width="439" height="300" alt="image" src="https://github.com/user-attachments/assets/99c1a019-40a1-4ffa-a37a-c12e0c320f21" />
+- <img width="439" height="300" alt="image" src="https://img.ge/i/NazPj52.png" />
 
 Map will show a yellow stripe if the boss is unknown.
-- <img width="122" height="114" alt="image" src="https://github.com/user-attachments/assets/96d607fe-7016-4088-b087-e72e94c17f1d" />
-- <img width="92" height="81" alt="image" src="https://github.com/user-attachments/assets/40c8c73c-c9ab-4926-842c-d397dcca1623" />
+- <img width="122" height="114" alt="image" src="https://img.ge/i/Z7j8R35.png" />
+- <img width="92" height="81" alt="image" src="https://img.ge/i/ocCNw18.png" />
 
 The red stripe is if the boss is known, but the required items to beat the boss are not obtained.
- - <img width="145" height="132" alt="image" src="https://github.com/user-attachments/assets/e7098e6a-2d08-4bde-ada5-f1be156b46b4" />
- - <img width="92" height="77" alt="image" src="https://github.com/user-attachments/assets/1c08edbf-6152-4a05-a34d-6633fe18e9fc" />
+ - <img width="145" height="132" alt="image" src="https://img.ge/i/n76fb82.png" />
+ - <img width="92" height="77" alt="image" src="https://img.ge/i/2D6hf50.png" />
 
 A yellow dungeon with a red stripe = The dungeon is accessible, missing required items (lamp for example) but can be completed with a glitch. The boss is known, but do not have the required items to clear the boss
- - <img width="146" height="134" alt="image" src="https://github.com/user-attachments/assets/45996fc4-6e9e-4bb6-86d6-34f17ef49d48" />
+ - <img width="146" height="134" alt="image" src="https://img.ge/i/hPHFL30.png" />
  - Boss is marked, and can complete
-   - <img width="109" height="90" alt="image" src="https://github.com/user-attachments/assets/41f661dc-29e3-4aa7-8328-067fbc71e985" />
+   - <img width="109" height="90" alt="image" src="https://img.ge/i/yldIP12.png" />
 
-Cleared:
-The map will automatically clear the check when they are obtained.
- - <img width="364" height="124" alt="image" src="https://github.com/user-attachments/assets/ae314b15-7c0c-4392-9e5a-8ab0c044df2e" />
-The Dungeons will show Cleared if the boss is defeated and all items are collected
- - <img width="109" height="103" alt="image" src="https://github.com/user-attachments/assets/aebc62b2-5fb8-4263-823f-210c896b9360" />
-If the Boss is defeated, but all items are not collected, it will show a light grey color
- - <img width="101" height="103" alt="image" src="https://github.com/user-attachments/assets/08b29a4e-de33-46f7-9e27-6d0d0a389bd3" />
- - With v1.1.18 - if there are items remaining it will show in a quadrant, and no longer show a light grey. 
-   - <img width="286" height="292" alt="image" src="https://github.com/user-attachments/assets/5a666d19-efda-4e21-aa75-5072196dbac2" />
-   - <img width="286" height="292" alt="image" src="https://github.com/user-attachments/assets/75fc48d6-f863-4875-8bd4-3477257ec195" />
+Dungeon Cleared (All items collected on Left, and missing an item on Right)
+- <img width="313" height="291" alt="image" src="https://img.ge/i/gnCjo88.png" />
 
-
-Hovering the mouse over the check will provide the name
- - <img width="213" height="76" alt="image" src="https://github.com/user-attachments/assets/694736df-48d7-40d8-a9b7-de16bf0c0c0d" />
- - A change with v1.1.18 the checks can be seen
-   - <img width="228" height="70" alt="image" src="https://github.com/user-attachments/assets/9cc9d664-3dd8-4e6e-9c2e-27f7385d7435" />
-   - <img width="249" height="145" alt="image" src="https://github.com/user-attachments/assets/34331011-4a4d-4d2b-afa8-1f8bc388035c" />
-
-
-If you right click a check, you can mark the 
- - <img width="249" height="185" alt="image" src="https://github.com/user-attachments/assets/e1cc2be6-c5fd-4696-8ec6-53a6b2e4908f" />
- - <img width="124" height="89" alt="image" src="https://github.com/user-attachments/assets/73fd9468-23c8-4e6a-96e1-d16a5a625fb2" />
-
-As with any tracker, the user can click on the checks to clear them or reset.
-To reset all checks press the “New Game” and all checks will reset. 
-
-<img width="342" height="64" alt="image" src="https://github.com/user-attachments/assets/87bbccb4-acf8-4a25-978a-37c7f26d1d04" />
-
-If the check has been cleared in the game, it will automatically clear. This is handy if the user cleared a check, but wants to reset the map to see what checks were skipped. 
+v1.1.18 Introduces the ability to see the dungeon chests
+- <img width="272" height="297" alt="image" src="https://img.ge/i/dBRuM66.png" />
+- Can skip chests by clicking on the check
+  - <img width="220" height="242" alt="image" src="https://img.ge/i/5escm42.png" />
+  - <img width="211" height="241" alt="image" src="https://img.ge/i/TrWA720.png" />
+  - It will remove the check from the count and mark it as skipped. (Only useful if it is an item.  if map or compass then it can be ignored). 
