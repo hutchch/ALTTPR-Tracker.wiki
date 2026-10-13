@@ -100,9 +100,7 @@ Rows are in the order the panel lists them — the order a player normally meets
 | Dark Maze | 1+ small key | unavailable |
 | Boss | 2 small keys | unavailable |
 
-In Key Sanity the *dungeon itself* reads unavailable until both keys are held, so the reachability
-guard shows every CT line as unavailable until then — Room 03 included, despite having no requirement
-of its own.
+In Key Sanity the *dungeon itself* reads unavailable until both keys are held, so the reachability guard shows every CT line as unavailable until then — Room 03 included, despite having no requirement of its own.
 
 ### Palace of Darkness
 
@@ -128,8 +126,7 @@ of its own.
 
 ### Swamp Palace
 
-Everything past the entrance wants the hammer, and missing it is **out of logic** rather than
-unavailable.
+Everything past the entrance wants the hammer, and missing it is **out of logic** rather than unavailable.
 
 | Location | Requirement | Without it |
 |---|---|---|
@@ -155,7 +152,7 @@ unavailable.
 | Trench 1 Pot Key | | | 2 |
 | Compass Chest | 2 | | 3 |
 | Hookshot Pot Key, Trench 2 Pot Key, Big Chest | 2 | | 3 |
-| West Chest, Big Key Chest | 3 | | 4 |
+| West Chest, Big Key Chest | 3 | 4 | 6 |
 | Flooded Rooms, Waterfall Room, Waterway Pot Key | 3 | 4 | 5 |
 | Boss | 4 | 5 | 6 |
 
@@ -171,13 +168,9 @@ unavailable.
 | Big Chest | big key | unavailable |
 | Bridge Room | fire rod — entrance shuffle: nothing beyond the SW label | unavailable |
 | Spike Corner Key Drop (Key Drop) | fire rod + sword; 3 small keys | 1–2 keys: possible |
-| Boss | fire rod + sword (not swordless) + boss item — entrance shuffle: 1 small key + (fire rod, or lamp + bombs); Key Drop: 4 small keys | Key Drop, 2–3 keys: possible |
+| Boss | fire rod + sword (not swordless) + boss item — entrance shuffle: fire rod, or lamp + bombs. Keys are assumed spent the worst way, so green needs every key: Key Sanity 1 → possible, all 3 → available; Key Drop 2 → possible, all 5 → available. The map square stays yellow until then. | fewer keys: unavailable |
 
-Entrance shuffle, on the map: each section also needs its entrance label placed
-— **SW M** for Map Chest, West Lobby Pot Key, Pot Prison, Compass Chest,
-Pinball Room and Big Chest; **SW E** or **SW W** for Big Key Chest; **SW** for
-Bridge Room, Spike Corner Key Drop and Boss. Without it the line is
-unavailable. (The item tracker has no labels to read and doesn't gate this.)
+Entrance shuffle, on the map: each section also needs its entrance label placed — **SW M** for Map Chest, West Lobby Pot Key, Pot Prison, Compass Chest, Pinball Room and Big Chest; **SW E** or **SW W** for Big Key Chest; **SW** for Bridge Room, Spike Corner Key Drop and Boss. Without it the line is unavailable. (The item tracker has no labels to read and doesn't gate this.)
 
 ### Thieves' Town
 
@@ -189,7 +182,7 @@ unavailable. (The item tracker has no labels to read and doesn't gate this.)
 | Big Key Chest | — | |
 | Attic | big key; Key Drop: 3 small keys | unavailable; Key Drop, 2 keys: possible |
 | Blind's Cell | big key; Key Drop: 1 small key | unavailable |
-| Big Chest | big key + 1 small key | unavailable |
+| Big Chest | big key + 1 small key + hammer; Key Drop: 3 small keys | unavailable; Key Drop, 2 keys: possible |
 | Boss | big key + boss item; Key Drop without Boss Shuffle: 3 small keys | unavailable; Key Drop, 2 keys: possible |
 
 ### Ice Palace
@@ -203,7 +196,7 @@ unavailable. (The item tracker has no labels to read and doesn't gate this.)
 | Freezor Chest | — | |
 | Iced T Room | — | |
 | Big Chest | big key; hookshot or cane of somaria, unless every small key is held | unavailable; no hookshot/cane → out of logic (one small key short → possible) |
-| Boss | big key + boss item; Key Sanity: 2 keys → available, or 1 key with the cane of somaria; Key Drop: hammer + 6 keys → available, 4–5 keys (or 3 with the cane of somaria) → possible; hookshot or cane of somaria, unless every small key and the big key are held | unavailable; no hookshot/cane → out of logic |
+| Boss | big key + boss item; Key Sanity: 2 keys → available, or 1 key with the cane of somaria; Key Drop: hammer + 6 keys → available, 2–5 keys → possible; hookshot or cane of somaria, unless every small key and the big key are held | unavailable; no hookshot/cane → out of logic |
 
 ### Misery Mire
 
@@ -211,15 +204,14 @@ unavailable. (The item tracker has no labels to read and doesn't gate this.)
 |---|---|---|
 | Bridge Chest | — | |
 | Spike Chest | — | |
-| Compass Chest | lamp or fire rod | unavailable |
+| Compass Chest | lamp or fire rod (Key Drop too) | unavailable |
 | Main Lobby | — | |
 | Map Chest | — | |
 | Big Key Chest (Cutscene) | lamp or fire rod | unavailable |
 | Big Chest | big key | unavailable |
 | Boss | big key + cane of somaria + boss item | unavailable |
 
-**Key Drop** (six keys; the last key door, at the back, leads nowhere that
-matters, so nothing needs the sixth):
+**Key Drop** (six keys; the last key door, at the back, leads nowhere that matters, so nothing needs the sixth):
 
 | Location | Possible | Available |
 |---|---|---|
@@ -228,6 +220,8 @@ matters, so nothing needs the sixth):
 | Fishbone Pot Key | 1 | 4 |
 | Map Chest | 1 | 5 |
 | Compass Chest, Big Key Chest | 2 | 5 |
+
+On the map, the marker stays yellow until five keys are held (all of them but the useless one).
 | | then lamp | **out of logic** |
 
 ### Turtle Rock
@@ -237,10 +231,11 @@ matters, so nothing needs the sixth):
 | Compass Chest | — | |
 | Roller Room - Left | fire rod | unavailable |
 | Roller Room - Right | fire rod | unavailable |
-| Chain Chomps | 1+ small key | unavailable |
+| Chain Chomps | 1+ small key (Key Drop: 2) | unavailable |
+| Pokey 2 Key Drop (Key Drop) | 3 small keys | unavailable |
 | Big Key Chest (Lava) | **no big key needed**; 2 keys → possible, all 4 → available (Key Drop: 4 → possible, 6 → available) | unavailable |
-| Big Chest | big key + 2+ small keys | unavailable |
-| Crystaroller Room | big key + 2+ small keys | unavailable |
+| Big Chest | big key + 2+ small keys (Key Drop: 3) | unavailable |
+| Crystaroller Room | big key + 2+ small keys (Key Drop: 3) | unavailable |
 | Eye Bridge ×4 | big key; 2 keys → possible, 3+ → available (Key Drop: 3 → possible, 5+ → available); lamp | unavailable; no lamp → out of logic |
 | Boss | big key + boss item; 3 keys → possible, 4 → available | unavailable |
 
@@ -253,12 +248,27 @@ No Boss line — Agahnim 2 isn't tracked.
 | Hope Room - Left / Right | — | |
 | Tile Room | cane of somaria | unavailable |
 | Bob's Torch | boots | unavailable |
-| DMs Room ×4, Map Chest, Firesnake Room, Randomizer Room ×4, Bob's Chest, Big Key Chest, Big Key Room L/R | hammer + hookshot | unavailable |
-| Compass Room ×4 | cane of somaria + fire rod | unavailable |
-| Big Chest, Mini Helmasaur Room L/R, Pre-Moldorm Chest | big key | unavailable |
-| Validation Chest | big key + hookshot | unavailable |
+| DMs Room ×4, Map Chest, Firesnake Room, Randomizer Room ×4, Bob's Chest, Big Key Chest, Big Key Room L/R | hammer + hookshot; keys below | unavailable |
+| Compass Room ×4 | cane of somaria + fire rod; keys below | unavailable |
+| Big Chest | big key; keys below | unavailable |
+| Mini Helmasaur Room L/R | big key | unavailable |
+| Pre-Moldorm Chest | big key (+ bow unless enemizer); 1 key → possible, 3 → available (Key Drop: 1 → possible, 7 → available) | unavailable |
+| Validation Chest | big key + hookshot (+ bow unless enemizer); 1 key → possible, all 4 → available (Key Drop: 2 → possible, all 8 → available) | unavailable |
+
+**Small keys** (keys spent the worst way; from the key-logic review sheet, Oct 2026), written possible / available:
+
+| Location | Key Sanity (4 keys) | Key Drop (8 keys) |
+|---|---|---|
+| DMs Room ×4, Map Chest | 1 / 3 | 1 / 6 |
+| Double Switch Pot Key | — | 1 / 6 |
+| Firesnake Room | 1 / 3 | 2 / 6 |
+| Randomizer Room ×4, Bob's Chest, Big Key Chest, Big Key Room L/R | 2 / 3 | 3 / 6 |
+| Compass Room ×4 | 2 / 3 | 1 / 6 |
+| Conveyor Star Pits Pot Key | — | 1 / 6 |
+| Big Chest | 2 / 3 | 2 / 6 |
 
 ---
+
 
 ---
 ## Boss Items Required
