@@ -44,7 +44,7 @@ The version of Inverted included in OWR varies quite a bit compared to the Door 
 - Glitched modes will now use vanilla terrain except where necessary
 Note: These changes do impact the logic. 
 
-## Retro
+## Retro Mode
 This setting is a throwback to the original The Legend of Zelda. The main concept includes:
 
 - Rupee Bow
