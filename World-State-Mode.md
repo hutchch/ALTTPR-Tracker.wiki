@@ -47,18 +47,40 @@ Note: These changes do impact the logic.
 ## Retro
 This setting is a throwback to the original The Legend of Zelda. The main concept includes:
 
-Rupee Bow
-They no longer use arrows for ammo and instead uses rupees!
-The first Progressive Bow only shoots Wooden Arrows.
-The second Progressive Bow can shoot Wooden Arrows and Silver Arrows.
-However neither Bow can be used until a Rupee Quiver has been purchased.
-The Rupee Quiver costs 80 rupees and only appears in one randomly chosen shop!
-Each Wooden Arrow costs 10 rupees and each Silver Arrow costs 50 rupees.
-Shops
-Five shops out of a possible nine will be randomly chosen to contain new stock. This does not include the Bomb Shop or the Potion Shop. One of these shops will contain the Rupee Quiver at a price of 80 rupees. Additionally, small keys will be available in multiple shops for a price of 100 rupees and there is no limit on how many may be purchased.
+- Rupee Bow
+  - They no longer use arrows for ammo and instead uses rupees!
+  - The first Progressive Bow only shoots Wooden Arrows.
+  - The second Progressive Bow can shoot Wooden Arrows and Silver Arrows.
+  - However neither Bow can be used until a Rupee Quiver has been purchased.
+  - The Rupee Quiver costs 80 rupees and only appears in one randomly chosen shop!
+  - Each Wooden Arrow costs 10 rupees and each Silver Arrow costs 50 rupees.
+- Shops
+  - NOTE: _These are not auto-tracked, and must be manually marked off_
+  - Five shops out of a possible nine will be randomly chosen to contain new stock. 
+  - This does not include the Bomb Shop or the Potion Shop. One of these shops will contain the Rupee Quiver at a price of 80 rupees. 
+  - Additionally, small keys will be available in multiple shops for a price of 100 rupees and there is no limit on how many may be purchased.
 
-Small Keys
-Small keys are no longer dungeon-specific and can be used to open key doors in any dungeon. They are no longer locked to their respective dungeons and may be found anywhere (e.g. in the overworld). Keys under pots and keys dropped by enemies remain unchanged. Ten keys have been removed from the item pool (fifteen on harder difficulties). Big keys, maps and compasses remain dungeon-specific and have not been randomized outside of their respective dungeons.
+- Small Keys
+  - Small keys are no longer dungeon-specific and can be used to open key doors in any dungeon. 
+  - They are no longer locked to their respective dungeons and may be found anywhere (e.g. in the overworld). 
+  - Keys under pots and keys dropped by enemies remain unchanged. Ten keys have been removed from the item pool (fifteen on harder difficulties). Big keys, maps and compasses remain dungeon-specific and have not been randomized outside of their respective dungeons.
 
-Take-Any Caves
-Five randomly chosen single-entrance caves/houses (which do not ordinarily lead to an item location) now lead to take-any caves. Four of these caves offer players the choice between a Heart Container and a Blue Potion refill, and the fifth leads to a sword upgrade (which has been taken from the item pool). This means there are only 3 swords to be found in the regular item pool. The Heart Containers are bonus ones in addition to the ones existing in the item pool. However it is not possible to have more than a total of 20 hearts. The Blue Potion refills require you to already have an empty bottle.
+- Take-Any Caves
+  - NOTE: _These are not auto-tracked, and must be manually marked off_
+  - Five randomly chosen single-entrance caves/houses (which do not ordinarily lead to an item location) now lead to take-any caves. 
+  - Four of these caves offer players the choice between a Heart Container and a Blue Potion refill, and the fifth leads to a sword upgrade (which has been taken from the item pool). 
+  - This means there are only 3 swords to be found in the regular item pool.
+  - The Heart Containers are bonus ones in addition to the ones existing in the item pool. However it is not possible to have more than a total of 20 hearts. 
+  - The Blue Potion refills require you to already have an empty bottle.
+
+- The Map will show Shops, and The relevant Entrances. 
+  - NOTE: _The Shops and Entrances are not auto-tracked, and must be manually marked off_
+  - <img width="866" height="467" alt="image" src="https://github.com/user-attachments/assets/435c6f75-bdb3-47c0-ad27-0b6f01de038d" />
+
+- Castle Tower “CT” has 2 Checks
+  - <img width="188" height="70" alt="image" src="https://github.com/user-attachments/assets/f7d50fa9-5d4c-4d71-94b5-9d3d10c087c9" />
+- The ItemTracker will show only the Maximum Small Keys for the dungeon
+  - <img width="91" height="67" alt="image" src="https://github.com/user-attachments/assets/e63cb32f-f7fb-4325-9026-cdc554dae302" />
+
+
+<img width="584" height="477" alt="image" src="https://github.com/user-attachments/assets/d9c37b0f-a840-472b-b5db-3b9a8fd49eaa" />
