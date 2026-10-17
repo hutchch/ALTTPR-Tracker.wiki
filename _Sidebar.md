@@ -17,7 +17,7 @@ Using the Tracker
  - [Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
  - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
- - World State Mode
+ - [World State Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode)
    - [Standard](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#standard)
    - [Open](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#open)
    - [Inverted 1.0](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#inverted-10)
