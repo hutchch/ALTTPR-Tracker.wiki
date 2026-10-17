@@ -26,6 +26,24 @@ Ice Palace is now accessible directly from the Dark World.
 Turtle Rock is now accessible by jumping from its tail!
 Remember that bunny Link can use the Book of Mudora, as well as talk to NPC’s and collection freestanding items. Inverted games can be really difficult so we recommend starting with some of the other world states.
 
+## Inverted 2.0
+Inverted Changes
+The version of Inverted included in OWR varies quite a bit compared to the Door Rando and VT (main rando) forks. This is often referred to as Inverted 2.0, as this is a plan to shift it to a newer/updated concept, intended to either enhance/improve the Inverted experience or to restore some behaviors more closer to vanilla. Some of these changes are likely going to be added to all rando forks/branches and subject to change, but this will be based on user feedback.
+
+- Links House start now spawns inside the Big Bomb Shop, where there is now a bed
+- Old Man Cave/Bumper Cave entrances are restored to their original state
+- Mountain Cave S+Q now spawns in his usual Cave
+- Removed the ladder that leads from West Dark Death Mountain up to the top near the GT entrance
+- Flute Spot 1 is moved to the very Top of Dark Death Mountain, next to the GT entrance
+- When finding Flute, it comes pre-activated (will hear SFX on collecting)
+- Spiral and Mimic Cave are now bridged together
+- TR Peg Puzzle is restored but instead reveals a ladder
+- Houlihan now exits same place as the Link's House start does
+- Ganon Hole Exit now exits out a new door on top of HC
+- Ice Palace has been re-sealed to vanilla, portal moved to outer edge of moat (makes IP mirror locked)
+- Glitched modes will now use vanilla terrain except where necessary
+Note: These changes do impact the logic. 
+
 ## Retro
 This setting is a throwback to the original The Legend of Zelda. The main concept includes:
 
