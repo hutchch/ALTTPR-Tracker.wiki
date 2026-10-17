@@ -18,11 +18,11 @@ Using the Tracker
  - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
  - World State Mode
-   - Standard
-   - Open
-   - Inverted 1.0
+   - [Standard](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#standard)
+   - [Open](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#open)
+   - [Inverted 1.0](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#inverted1.0)
    - Inverted 2.0 
-   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#retro-mode)
+   - [Retro Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode#retro-mode)
  - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
    - [Standard Randomizer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#standard-randomizer)
    - [Map/Compass](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompass)
