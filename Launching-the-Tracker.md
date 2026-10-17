@@ -4,14 +4,14 @@ When Launching, select the game style settings and press the Launch buttons. (Th
 
 
 Beginning with v1.1.13, the tracker will look for updates and notify when an update is available 
- - <a target="_blank" href="https://img.ge/en/7ht97gSOru2kWED"><img  src="https://img.ge/i/oK6Tf55.png" img width="250" height="150" alt="image.png"/></a>
+ - <img width="250" height="150" alt="image" src="https://img.ge/i/oK6Tf55.png" >
  
 ***
 
 ## Tracker Launch Settings
 Select the settings for the game that was generated.   Each setting has different logic, so for the best experience match the settings on the generated game. 
 
-<a target="_blank" href="https://img.ge/en/VmIZSQZMmCWe6Qe"><img  src="https://img.ge/i/NJY8q20.png" alt="image.png"/></a>
+<img src="https://img.ge/i/NJY8q20.png" alt="image.png">
 
 ## CONNECTION:
 
@@ -190,7 +190,7 @@ Seed Link:
 
 ## Launch the Various Components
 
-<a target="_blank" href="https://img.ge/en/7v5NLPVohWyr3iP"><img  src="https://img.ge/i/QZk7F19.png" alt="image.png"/></a>
+<img src="https://img.ge/i/QZk7F19.png" alt="image.png">
 
 - Item Only
   - The Various Settings will effect what is shown
