@@ -29,7 +29,7 @@ Using the Tracker
    - [Map/Compass/SmallKey](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompasssmall-key)
    - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#key-sanity)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#other-mode)
- - Pottery Shuffle
+ - [Pottery Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pottery-Drop)
  - Enemy Drop
  - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
    - [Universal Keys](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#universal-keys)
