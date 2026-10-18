@@ -2,10 +2,10 @@
 ## Standard Randomizer
 Standard mode is the most common seed.  This mode will be the basic randomizer seed.
 
-<img width="586" height="473" alt="image" src="https://github.com/user-attachments/assets/9441d13c-18ea-4536-92a2-d73209fdb32d" />
+<img width="586" height="473" alt="image" src="https://img.ge/i/BwRiP17.png" />
 
 NOTE: Standard Mode will show STD on the bottombar.  
-  <img width="136" height="26" alt="image" src="https://github.com/user-attachments/assets/9ea2566e-9f14-47ae-92fb-e40ceee7fb11" />
+  <img width="136" height="26" alt="image" src="https://img.ge/i/ExR6v40.png" />
 
 ***
 
@@ -13,11 +13,11 @@ NOTE: Standard Mode will show STD on the bottombar.
 In this mode the map and compass are shuffled.  
  - The item counts in the dungeon will increase by 2 over the standard mode. 
  - The item tracker is launched with “?” images for the dungeon prizes. 
-   - <img width="112" height="77" alt="image" src="https://github.com/user-attachments/assets/f31ba029-eb62-48cd-b6a4-4aafa05d407e" />
+   - <img width="112" height="77" alt="image" src="https://img.ge/i/NP9GY61.png" />
  - The map will display the map icon for that dungeon showing the map is found and the prize can be seen in the game play map
-   - <img width="98" height="76" alt="image" src="https://github.com/user-attachments/assets/b0f0ea63-045b-4c5c-961e-db5bd71212a2" />
+   - <img width="98" height="76" alt="image" src="https://img.ge/i/EYl1179.png" />
  - The user must change the dungeon prize. 
-   - <img width="111" height="70" alt="image" src="https://github.com/user-attachments/assets/4696c4b2-7c67-4c03-b94c-055c71aad8ed" />
+   - <img width="111" height="70" alt="image" src="https://img.ge/i/K50ph99.png" />
  - The map will update with the appropriate icon
    - <img width="76" height="71" alt="image" src="https://github.com/user-attachments/assets/2837de0c-ed50-4669-8201-008f862eab75" />
 
