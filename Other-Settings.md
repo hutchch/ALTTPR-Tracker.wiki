@@ -11,10 +11,17 @@ In this mode, the small keys can be used in any dungeon.  The tracker will show 
 
 
 ## Pseudo Boots
-
+- Dashing is allowed without the boots item however doors and certain rocks remain un-openable until boots are found. 
+- Items that require boots are still unattainable. 
+- Specific sequence breaks like hovering and water-walking are not allowed until boots are found. 
+- Bonk distance is shortened to prevent certain pits from being crossed. 
+- Finding boots restores all normal behavior.
 <img width="60" height="70" alt="image" src="https://img.ge/ib/JHCtA27.png" />
 
 ## Mirror Scroll
+- Start with a “Mirror Scroll” (it looks like a map).
+- Allows the player to "mirror" to the dungeon entrance
+- A dumbed-down mirror that only works in dungeons, not the overworld, and can’t erase blocks like the Mirror.
 
 <img width="60" height="70" alt="image" src="https://img.ge/ib/mOREi69.png" />
 
