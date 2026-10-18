@@ -27,9 +27,8 @@ May need to install DirectX
   - Follow the directions https://www.microsoft.com/en-us/download/details.aspx?id=35
 
 ### SNI Websocket Install 
-SNI is the only websocket that supports SNES9x-RR Follow the SNI instructions
-
-The requirement is an emulator that supports LUA bridge or websocket access. 
+- SNI is the only websocket that supports SNES9x-RR Follow the SNI instructions
+-The requirement is an emulator that supports LUA bridge or websocket access. 
  - Install SNI using the following using these instructions [SNI Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install#sni)
 
 
