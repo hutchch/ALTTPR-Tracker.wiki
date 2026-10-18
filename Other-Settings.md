@@ -48,7 +48,22 @@ This can be rolled using the SahasrahBot
 
 
 ## Bonk Shuffle
+This adds 42 new item locations to the game. These bonk locations are limited to the ones that drop a static item in the vanilla game.
 
+- Bonk Locations consist of some trees, rocks, and statues
+  - 33 Trees
+  - 8 of the tree locations require Agahnim to be defeated to access the item
+  - 6 Rocks
+  - 1 of the rocks drops 2 items
+  - 2 Statues
+  - 1 of them is the Cold Fairy Statue next to Ice Rod Cave
+- Bonk locations can be collected by bonking into them with the Pegasus Boots or using the Quake Medallion
+- One of the bonk locations are guaranteed to have a full magic decanter
+- Some of the drops can be farmed repeatedly, but only increments the collection rate once
+- All of the bonk trees have been given an alternate color (and all non-bonk trees are reverted to normal tree color)
+- Some screens are coded to change the "alternate tree color", some of them are strange (just how the vanilla game does it)
+- Rocks and statues are unable to be made to have a different color
+- See [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic) 
 <img src="https://img.ge/ib/rLwnK93.png" alt="image.png"/>
 
 ## Random Prize Shuffle
