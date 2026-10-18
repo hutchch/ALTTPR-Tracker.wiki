@@ -56,7 +56,7 @@ For best results here is the launch order that was tested.
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
  - [World State Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode)
  - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
- - Pottery Shuffle
+ - [Pottery Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pottery-Drop)
  - Enemy Drop
  - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
  - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
