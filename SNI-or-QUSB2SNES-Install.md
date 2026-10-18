@@ -16,7 +16,8 @@ When launched, there will be an icon in your task menu.
   - <a target="_blank" href="https://img.ge/en/TqafBFSnXrdHrVO"><img  src="https://img.ge/i/0iHnN5.png" alt="image.png"/></a>
 
 ---
-### QUSB2SNES (Either this or SNI)
+### QUSB2SNES 
+This is an Alternative to SNI (Either use QUSB2SNES or SNI not both at once)
 - Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
 - Windows may require Microsoft Visual C++ redistributable from Microsoft.
   - <a target="_blank" href="https://img.ge/en/oa8ZVwpvPiUDKYK"><img  src="https://img.ge/i/8Li4s77.png" alt="image.png"/></a>
@@ -83,3 +84,6 @@ Now that sni.app copy it to your applications and you are done.
 Here is what the folder structure should look like for the SNI.app
 <a target="_blank" href="https://img.ge/en/LZd6cNF49E0jhwX"><img  src="https://img.ge/i/TMwFW12.png" alt="image.png"/></a>
 
+### QUSB2SNES 
+This is an Alternative to SNI (Either use QUSB2SNES or SNI not both at once)
+- Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
