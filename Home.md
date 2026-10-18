@@ -35,7 +35,7 @@ For best results here is the launch order that was tested.
 
 
 ***
-## **Emulator Setup:**
+## Emulator Setup
  - [Windows RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-Setup)
  - [macOS RetroArch v1.22.2](https://github.com/hutchch/ALTTPR-Tracker/wiki/Retroarch-MacOS-Setup)
  - [Windows Bizhawk v2.11+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bizhawk) 
@@ -44,24 +44,29 @@ For best results here is the launch order that was tested.
  - [Windows Mesen v2.2.1+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen-(Windows))
  - [macOs Mesen v2.2.1+](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mesen-(MacOS))
 
-***
-## **Tracker Installation:**
+
+## Tracker Installation
  - [Hutch-ALTTPR Tracker Installation](https://github.com/hutchch/ALTTPR-Tracker/wiki/Install-Hutch%E2%80%90ALTTPR-Tracker)
  - [Upgrade Tracker](https://github.com/hutchch/ALTTPR-Tracker/wiki/Upgrade)
 
-***
-## **Using the Tracker:**
+## Using the Tracker
  - [Launching](https://github.com/hutchch/ALTTPR-Tracker/wiki/Launching-the-Tracker)
- - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Marking)
+ - [Map](https://github.com/hutchch/ALTTPR-Tracker/wiki/Map)
  - [Entrance Shuffle Marking](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Marking) 
+ - [World State Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode)
  - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
+ - Pottery Shuffle
+ - Enemy Drop
+ - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
+ - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
+   - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-animation)
+   - [Item Sounds](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-sounds)
  - [Automatic Timer](https://github.com/hutchch/ALTTPR-Tracker/wiki/Automatic-Timer)
  - [OpenAPI](https://github.com/hutchch/ALTTPR-Tracker/wiki/OpenAPI-Feature)
 
-***
-## **Logic Reference:**
+## Logic
  - [Logic Reference](https://github.com/hutchch/ALTTPR-Tracker/wiki/Logic-Reference)
  - [Entrance Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Entrance-Shuffle-Logic)
  - [Bonk Shuffle Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Bonk-Shuffle-Logic)
@@ -69,8 +74,8 @@ For best results here is the launch order that was tested.
  - [Pots and Enemy Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pots-and-Enemy-Drops)
  - [Glitch Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Glitch-Logic)
 
-***
-## **Troubleshooting:**
+## Troubleshooting
+ - [Download gives a Warning](https://github.com/hutchch/ALTTPR-Tracker/wiki/GitHub-download-Fails)
  - [Troubleshooting](https://github.com/hutchch/ALTTPR-Tracker/wiki/Troubleshooting)
 
 ***
