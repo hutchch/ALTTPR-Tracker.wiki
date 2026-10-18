@@ -2,13 +2,19 @@
 <img width="360" height="218" alt="image" src="https://img.ge/i/6TU4P25.png" />
 
 
-## *Universal Keys**
+## Universal Keys
+Small keys are no longer dungeon-specific and can be used to open key doors in any dungeon. They are no longer locked to their respective dungeons and may be found anywhere (e.g. in the overworld). Keys under pots and keys dropped by enemies remain unchanged. Ten keys have been removed from the item pool (fifteen on harder difficulties). Big keys, maps and compasses remain dungeon-specific and have not been randomized outside of their respective dungeons.
 
-## *Pseudo Boots**
+In this mode, the small keys can be used in any dungeon.  The tracker will show the number of keys required for the dungeon. 
 
-## *Mirror Scroll**
+<img width="760" height="218" alt="image" src="https://img.ge/i/tJW4h3.png" />
 
-## *Shop Sanity**
+
+## Pseudo Boots
+
+## Mirror Scroll
+
+## Shop Sanity
 This mode items could be in the 11 shops
 
 This can be rolled using the SahasrahBot 
@@ -37,11 +43,11 @@ This can be rolled using the SahasrahBot
 <img width="757" height="767" alt="image" src="https://img.ge/i/i2OFk4.png" />
 
 
-## *Bonk Shuffle**
+## Bonk Shuffle
 
-## *Random Prize Shuffle**
+## Random Prize Shuffle
 
-## *Door Shuffle** 
+## Door Shuffle 
 In the launcher's Other Settings: None, Basic or Crossed.
 Chests and keys are tracked as counts — there's no room-by-room mapping.
 
