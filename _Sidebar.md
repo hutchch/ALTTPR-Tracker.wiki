@@ -29,8 +29,16 @@ Using the Tracker
    - [Map/Compass/SmallKey](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#mapcompasssmall-key)
    - [Key Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#key-sanity)
    - [Other](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items#other-mode)
-   - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
-   - [Door Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Door-Shuffle)
+ - Pottery Shuffle
+ - Enemy Drop
+ - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
+   - Universal Keys
+   - Pseudo Boots
+   - Shop Sanity 
+   - Bonk Shuffle
+   - Random Prize Shuffle
+   - [Door Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#door-shuffle)
+ - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
    - [Item Animations](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-animation)
    - [Item Sounds](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View#item-sounds)
