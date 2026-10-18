@@ -57,7 +57,7 @@ For best results here is the launch order that was tested.
  - [World State Mode](https://github.com/hutchch/ALTTPR-Tracker/wiki/World-State-Mode)
  - [Dungeon Item Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Dungeon-Items)
  - [Pottery Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pottery-Drop)
- - Enemy Drop
+ - [Enemy Drop](https://github.com/hutchch/ALTTPR-Tracker/wiki/Enemy-Drop)
  - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
  - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
