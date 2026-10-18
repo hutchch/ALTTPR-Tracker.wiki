@@ -12,7 +12,11 @@ In this mode, the small keys can be used in any dungeon.  The tracker will show 
 
 ## Pseudo Boots
 
+<img width="60" height="70" alt="image" src="https://img.ge/ib/JHCtA27.png" />
+
 ## Mirror Scroll
+
+<img width="60" height="70" alt="image" src="https://img.ge/ib/mOREi69.png" />
 
 ## Shop Sanity
 This mode items could be in the 11 shops
@@ -45,11 +49,15 @@ This can be rolled using the SahasrahBot
 
 ## Bonk Shuffle
 
+<img src="https://img.ge/ib/rLwnK93.png" alt="image.png"/>
+
 ## Random Prize Shuffle
 
 ## Door Shuffle 
 In the launcher's Other Settings: None, Basic or Crossed.
 Chests and keys are tracked as counts — there's no room-by-room mapping.
+
+<img width="360" height="170" alt="image" src="https://img.ge/i/GIUtk84.png" />
 
 - **Basic** 
   -(rooms shuffled within each dungeon). Plays by the normal rules:
@@ -71,6 +79,7 @@ Chests and keys are tracked as counts — there's no room-by-room mapping.
   - Once shown, a total stays: a save & quit no longer puts the dungeons (and CT) back to **?**. 
   - New Game clears them for the next seed.
 **Agahnim's Tower** gets the same treatment: under Crossed it can hold chests and more than two keys, so the CT key box reads **n/?** and the CT chest box (normally hidden) shows **n/?** until the game reveals CT's counts.
+  - <img width="760" height="218" alt="image" src="https://img.ge/i/5419Z82.png">
  
 **What the item count includes.** The game's HUD shows every location in the dungeon:
   -  small keys included. When small keys aren't shuffled the tracker takes the keys off, so a HUD reading of 9 items and 3 keys shows
