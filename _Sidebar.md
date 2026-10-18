@@ -34,7 +34,7 @@ Using the Tracker
  - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
    - Universal Keys
    - Pseudo Boots
-   - Shop Sanity 
+   - [Shop Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Shop-Sanity) 
    - Bonk Shuffle
    - Random Prize Shuffle
    - [Door Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#door-shuffle)
