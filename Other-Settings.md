@@ -52,6 +52,11 @@ This can be rolled using the SahasrahBot
 <img src="https://img.ge/ib/rLwnK93.png" alt="image.png"/>
 
 ## Random Prize Shuffle
+- This option freely shuffles the prizes throughout the world. While the dungeon prizes can end up anywhere, they still are assigned to a specific dungeon. 
+- When you defeat the boss of a certain dungeon, checking the map on the overworld will reveal the location WHERE you can find the prize, an example shown [here](https://zelda.codemann8.com/images/shared/prizemap-all.gif). 
+- Finding the map will still reveal WHAT the prize is. 
+- If you defeated a boss but haven't collected the map for that dungeon, the prize will be indicated by a red X, example shown [here](https://zelda.codemann8.com/images/shared/prizemap-boss.gif). 
+- If you collected a map but haven't defeated the boss yet, the icon indicator on the map will be shown on the top edge (for LW dungeons) or the bottom edge (for DW dungeons), but it will show you WHAT the prize is for that dungeon, an example of that is shown [here](https://zelda.codemann8.com/images/shared/prizemap-map.gif).
 
 ## Door Shuffle 
 In the launcher's Other Settings: None, Basic or Crossed.
