@@ -21,6 +21,7 @@ Colorize Pots
 - If not specified, you are expected to remember the pottery setting you chose.
 Note that Mystery will colorize all pots if lottery is chosen randomly.
 
+For Logic see [Pots and Enemy Drop Logic](https://github.com/hutchch/ALTTPR-Tracker/wiki/Pots-and-Enemy-Drops#pot-drops)
 
 ## Pot Drops (Per Dungeon)
 |Location | Pots| Keys | Big Key | Map | Compass | Total |
