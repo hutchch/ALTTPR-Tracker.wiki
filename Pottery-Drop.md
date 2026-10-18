@@ -1,5 +1,5 @@
 # Pottery Drop
-<img  src="https://img.ge/i/Exg9M11.png" alt="image.png"/>
+<img width="360" height="218" alt="image" src="https://img.ge/i/Exg9M11.png" alt="image.png"/>
 
 Pottery option that control which pots (and large blocks) are in the locations pool:
 
@@ -21,3 +21,24 @@ Colorize Pots
 - If not specified, you are expected to remember the pottery setting you chose.
 Note that Mystery will colorize all pots if lottery is chosen randomly.
 
+
+## Pot Drops (Per Dungeon)
+|Location | Pots| Keys | Big Key | Map | Compass | Total |
+|---|---|---|---|---|---|---|
+|HC | 39 | 1 | 1 | 1 | 0 | 42 |
+|EP | 53 | 1 | 1 | 1 | 1 | 57 |
+|DP | 49 | 4 | 1 | 1 | 1 | 56 |
+|TOH | 39 | 1 | 1 | 1 | 1 | 43 |
+|CT | 25 | 2 | 0 | 0 | 0 | 27 |
+|POD | 44 | 6 | 1 | 1 | 1 | 53 |
+|SP | 62 | 6 | 1 | 1 | 1 | 71 |
+|SW | 83 | 4 | 1 | 1 | 1 | 90 |
+|TT | 48 | 3 | 1 | 1 | 1 | 54 |
+|IP | 54 | 4 | 1 | 1 | 1 | 61 |
+|MM | 39 | 5 | 1 | 1 | 1 | 47 |
+|TR | 54 | 4 | 1 | 1 | 1 | 61 |
+|GT | 109 | 7 | 1 | 1 | 1 | 119 |
+***
+
+## Pot Drops (Caves)
+<img alt="image" src="https://img.ge/i/792ff10.png"/>
