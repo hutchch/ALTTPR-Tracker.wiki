@@ -32,11 +32,11 @@ Using the Tracker
  - Pottery Shuffle
  - Enemy Drop
  - [Other Settings](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings)
-   - Universal Keys
-   - Pseudo Boots
+   - [Universal Keys](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#universal-keys)
+   - [Pseudo Boots](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#pseudo-boots)
    - [Shop Sanity](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#shop-sanity) 
-   - Bonk Shuffle
-   - Random Prize Shuffle
+   - [Bonk Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#bonk-shuffle)
+   - [Random Prize Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#random-prize-shuffle)
    - [Door Shuffle](https://github.com/hutchch/ALTTPR-Tracker/wiki/Other-Settings#door-shuffle)
  - [OnlyADKD](https://github.com/hutchch/ALTTPR-Tracker/wiki/Mode-OnlyADKD)
  - [Broadcast View](https://github.com/hutchch/ALTTPR-Tracker/wiki/Broadcast-View)
