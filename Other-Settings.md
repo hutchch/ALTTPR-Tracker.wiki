@@ -1,7 +1,11 @@
+The other settings are specific features in the game.
+These can be launched from either the main launch window or the  map settings.
+- From the Launcher:
+  - <img width="360" height="218" alt="image" src="https://img.ge/i/6TU4P25.png" />
+- From the Map Settings:
+  - <img width="360" height="618" alt="image" src="https://img.ge/i/ml94E79.png" />
 
-<img width="360" height="218" alt="image" src="https://img.ge/i/6TU4P25.png" />
-
-
+---
 ## Universal Keys
 Small keys are no longer dungeon-specific and can be used to open key doors in any dungeon. They are no longer locked to their respective dungeons and may be found anywhere (e.g. in the overworld). Keys under pots and keys dropped by enemies remain unchanged. Ten keys have been removed from the item pool (fifteen on harder difficulties). Big keys, maps and compasses remain dungeon-specific and have not been randomized outside of their respective dungeons.
 
