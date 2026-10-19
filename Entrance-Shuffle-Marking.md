@@ -21,12 +21,12 @@ Entrances are shuffled and the option to track entrances is enabled on the Light
 Example: You enter Blind's Hideout and discover it links to Eastern Palace. You can then follow these steps to track the link:
 
 - Right click "Blind's Hideout" from the map
-  - <img width="152" height="57" alt="image" src="https://github.com/user-attachments/assets/6bd638e0-362c-4987-b501-1b60427def21" />
+  - <img width="152" height="57" alt="image" src="https://img.ge/i/vYcmF49.png" />
 - Click on Connector button
-  - <img width="147" height="82" alt="image" src="https://github.com/user-attachments/assets/796ad578-37c8-49cd-82b7-60a7aa70b0ff" />
+  - <img width="147" height="82" alt="image" src="https://img.ge/i/G1ta768.png" />
 - Click on the destination in this example "Eastern Palace Entrance"
 - The link is now created, and visually shown on the map
-  - <img width="612" height="80" alt="image" src="https://github.com/user-attachments/assets/e8458162-9b06-43d8-9442-fe487028b111" />
+  - <img width="612" height="80" alt="image" src="https://img.ge/i/woRUB86.png" />
 
 
 ### Entrance Markers
@@ -53,61 +53,61 @@ Bottom bar has 💾 Save and 📂 Load buttons (entrance shuffle mode only). Sav
 
 ***
 Map:
-- <img width="867" height="425" alt="image" src="https://github.com/user-attachments/assets/73f7f8bb-397a-4cac-8706-067aa3ec464d" />
+- <img width="867" height="425" alt="image" src="https://img.ge/i/Rh74S11.png" />
 
 Map Pop-up Menu:
-- <img width="613" height="355" alt="image" src="https://github.com/user-attachments/assets/14475c4a-8fa8-43e1-9860-a1044469e2d2" />
+- <img width="613" height="355" alt="image" src="https://img.ge/i/Xr0mX33.png" />
 
 ***
 ## Light World Dungeons:
  ### Hyrule Castle (HC)
-   - <img width="134" height="84" alt="image" src="https://github.com/user-attachments/assets/36bd04fa-4e58-42e7-8461-3fc8f971a8da" />
+   - <img width="134" height="84" alt="image" src="https://img.ge/i/O0qIo52.png" />
    - HC-M
-     - <img width="384" height="244" alt="image" src="https://github.com/user-attachments/assets/8bb51e3b-eda4-4446-93d3-11e9f53ce193" />
+     - <img width="384" height="244" alt="image" src="https://img.ge/i/QNPj570.png" />
    - HC-W
-     - <img width="388" height="251" alt="image" src="https://github.com/user-attachments/assets/51c6f5f0-bb47-4bb5-934c-d3d1d7e46615" />
+     - <img width="388" height="251" alt="image" src="https://img.ge/i/bRChM89.png" />
    - HC-E
-     - <img width="386" height="249" alt="image" src="https://github.com/user-attachments/assets/bf4fcfd9-e499-4da3-b14f-0d486021d9a6" />
+     - <img width="386" height="249" alt="image" src="https://img.ge/i/sJCqv7.png" />
    - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the castle and exit through the various doors.
 
  ### Castle Tower (CT) also known as Aga Tower
-   - <img width="87" height="55" alt="image" src="https://github.com/user-attachments/assets/a79fd6e6-b393-491a-98e6-cf6b7794982d" />
+   - <img width="87" height="55" alt="image" src="https://img.ge/i/WGcOs26.png" />
    - CT
-     - <img width="362" height="245" alt="image" src="https://github.com/user-attachments/assets/ff7e1706-2c51-476f-86e8-3d8f7685de11" />
+     - <img width="362" height="245" alt="image" src="https://img.ge/i/HT4yO41.png" />
      - The label follows the following logic:
        - Red with no sword (hammer if swordless)
        - Yellow if the player has a sword but no lamp
        - Green if the player has a lamp
 
  ### Eastern Palace
-   - <img width="73" height="78" alt="image" src="https://github.com/user-attachments/assets/ed68fb0c-276d-4c8f-ae25-5a7c39e61df5" />
+   - <img width="73" height="78" alt="image" src="https://img.ge/i/XcKIj57.png" />
    - EP
-     - <img width="372" height="258" alt="image" src="https://github.com/user-attachments/assets/0dda5473-064d-45a4-9df1-dc3936905ac9" />
+     - <img width="372" height="258" alt="image" src="https://img.ge/i/tBNCJ71.png" />
      - The label follows the following logic:
        - Yellow if no lamp (also bow if non-enemizer)
        - Green if the player has the lamp (also bow if non-enemizer)
 
  ### Desert Palace
-   - <img width="115" height="78" alt="image" src="https://github.com/user-attachments/assets/78b36c45-01fd-49c4-9c24-d533978e9ce9" />
+   - <img width="115" height="78" alt="image" src="https://img.ge/i/TovOd88.png" />
    - Desert Palace Entrance Marking
      - If Entrances are marked with these labels, the logic treats it as a connector, as the player can traverse the interior of the dungeon and exit through the various doors.
      - DP M
-       - <img width="382" height="239" alt="image" src="https://github.com/user-attachments/assets/7b666a73-02b8-4636-a5c3-804fe5c790cd" />
+       - <img width="382" height="239" alt="image" src="https://img.ge/i/vLpaV4.png" />
      - DP W
-       - <img width="378" height="251" alt="image" src="https://github.com/user-attachments/assets/9fe5f3bb-6086-4392-8877-dfb57a33e6dd" />
+       - <img width="378" height="251" alt="image" src="https://img.ge/i/xEeHg21.png" />
      - DP E
-       - <img width="355" height="230" alt="image" src="https://github.com/user-attachments/assets/07e43fba-987d-4b1f-a118-07edee793be9" />
+       - <img width="355" height="230" alt="image" src="https://img.ge/i/KTQjp36.png" />
      - DP = This is the Desert Palace North
-       - <img width="28" height="43" alt="image" src="https://github.com/user-attachments/assets/308bafcb-645a-4d7f-a6b8-9210f2a6a794" />
+       - <img width="28" height="43" alt="image" src="https://img.ge/i/31ySx53.png" />
        - This is the back of desert.  Where the boss is
        - The label follows the following logic:
          - Yellow if no DP Big key + lamp or firerod
          - Green if the player has a fire source and the big key
     
  ### Tower of Hera
-   - <img width="80" height="53" alt="image" src="https://github.com/user-attachments/assets/8159944e-b974-4a22-b1ca-d56268ee25cb" />
+   - <img width="80" height="53" alt="image" src="https://img.ge/i/YET3B72.png" />
    - ToH
-     - <img width="378" height="246" alt="image" src="https://github.com/user-attachments/assets/baa9577a-ae7b-4e40-9eff-c0d0eb034512" />
+     - <img width="378" height="246" alt="image" src="https://img.ge/i/XwNri86.png" />
      - The label follows the following logic:
        - Yellow if no lamp or firerod
        - Green if the player has the lamp or firerod
