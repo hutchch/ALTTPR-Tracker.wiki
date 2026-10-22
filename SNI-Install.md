@@ -17,6 +17,7 @@ When launched, there will be an icon in your task menu.
 
 ---
 ### QUSB2SNES 
+NOTE: Although this will work, it will disconnect and reconnect over and over.  This is due to the dungeon prize autotracking and some of the dungeon reads from the game.  SNI is the officially supported websocket. 
 This is an Alternative to SNI (Either use QUSB2SNES or SNI not both at once)
 - Install QUSB2NES as per[ https://skarsnik.github.io/QUsb2snes/](https://skarsnik.github.io/QUsb2snes/)
 - Windows may require Microsoft Visual C++ redistributable from Microsoft.
