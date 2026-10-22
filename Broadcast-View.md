@@ -68,6 +68,12 @@ Feature was introduced in v1.1.13
 
   _NOTE: This is just an image.  It is a full animation that I can't show on GitHub_
 
+- Dungeon cycling
+  - Feature was introduced in v1.1.21
+  - This is a view that will show the current dungeon key, items, and boss
+  - <img width="315" height="71" alt="image" src="https://img.ge/i/kqlrl63.png" />
+
+ 
 ### DUNGEON BACKGROUNDS
  - <img width="290" height="199" alt="image" src="https://github.com/user-attachments/assets/212b14d6-783c-4c5c-96e4-0505525a92cf" />
  - Dungeon completion coloring can be toggled on and off
