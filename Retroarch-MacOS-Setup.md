@@ -36,13 +36,15 @@ Download Retroarch https://www.retroarch.com/
 ### Websocket Install 
 **THIS IS REQUIRED**
 
-SNI or QUSB2SNES
+### Websocket Install 
 
 The requirement is an emulator that supports LUA bridge or websocket access. 
- - EmoTracker has it built in.  
- - Install one of the following using these instructions 
-   - SNI is preferred [SNI MacOS](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install#macos)
-   - [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
+ - Install the websocket [Websocket (SNI) Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-Install)
+   - MacOS:
+     - [SNI Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-Install#macos) is preferred
+     - [QUSB2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-Install#qusb2snes) is an Unsuppoprted Alternative
+
+
 ***
  For questions or announcements join the [Discord](https://discord.gg/7WCjMehmyZ)
 ***
