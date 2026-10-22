@@ -72,6 +72,8 @@ Feature was introduced in v1.1.13
   - Feature was introduced in v1.1.21
   - This is a view that will show the current dungeon key, items, and boss
   - <img width="315" height="71" alt="image" src="https://img.ge/i/kqlrl63.png" />
+  - <img width="500" height="234" alt="image" src="https://img.ge/i/rzYdS11.png" />
+  - <img width="500" height="234" alt="image" src="https://img.ge/ib/IhJ8R93.png" />
 
  
 ### DUNGEON BACKGROUNDS
