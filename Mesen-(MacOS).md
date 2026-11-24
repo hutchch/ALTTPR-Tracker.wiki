@@ -43,7 +43,7 @@ NOTE: If you get an error about SDL, SDL is not installed:
 SNI is the only websocket that supports Lua scripts Follow the SNI instructions
 
 The requirement is an emulator that supports LUA bridge or websocket access. 
- - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-or-QUSB2SNES-Install)
+ - Install one of the following using these instructions [SNI/Qusb2SNES Install](https://github.com/hutchch/ALTTPR-Tracker/wiki/SNI-Install)
 
 ***
 ## LUA Script
